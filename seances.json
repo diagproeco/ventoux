@@ -1,0 +1,2774 @@
+{
+ "version": 3,
+ "titre": "Séances 2027",
+ "sous_titre": "Poupet 16 mai · Grand Colombier 30 mai",
+ "debut": "2026-12-07",
+ "fin": "2027-05-30",
+ "phases": [
+  {
+   "id": "p1",
+   "nom": "Le foncier",
+   "semaines": [
+    1,
+    8
+   ],
+   "but": "Trois sorties par semaine sans douleur, un peu de vitesse le mardi, et une sortie longue qui passe de 1 h 15 à 1 h 40. Tout le reste en aisance."
+  },
+  {
+   "id": "p2",
+   "nom": "Les côtes",
+   "semaines": [
+    9,
+    16
+   ],
+   "but": "Devenir fort en montée : les côtes le dimanche dans le vallonné, l'allure soutenue le mardi sur le plat. Sortie longue jusqu'à 1 h 50."
+  },
+  {
+   "id": "p3",
+   "nom": "Spécial Poupet",
+   "semaines": [
+    17,
+    23
+   ],
+   "but": "Tenir l'allure de course sur 17 km avec trois montées. Les montées longues du dimanche deviennent ta force."
+  },
+  {
+   "id": "p4",
+   "nom": "Grand Colombier",
+   "semaines": [
+    24,
+    25
+   ],
+   "but": "Récupérer du Poupet, rester frais, et caler ta montée : course quand ça passe, marche rapide quand ça monte fort."
+  }
+ ],
+ "semaines": [
+  {
+   "n": 1,
+   "debut": "2026-12-07",
+   "fin": "2026-12-13",
+   "phase": "p1",
+   "theme": "",
+   "legere": false,
+   "prog": "g1"
+  },
+  {
+   "n": 2,
+   "debut": "2026-12-14",
+   "fin": "2026-12-20",
+   "phase": "p1",
+   "theme": "",
+   "legere": false,
+   "prog": "g1"
+  },
+  {
+   "n": 3,
+   "debut": "2026-12-21",
+   "fin": "2026-12-27",
+   "phase": "p1",
+   "theme": "Semaine de Noël",
+   "legere": true,
+   "prog": "g1"
+  },
+  {
+   "n": 4,
+   "debut": "2026-12-28",
+   "fin": "2027-01-03",
+   "phase": "p1",
+   "theme": "Semaine du Nouvel An",
+   "legere": false,
+   "prog": "g1"
+  },
+  {
+   "n": 5,
+   "debut": "2027-01-04",
+   "fin": "2027-01-10",
+   "phase": "p1",
+   "theme": "",
+   "legere": false,
+   "prog": "g1"
+  },
+  {
+   "n": 6,
+   "debut": "2027-01-11",
+   "fin": "2027-01-17",
+   "phase": "p1",
+   "theme": "",
+   "legere": false,
+   "prog": "g1"
+  },
+  {
+   "n": 7,
+   "debut": "2027-01-18",
+   "fin": "2027-01-24",
+   "phase": "p1",
+   "theme": "",
+   "legere": false,
+   "prog": "g1"
+  },
+  {
+   "n": 8,
+   "debut": "2027-01-25",
+   "fin": "2027-01-31",
+   "phase": "p1",
+   "theme": "Semaine plus légère",
+   "legere": true,
+   "prog": "g1"
+  },
+  {
+   "n": 9,
+   "debut": "2027-02-01",
+   "fin": "2027-02-07",
+   "phase": "p2",
+   "theme": "",
+   "legere": false,
+   "prog": "g2"
+  },
+  {
+   "n": 10,
+   "debut": "2027-02-08",
+   "fin": "2027-02-14",
+   "phase": "p2",
+   "theme": "",
+   "legere": false,
+   "prog": "g2"
+  },
+  {
+   "n": 11,
+   "debut": "2027-02-15",
+   "fin": "2027-02-21",
+   "phase": "p2",
+   "theme": "",
+   "legere": false,
+   "prog": "g2"
+  },
+  {
+   "n": 12,
+   "debut": "2027-02-22",
+   "fin": "2027-02-28",
+   "phase": "p2",
+   "theme": "Semaine plus légère",
+   "legere": true,
+   "prog": "g2"
+  },
+  {
+   "n": 13,
+   "debut": "2027-03-01",
+   "fin": "2027-03-07",
+   "phase": "p2",
+   "theme": "",
+   "legere": false,
+   "prog": "g2"
+  },
+  {
+   "n": 14,
+   "debut": "2027-03-08",
+   "fin": "2027-03-14",
+   "phase": "p2",
+   "theme": "",
+   "legere": false,
+   "prog": "g2"
+  },
+  {
+   "n": 15,
+   "debut": "2027-03-15",
+   "fin": "2027-03-21",
+   "phase": "p2",
+   "theme": "",
+   "legere": false,
+   "prog": "g2"
+  },
+  {
+   "n": 16,
+   "debut": "2027-03-22",
+   "fin": "2027-03-28",
+   "phase": "p2",
+   "theme": "Semaine plus légère",
+   "legere": true,
+   "prog": "g2"
+  },
+  {
+   "n": 17,
+   "debut": "2027-03-29",
+   "fin": "2027-04-04",
+   "phase": "p3",
+   "theme": "",
+   "legere": false,
+   "prog": "g3"
+  },
+  {
+   "n": 18,
+   "debut": "2027-04-05",
+   "fin": "2027-04-11",
+   "phase": "p3",
+   "theme": "",
+   "legere": false,
+   "prog": "g3"
+  },
+  {
+   "n": 19,
+   "debut": "2027-04-12",
+   "fin": "2027-04-18",
+   "phase": "p3",
+   "theme": "",
+   "legere": false,
+   "prog": "g3"
+  },
+  {
+   "n": 20,
+   "debut": "2027-04-19",
+   "fin": "2027-04-25",
+   "phase": "p3",
+   "theme": "Semaine plus légère",
+   "legere": true,
+   "prog": "g3"
+  },
+  {
+   "n": 21,
+   "debut": "2027-04-26",
+   "fin": "2027-05-02",
+   "phase": "p3",
+   "theme": "",
+   "legere": false,
+   "prog": "g3"
+  },
+  {
+   "n": 22,
+   "debut": "2027-05-03",
+   "fin": "2027-05-09",
+   "phase": "p3",
+   "theme": "",
+   "legere": false,
+   "prog": "g3"
+  },
+  {
+   "n": 23,
+   "debut": "2027-05-10",
+   "fin": "2027-05-16",
+   "phase": "p3",
+   "theme": "Semaine du Poupet",
+   "legere": false,
+   "prog": "g1"
+  },
+  {
+   "n": 24,
+   "debut": "2027-05-17",
+   "fin": "2027-05-23",
+   "phase": "p4",
+   "theme": "Récupération après le Poupet",
+   "legere": false,
+   "prog": "g2"
+  },
+  {
+   "n": 25,
+   "debut": "2027-05-24",
+   "fin": "2027-05-30",
+   "phase": "p4",
+   "theme": "Semaine du Grand Colombier",
+   "legere": false,
+   "prog": "g1"
+  }
+ ],
+ "jours": {
+  "2026-12-07": {
+   "semaine": 1,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2026-12-08": {
+   "semaine": 1,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing + lignes droites",
+   "duree": "46 min",
+   "detail": [
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "À la fin : 6 lignes droites de 20 s en accélérant progressivement, 40 s de marche entre chaque."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2026-12-09": {
+   "semaine": 1,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2026-12-10": {
+   "semaine": 1,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2026-12-11": {
+   "semaine": 1,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2026-12-12": {
+   "semaine": 1,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "35 min",
+   "detail": [
+    "35 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2026-12-13": {
+   "semaine": 1,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Sortie longue",
+   "duree": "1 h 15",
+   "detail": [
+    "1 h 15 de course tranquille, sur du plat ou un peu vallonné.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2026-12-14": {
+   "semaine": 2,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2026-12-15": {
+   "semaine": 2,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Fartlek",
+   "duree": "42 min",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "6 fois (1 min un peu plus vite + 1 min tranquille), sans t'arrêter.",
+    "Sur du plat : route ou chemin roulant.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Un peu plus vite que d'habitude, mais relâché : tu peux encore parler par bouts de phrase."
+  },
+  "2026-12-16": {
+   "semaine": 2,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2026-12-17": {
+   "semaine": 2,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2026-12-18": {
+   "semaine": 2,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2026-12-19": {
+   "semaine": 2,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing + lignes droites",
+   "duree": "34 min",
+   "detail": [
+    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "À la fin : 4 lignes droites de 20 s en accélérant progressivement, 40 s de marche entre chaque."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2026-12-20": {
+   "semaine": 2,
+   "gainage": "5 min",
+   "type": "prepa",
+   "titre": "Corrida-trail d'Ambérieu",
+   "duree": "5 km · 150 m D+",
+   "prepa": "amberieu",
+   "detail": [
+    "À Ambérieu-en-Bugey, départ 10 h (environ 45 min de route).",
+    "Échauffement : 20 min de footing tranquille et 3 accélérations.",
+    "Après l'arrivée : 20 à 30 min de footing très tranquille, pour faire environ 1 h 10 en tout.",
+    "Si tu n'y vas pas : sortie longue de 1 h 20 tranquille, comme prévu."
+   ],
+   "allure": "À fond, mais pars prudemment : ça monte, et c'est en partie sur des chemins."
+  },
+  "2026-12-21": {
+   "semaine": 3,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2026-12-22": {
+   "semaine": 3,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing + lignes droites",
+   "duree": "51 min",
+   "detail": [
+    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "À la fin : 6 lignes droites de 20 s en accélérant progressivement, 40 s de marche entre chaque."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2026-12-23": {
+   "semaine": 3,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2026-12-24": {
+   "semaine": 3,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2026-12-25": {
+   "semaine": 3,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2026-12-26": {
+   "semaine": 3,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi.",
+    "Semaine de Noël : 3 séances seulement, profite."
+   ]
+  },
+  "2026-12-27": {
+   "semaine": 3,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Sortie longue",
+   "duree": "1 h 20",
+   "detail": [
+    "1 h 20 de course tranquille, sur du plat ou un peu vallonné.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2026-12-28": {
+   "semaine": 4,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2026-12-29": {
+   "semaine": 4,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Fartlek",
+   "duree": "46 min",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "8 fois (1 min un peu plus vite + 1 min tranquille), sans t'arrêter.",
+    "Sur du plat : route ou chemin roulant.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Un peu plus vite que d'habitude, mais relâché : tu peux encore parler par bouts de phrase."
+  },
+  "2026-12-30": {
+   "semaine": 4,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2026-12-31": {
+   "semaine": 4,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-01-01": {
+   "semaine": 4,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-01-02": {
+   "semaine": 4,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "40 min",
+   "detail": [
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-01-03": {
+   "semaine": 4,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Sortie longue",
+   "duree": "1 h 25",
+   "detail": [
+    "1 h 25 de course tranquille, sur du plat ou un peu vallonné.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-01-04": {
+   "semaine": 5,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-01-05": {
+   "semaine": 5,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Fartlek",
+   "duree": "45 min",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "5 fois (2 min un peu plus vite + 1 min tranquille), sans t'arrêter.",
+    "Sur du plat : route ou chemin roulant.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Un peu plus vite que d'habitude, mais relâché : tu peux encore parler par bouts de phrase."
+  },
+  "2027-01-06": {
+   "semaine": 5,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-01-07": {
+   "semaine": 5,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Les 10 dernières minutes : 5 fois 1 min un peu plus vite, 1 min tranquille.",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-01-08": {
+   "semaine": 5,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-01-09": {
+   "semaine": 5,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "45 min",
+   "detail": [
+    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-01-10": {
+   "semaine": 5,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Sortie longue",
+   "duree": "1 h 30",
+   "detail": [
+    "1 h 30 sur un parcours vallonné, avec environ 150 m de montée au total.",
+    "Course partout, même dans les côtes : tu raccourcis la foulée et tu gardes le même souffle.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-01-11": {
+   "semaine": 6,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-01-12": {
+   "semaine": 6,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Fartlek",
+   "duree": "48 min",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "6 fois (2 min un peu plus vite + 1 min tranquille), sans t'arrêter.",
+    "Sur du plat : route ou chemin roulant.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Un peu plus vite que d'habitude, mais relâché : tu peux encore parler par bouts de phrase."
+  },
+  "2027-01-13": {
+   "semaine": 6,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-01-14": {
+   "semaine": 6,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Les 10 dernières minutes : 5 fois 1 min un peu plus vite, 1 min tranquille.",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-01-15": {
+   "semaine": 6,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-01-16": {
+   "semaine": 6,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "45 min",
+   "detail": [
+    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-01-17": {
+   "semaine": 6,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Sortie longue",
+   "duree": "1 h 35",
+   "detail": [
+    "1 h 35 sur un parcours vallonné, avec environ 200 m de montée au total.",
+    "Course partout, même dans les côtes : tu raccourcis la foulée et tu gardes le même souffle.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-01-18": {
+   "semaine": 7,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-01-19": {
+   "semaine": 7,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Fartlek",
+   "duree": "54 min",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "4 fois (4 min un peu plus vite + 2 min tranquille), sans t'arrêter.",
+    "Sur du plat : route ou chemin roulant.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Un peu plus vite que d'habitude, mais relâché : tu peux encore parler par bouts de phrase."
+  },
+  "2027-01-20": {
+   "semaine": 7,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-01-21": {
+   "semaine": 7,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Les 10 dernières minutes : 5 fois 1 min un peu plus vite, 1 min tranquille.",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-01-22": {
+   "semaine": 7,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-01-23": {
+   "semaine": 7,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "45 min",
+   "detail": [
+    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-01-24": {
+   "semaine": 7,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Sortie longue",
+   "duree": "1 h 40",
+   "detail": [
+    "1 h 40 sur un parcours vallonné, avec environ 250 m de montée au total.",
+    "Course partout, même dans les côtes : tu raccourcis la foulée et tu gardes le même souffle.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-01-25": {
+   "semaine": 8,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-01-26": {
+   "semaine": 8,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing + lignes droites",
+   "duree": "46 min",
+   "detail": [
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "À la fin : 6 lignes droites de 20 s en accélérant progressivement, 40 s de marche entre chaque."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-01-27": {
+   "semaine": 8,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-01-28": {
+   "semaine": 8,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "45 min",
+   "detail": [
+    "45 min de vélo, en souplesse (pédale vite, pas en force).",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-01-29": {
+   "semaine": 8,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-01-30": {
+   "semaine": 8,
+   "gainage": "5 min",
+   "type": "prepa",
+   "titre": "La ruée des moines",
+   "duree": "10 km · de nuit",
+   "prepa": "tournus",
+   "detail": [
+    "À Tournus, départ 20 h (environ 45 min de route).",
+    "Mange léger vers 17 h.",
+    "Échauffement : 15 min de footing et 3 accélérations.",
+    "Le lendemain : la sortie vélo tranquille prévue.",
+    "Si tu n'y vas pas : footing de 35 min."
+   ],
+   "allure": "À fond : c'est ton premier test sur 10 km. Prudence dans les escaliers et sur les pavés, de nuit."
+  },
+  "2027-01-31": {
+   "semaine": 8,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Sortie longue vélo",
+   "duree": "1 h 30",
+   "detail": [
+    "1 h 30 de vélo, en souplesse (pédale vite, pas en force).",
+    "Tranquille du début à la fin. Semaine plus légère : c'est là que le corps encaisse le travail.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-02-01": {
+   "semaine": 9,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-02-02": {
+   "semaine": 9,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Allure soutenue",
+   "duree": "52 min",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "3 fois 6 min à allure soutenue, 2 min de footing lent entre chaque.",
+    "Sur du plat. Régulier du début à la fin : la dernière minute doit ressembler à la première.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Soutenu : tu ne dis plus que des phrases courtes. L'effort que tu tiendrais environ 1 h, pas plus."
+  },
+  "2027-02-03": {
+   "semaine": 9,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-02-04": {
+   "semaine": 9,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-02-05": {
+   "semaine": 9,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-02-06": {
+   "semaine": 9,
+   "gainage": "5 min",
+   "type": "prepa",
+   "titre": "Sous la lune de Saint-Jean",
+   "duree": "10 km · de nuit",
+   "prepa": "stjean",
+   "detail": [
+    "À Saint-Jean-de-Niost, départ 19 h 30 (environ 50 min de route).",
+    "Échauffement : 15 min de footing et 3 accélérations.",
+    "Prévois une frontale si le règlement la demande : c'est de nuit, en partie en forêt.",
+    "Si tu n'y vas pas : footing de 45 min."
+   ],
+   "allure": "Soutenu sans te mettre dans le rouge : le lendemain, il y a la sortie longue."
+  },
+  "2027-02-07": {
+   "semaine": 9,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Sortie longue",
+   "duree": "1 h 15",
+   "detail": [
+    "1 h 15 de course tranquille, sur du plat ou un peu vallonné.",
+    "Lendemain de course : tranquille, sur du plat.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "Très facile : tu dois pouvoir parler en phrases complètes."
+  },
+  "2027-02-08": {
+   "semaine": 10,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-02-09": {
+   "semaine": 10,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Allure soutenue",
+   "duree": "58 min",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "3 fois 8 min à allure soutenue, 2 min de footing lent entre chaque.",
+    "Sur du plat. Régulier du début à la fin : la dernière minute doit ressembler à la première.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Soutenu : tu ne dis plus que des phrases courtes. L'effort que tu tiendrais environ 1 h, pas plus."
+  },
+  "2027-02-10": {
+   "semaine": 10,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-02-11": {
+   "semaine": 10,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-02-12": {
+   "semaine": 10,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-02-13": {
+   "semaine": 10,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "30 min",
+   "detail": [
+    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "Veille de course : très tranquille, avec 3 accélérations de 15 s à la fin."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-02-14": {
+   "semaine": 10,
+   "gainage": "5 min",
+   "type": "prepa",
+   "titre": "Course nature de Saint-Vulbas",
+   "duree": "10,8 km · nature",
+   "prepa": "stvulbas",
+   "detail": [
+    "À Saint-Vulbas (environ 50 min de route).",
+    "Échauffement : 15 min de footing et 3 accélérations.",
+    "Retour au calme : 10 min très tranquilles.",
+    "Si tu n'y vas pas : les côtes prévues : 6 fois 2 min."
+   ],
+   "allure": "À fond, régulier : tu dois finir plus vite que tu n'es parti."
+  },
+  "2027-02-15": {
+   "semaine": 11,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-02-16": {
+   "semaine": 11,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Allure soutenue",
+   "duree": "57 min",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "2 fois 12 min à allure soutenue, 3 min de footing lent entre chaque.",
+    "Sur du plat. Régulier du début à la fin : la dernière minute doit ressembler à la première.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Soutenu : tu ne dis plus que des phrases courtes. L'effort que tu tiendrais environ 1 h, pas plus."
+  },
+  "2027-02-17": {
+   "semaine": 11,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-02-18": {
+   "semaine": 11,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-02-19": {
+   "semaine": 11,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-02-20": {
+   "semaine": 11,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "50 min",
+   "detail": [
+    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-02-21": {
+   "semaine": 11,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Sortie longue",
+   "duree": "1 h 45",
+   "detail": [
+    "1 h 45 sur un parcours vallonné, avec environ 400 m de montée au total.",
+    "Course partout, même dans les côtes : tu raccourcis la foulée et tu gardes le même souffle.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-02-22": {
+   "semaine": 12,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-02-23": {
+   "semaine": 12,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing + lignes droites",
+   "duree": "46 min",
+   "detail": [
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "À la fin : 6 lignes droites de 20 s en accélérant progressivement, 40 s de marche entre chaque."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-02-24": {
+   "semaine": 12,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-02-25": {
+   "semaine": 12,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "45 min",
+   "detail": [
+    "45 min de vélo, en souplesse (pédale vite, pas en force).",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-02-26": {
+   "semaine": 12,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-02-27": {
+   "semaine": 12,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "40 min",
+   "detail": [
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-02-28": {
+   "semaine": 12,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Sortie longue vélo",
+   "duree": "1 h 45",
+   "detail": [
+    "1 h 45 de vélo, en souplesse (pédale vite, pas en force).",
+    "Tranquille du début à la fin.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-03-01": {
+   "semaine": 13,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-03-02": {
+   "semaine": 13,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Allure soutenue",
+   "duree": "1 h 04",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "3 fois 10 min à allure soutenue, 2 min de footing lent entre chaque.",
+    "Sur du plat. Régulier du début à la fin : la dernière minute doit ressembler à la première.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Soutenu : tu ne dis plus que des phrases courtes. L'effort que tu tiendrais environ 1 h, pas plus."
+  },
+  "2027-03-03": {
+   "semaine": 13,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-03-04": {
+   "semaine": 13,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-03-05": {
+   "semaine": 13,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-03-06": {
+   "semaine": 13,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "50 min",
+   "detail": [
+    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-03-07": {
+   "semaine": 13,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Côtes",
+   "duree": "1 h 25",
+   "detail": [
+    "Dans le vallonné (le Revermont, par exemple) : 25 min de footing tranquille jusqu'au pied d'une côte régulière.",
+    "5 fois 3 min en montée, puis redescends en trottinant ou en marchant : c'est la récupération.",
+    "Pas courts, buste droit, tu pousses avec les bras.",
+    "Retour en footing tranquille, pour faire 1 h 25 en tout.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "Dans les côtes : dur mais régulier, tu ne dis plus que quelques mots. La dernière doit ressembler à la première."
+  },
+  "2027-03-08": {
+   "semaine": 14,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-03-09": {
+   "semaine": 14,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Allure soutenue",
+   "duree": "1 h 03",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "2 fois 15 min à allure soutenue, 3 min de footing lent entre chaque.",
+    "Sur du plat. Régulier du début à la fin : la dernière minute doit ressembler à la première.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Soutenu : tu ne dis plus que des phrases courtes. L'effort que tu tiendrais environ 1 h, pas plus."
+  },
+  "2027-03-10": {
+   "semaine": 14,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-03-11": {
+   "semaine": 14,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-03-12": {
+   "semaine": 14,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-03-13": {
+   "semaine": 14,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "50 min",
+   "detail": [
+    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-03-14": {
+   "semaine": 14,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Sortie longue",
+   "duree": "1 h 50",
+   "detail": [
+    "1 h 50 sur un parcours vallonné, avec environ 500 m de montée au total.",
+    "Course partout, même dans les côtes : tu raccourcis la foulée et tu gardes le même souffle.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-03-15": {
+   "semaine": 15,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-03-16": {
+   "semaine": 15,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Allure soutenue",
+   "duree": "57 min",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "2 fois 12 min à allure soutenue, 3 min de footing lent entre chaque.",
+    "Sur du plat. Régulier du début à la fin : la dernière minute doit ressembler à la première.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Soutenu : tu ne dis plus que des phrases courtes. L'effort que tu tiendrais environ 1 h, pas plus."
+  },
+  "2027-03-17": {
+   "semaine": 15,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-03-18": {
+   "semaine": 15,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-03-19": {
+   "semaine": 15,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-03-20": {
+   "semaine": 15,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "30 min",
+   "detail": [
+    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "Veille de course : très tranquille, avec 3 accélérations de 15 s à la fin."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-03-21": {
+   "semaine": 15,
+   "gainage": "5 min",
+   "type": "prepa",
+   "titre": "Course du bord de Saône",
+   "duree": "14 km",
+   "prepa": "saone",
+   "detail": [
+    "À Saint-Bernard, départ 9 h (environ 1 h de route).",
+    "Échauffement : 15 min de footing et 3 accélérations.",
+    "Retour au calme : 10 à 15 min très tranquilles.",
+    "Si tu n'y vas pas : les côtes prévues : 4 fois 5 min."
+   ],
+   "allure": "À fond : régulier, puis tout ce qui te reste sur les 3 derniers km. Bon test avant le Poupet."
+  },
+  "2027-03-22": {
+   "semaine": 16,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-03-23": {
+   "semaine": 16,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing + lignes droites",
+   "duree": "46 min",
+   "detail": [
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "À la fin : 6 lignes droites de 20 s en accélérant progressivement, 40 s de marche entre chaque."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-03-24": {
+   "semaine": 16,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-03-25": {
+   "semaine": 16,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "45 min",
+   "detail": [
+    "45 min de vélo, en souplesse (pédale vite, pas en force).",
+    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-03-26": {
+   "semaine": 16,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-03-27": {
+   "semaine": 16,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "30 min",
+   "detail": [
+    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-03-28": {
+   "semaine": 16,
+   "gainage": "5 min",
+   "type": "prepa",
+   "titre": "Chaveynoz",
+   "duree": "11,6 km · mi-chemin mi-route",
+   "prepa": "chaveynoz",
+   "detail": [
+    "À Chaveyriat, départ 10 h 20 (environ 20 min de route).",
+    "Échauffement : 10 min de footing tranquille.",
+    "Une semaine après le 14 km : garde de la marge.",
+    "Si tu n'y vas pas : sortie vélo de 1 h 45 tranquille."
+   ],
+   "allure": "En aisance : c'est la semaine légère, tu cours pour le plaisir."
+  },
+  "2027-03-29": {
+   "semaine": 17,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-03-30": {
+   "semaine": 17,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Allure soutenue",
+   "duree": "1 h 03",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "2 fois 15 min à allure soutenue, 3 min de footing lent entre chaque.",
+    "Sur du plat. Régulier du début à la fin : la dernière minute doit ressembler à la première.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Soutenu : tu ne dis plus que des phrases courtes. L'effort que tu tiendrais environ 1 h, pas plus."
+  },
+  "2027-03-31": {
+   "semaine": 17,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-04-01": {
+   "semaine": 17,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h 15",
+   "detail": [
+    "1 h 15 de vélo, en souplesse (pédale vite, pas en force).",
+    "Avec deux côtes de 5 à 10 min, assis, à un rythme régulier.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-04-02": {
+   "semaine": 17,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-04-03": {
+   "semaine": 17,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "50 min",
+   "detail": [
+    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-04-04": {
+   "semaine": 17,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Montées longues",
+   "duree": "1 h 40",
+   "detail": [
+    "25 min de footing tranquille jusqu'au pied d'une longue côte (Revermont, Bugey ou Jura).",
+    "3 fois 8 min en montée à allure Poupet ; 4 min de descente en trottinant entre chaque.",
+    "Si la pente se raidit vraiment : quelques pas de marche rapide, mains sur les cuisses, puis tu repars.",
+    "Retour en footing tranquille, pour faire 1 h 40 en tout.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "Allure Poupet : l'effort que tu tiendrais 1 h 45. Dur mais régulier, sans te mettre dans le rouge."
+  },
+  "2027-04-05": {
+   "semaine": 18,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-04-06": {
+   "semaine": 18,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Allure soutenue",
+   "duree": "55 min",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "25 min d'affilée à allure soutenue.",
+    "Sur du plat. Régulier du début à la fin : la dernière minute doit ressembler à la première.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Soutenu : tu ne dis plus que des phrases courtes. L'effort que tu tiendrais environ 1 h, pas plus."
+  },
+  "2027-04-07": {
+   "semaine": 18,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-04-08": {
+   "semaine": 18,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h 15",
+   "detail": [
+    "1 h 15 de vélo, en souplesse (pédale vite, pas en force).",
+    "Avec deux côtes de 5 à 10 min, assis, à un rythme régulier.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-04-09": {
+   "semaine": 18,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-04-10": {
+   "semaine": 18,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "45 min",
+   "detail": [
+    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-04-11": {
+   "semaine": 18,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Sortie longue",
+   "duree": "2 h",
+   "detail": [
+    "2 h sur un parcours vallonné, avec environ 800 m de montée au total.",
+    "Course partout, même dans les côtes : tu raccourcis la foulée et tu gardes le même souffle.",
+    "Avec une longue montée de 30 à 40 min sans t'arrêter (marche rapide seulement si c'est très raide) : c'est la répétition du Grand Colombier. Idéal, une fois : le bas de la vraie montée, depuis Culoz.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "En aisance ; dans la longue montée, l'effort que tu tiendrais 2 h en montée : dur mais tenable, sans te mettre dans le rouge."
+  },
+  "2027-04-12": {
+   "semaine": 19,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-04-13": {
+   "semaine": 19,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Allure soutenue",
+   "duree": "52 min",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "2 fois 10 min à allure soutenue, 2 min de footing lent entre chaque.",
+    "Sur du plat. Régulier du début à la fin : la dernière minute doit ressembler à la première.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Soutenu : tu ne dis plus que des phrases courtes. L'effort que tu tiendrais environ 1 h, pas plus."
+  },
+  "2027-04-14": {
+   "semaine": 19,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-04-15": {
+   "semaine": 19,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Avec deux côtes de 5 min, assis, sans forcer.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-04-16": {
+   "semaine": 19,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-04-17": {
+   "semaine": 19,
+   "gainage": "5 min",
+   "type": "prepa",
+   "titre": "Foulées san-rémoises",
+   "duree": "11,5 km · nature · 135 m D+",
+   "prepa": "stremy",
+   "detail": [
+    "À Saint-Rémy, départ 16 h 45 (environ 15 min de route).",
+    "Pas d'échauffement à part : les 2 premiers km très doucement.",
+    "Le soir : mange bien, Pratz est le lendemain matin.",
+    "Si tu n'y vas pas : footing de 50 min."
+   ],
+   "allure": "En footing tranquille : le lendemain, c'est Pratz à fond."
+  },
+  "2027-04-18": {
+   "semaine": 19,
+   "gainage": "5 min",
+   "type": "prepa",
+   "titre": "Course de la Passerelle",
+   "duree": "12 km · trail · 300 m D+",
+   "prepa": "pratz",
+   "detail": [
+    "À Pratz (Jura), départ 9 h 30 (environ 1 h 15 de route).",
+    "Échauffement : 15 min de footing tranquille.",
+    "Dans les montées raides : marche rapide, mains sur les cuisses, comme au Grand Colombier.",
+    "Si tu n'y vas pas : les montées longues prévues : 2 fois 15 min."
+   ],
+   "allure": "À fond dans les montées, prudent dans les descentes : c'est un trail."
+  },
+  "2027-04-19": {
+   "semaine": 20,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-04-20": {
+   "semaine": 20,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing + lignes droites",
+   "duree": "46 min",
+   "detail": [
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "À la fin : 6 lignes droites de 20 s en accélérant progressivement, 40 s de marche entre chaque."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-04-21": {
+   "semaine": 20,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-04-22": {
+   "semaine": 20,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "45 min",
+   "detail": [
+    "45 min de vélo, en souplesse (pédale vite, pas en force).",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-04-23": {
+   "semaine": 20,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-04-24": {
+   "semaine": 20,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "40 min",
+   "detail": [
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-04-25": {
+   "semaine": 20,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Sortie longue vélo",
+   "duree": "2 h",
+   "detail": [
+    "2 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Un parcours avec deux ou trois vraies côtes de 10 min et plus, à monter assis.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-04-26": {
+   "semaine": 21,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-04-27": {
+   "semaine": 21,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Allure soutenue",
+   "duree": "57 min",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "2 fois 12 min à allure soutenue, 3 min de footing lent entre chaque.",
+    "Sur du plat. Régulier du début à la fin : la dernière minute doit ressembler à la première.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Soutenu : tu ne dis plus que des phrases courtes. L'effort que tu tiendrais environ 1 h, pas plus."
+  },
+  "2027-04-28": {
+   "semaine": 21,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-04-29": {
+   "semaine": 21,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Très facile.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-04-30": {
+   "semaine": 21,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-05-01": {
+   "semaine": 21,
+   "gainage": "5 min",
+   "type": "prepa",
+   "titre": "Courses nature du 1er mai",
+   "duree": "18 km · nature",
+   "prepa": "foissiat",
+   "detail": [
+    "À Foissiat, départ 9 h 30 (environ 10 min de route).",
+    "Échauffement : 10 min de footing tranquille.",
+    "Teste tout comme le jour du Poupet : petit-déjeuner, boisson, sucres rapides toutes les 30 min.",
+    "Le lendemain : récupération.",
+    "Si tu n'y vas pas : sortie longue de 1 h 45 avec trois montées, les 45 dernières minutes à allure Poupet."
+   ],
+   "allure": "Allure Poupet : c'est ta répétition générale, deux semaines avant."
+  },
+  "2027-05-02": {
+   "semaine": 21,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Récupération",
+   "duree": "40 min",
+   "detail": [
+    "40 min de footing très tranquille, ou 1 h de vélo facile.",
+    "Lendemain de Foissiat : les jambes tournent, rien de plus."
+   ],
+   "allure": "Très facile : tu dois pouvoir parler en phrases complètes."
+  },
+  "2027-05-03": {
+   "semaine": 22,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-05-04": {
+   "semaine": 22,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Allure soutenue",
+   "duree": "52 min",
+   "detail": [
+    "Échauffement : 20 min de footing tranquille.",
+    "3 fois 6 min à allure soutenue, 2 min de footing lent entre chaque.",
+    "Sur du plat. Régulier du début à la fin : la dernière minute doit ressembler à la première.",
+    "Retour au calme : 10 min de footing tranquille."
+   ],
+   "allure": "Soutenu : tu ne dis plus que des phrases courtes. L'effort que tu tiendrais environ 1 h, pas plus."
+  },
+  "2027-05-05": {
+   "semaine": 22,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-05-06": {
+   "semaine": 22,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
+   "detail": [
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Avec deux côtes de 5 à 10 min, assis, à un rythme régulier.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-05-07": {
+   "semaine": 22,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-05-08": {
+   "semaine": 22,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "40 min",
+   "detail": [
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-05-09": {
+   "semaine": 22,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Sortie longue",
+   "duree": "1 h 15",
+   "detail": [
+    "1 h 15 sur un parcours vallonné, avec environ 400 m de montée au total.",
+    "Course partout, même dans les côtes : tu raccourcis la foulée et tu gardes le même souffle.",
+    "On commence à alléger : moins long, même plaisir.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-05-10": {
+   "semaine": 23,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-05-11": {
+   "semaine": 23,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Affûtage",
+   "duree": "40 min",
+   "detail": [
+    "20 min de footing tranquille.",
+    "3 fois 2 min à allure Poupet, 2 min tranquilles entre chaque.",
+    "10 min tranquilles.",
+    "Pense à t'inscrire si ce n'est pas fait : en 2026, les inscriptions en ligne fermaient le dimanche d'avant."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-05-12": {
+   "semaine": 23,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-05-13": {
+   "semaine": 23,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "45 min",
+   "detail": [
+    "45 min de vélo, en souplesse (pédale vite, pas en force).",
+    "Très facile.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-05-14": {
+   "semaine": 23,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-05-15": {
+   "semaine": 23,
+   "gainage": "5 min",
+   "type": "repos",
+   "titre": "Veille de course",
+   "duree": "20 min",
+   "detail": [
+    "Repos, ou 15 à 20 min de footing très tranquille avec 3 accélérations de 15 s.",
+    "Prépare tes affaires : dossard, épingles, boisson, sucres rapides.",
+    "Gainage léger (5 min) seulement."
+   ],
+   "allure": "Très facile : tu dois pouvoir parler en phrases complètes."
+  },
+  "2027-05-16": {
+   "semaine": 23,
+   "gainage": null,
+   "type": "competition",
+   "titre": "Montée du Poupet",
+   "duree": "17,5 km · 666 m D+",
+   "course": "poupet",
+   "detail": [
+    "Départ place des Salines à Salins-les-Bains (10 h en 2026, à confirmer).",
+    "Petit-déjeuner 3 h avant ; un sucre rapide 15 min avant le départ.",
+    "Échauffement : 10 min de footing très tranquille et 3 accélérations.",
+    "Pars plus lentement que tu ne le crois : ça grimpe vite et il y a trois montées.",
+    "Dans les passages les plus raides, si le souffle s'emballe : quelques pas de marche rapide, puis tu repars.",
+    "Bois à chaque ravito (Saint-Thiébaud, Ivrey) et prends un sucre rapide toutes les 30 min.",
+    "Garde de l'énergie pour la dernière côte, jusqu'au sommet."
+   ],
+   "allure": "Régulier : tu dois finir plus fort que tu n'as commencé."
+  },
+  "2027-05-17": {
+   "semaine": 24,
+   "gainage": null,
+   "type": "repos",
+   "titre": "Lundi de Pentecôte : récupération",
+   "duree": "30 min",
+   "detail": [
+    "30 min de marche tranquille pour dérouiller les jambes.",
+    "Pas de gainage aujourd'hui."
+   ],
+   "allure": "Très facile : tu dois pouvoir parler en phrases complètes."
+  },
+  "2027-05-18": {
+   "semaine": 24,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "45 min",
+   "detail": [
+    "45 min de vélo, en souplesse (pédale vite, pas en force).",
+    "Très facile, jambes qui tournent.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-05-19": {
+   "semaine": 24,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-05-20": {
+   "semaine": 24,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing + lignes droites",
+   "duree": "44 min",
+   "detail": [
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "À la fin : 4 lignes droites de 20 s en accélérant progressivement, 40 s de marche entre chaque."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-05-21": {
+   "semaine": 24,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-05-22": {
+   "semaine": 24,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "30 min",
+   "detail": [
+    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+  },
+  "2027-05-23": {
+   "semaine": 24,
+   "gainage": "10 min",
+   "type": "cle",
+   "titre": "Montée longue façon Colombier",
+   "duree": "1 h 15",
+   "detail": [
+    "15 min de footing jusqu'au pied d'une longue côte (Bugey ou Jura).",
+    "45 min de montée sans t'arrêter : course quand la pente le permet, marche rapide quand elle se raidit.",
+    "Note l'allure où tu te sens bien : c'est celle du 30 mai.",
+    "Redescends en trottinant très tranquille.",
+    "De l'eau et un sucre rapide toutes les 30 min dès que la sortie dépasse 1 h."
+   ],
+   "allure": "L'effort que tu tiendrais 2 h en montée : dur mais tenable, sans te mettre dans le rouge."
+  },
+  "2027-05-24": {
+   "semaine": 25,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-05-25": {
+   "semaine": 25,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Affûtage",
+   "duree": "40 min",
+   "detail": [
+    "25 min de footing tranquille.",
+    "4 fois 1 min un peu plus vite (en côte si tu en as une), en récupérant en marchant.",
+    "5 min tranquilles.",
+    "Inscription : en 2026, les inscriptions en ligne fermaient le mercredi soir, sans inscription sur place."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-05-26": {
+   "semaine": 25,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-05-27": {
+   "semaine": 25,
+   "gainage": "10 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "40 min",
+   "detail": [
+    "40 min de vélo, en souplesse (pédale vite, pas en force).",
+    "Très facile.",
+    "Bois régulièrement, même s'il fait froid."
+   ],
+   "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-05-28": {
+   "semaine": 25,
+   "gainage": "10 min",
+   "type": "repos",
+   "titre": "Repos + gainage",
+   "duree": "10 min",
+   "detail": [
+    "Marche si tu en as envie : 20 à 30 min, ça compte aussi."
+   ]
+  },
+  "2027-05-29": {
+   "semaine": 25,
+   "gainage": "5 min",
+   "type": "repos",
+   "titre": "Veille de course",
+   "duree": "20 min",
+   "detail": [
+    "Repos, ou 15 à 20 min de footing très tranquille.",
+    "Prévois un coupe-vent pour le sommet et des sucres rapides.",
+    "En 2026, les accompagnants ne pouvaient plus monter au sommet à partir de 7 h : à prévoir s'ils viennent."
+   ],
+   "allure": "Très facile : tu dois pouvoir parler en phrases complètes."
+  },
+  "2027-05-30": {
+   "semaine": 25,
+   "gainage": null,
+   "type": "competition",
+   "titre": "Montée du Grand Colombier",
+   "duree": "17,6 km · 1 243 m D+",
+   "course": "colombier",
+   "detail": [
+    "Départ de Culoz (9 h 30 en 2026, à confirmer), arrivée au col à 1 501 m.",
+    "Environ 7 % de moyenne sans répit : pars comme si tu avais 3 h devant toi.",
+    "Course quand la pente le permet, marche rapide dès qu'elle se raidit. Ne lutte pas contre la pente.",
+    "Un sucre rapide toutes les 25 à 30 min dès la 30e minute, de l'eau à chaque ravito.",
+    "En 2026, la navette retour était comprise dans l'inscription."
+   ],
+   "allure": "Patient en bas, régulier au milieu, tout ce qui reste dans les 3 derniers km."
+  }
+ },
+ "gainages": [
+  {
+   "id": "g1",
+   "num": "1",
+   "nom": "Le dos d'abord",
+   "quand": "Décembre-janvier, et les semaines de course",
+   "note": "Chaque exercice a son petit dessin animé : fais comme lui. Si une position fait mal au dos, tu l'arrêtes et tu passes à la suivante. Planche sur les genoux au début ; sur les pieds dès que tu tiens 30 s sans creuser le dos.",
+   "debut": [
+    {
+     "nom": "Respiration et bascule du bassin",
+     "sec": 30,
+     "aide": "Allongé sur le dos, genoux pliés. Rentre le nombril en soufflant : le bas du dos se colle au sol. Puis relâche.",
+     "anim": "bascule"
+    }
+   ],
+   "tours": 2,
+   "circuit": [
+    {
+     "nom": "Sur le dos, bras et jambe opposés",
+     "sec": 45,
+     "aide": "Bras tendus vers le plafond, genoux pliés au-dessus des hanches. Allonge un bras derrière la tête et la jambe opposée, sans décoller le bas du dos. Reviens, puis change de côté.",
+     "anim": "deadbug"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "À quatre pattes, bras et jambe opposés",
+     "sec": 45,
+     "aide": "Dos plat. Tends un bras devant et la jambe opposée derrière, tiens 3 s, reviens. Puis change de côté.",
+     "anim": "birddog"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "Pont fessier",
+     "sec": 45,
+     "aide": "Sur le dos, pieds au sol. Monte le bassin en serrant les fesses, tiens 3 s, redescends lentement.",
+     "anim": "pont"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "Planche sur les genoux",
+     "sec": 30,
+     "aide": "Sur les avant-bras et les genoux. Corps bien droit des genoux à la tête, fesses ni hautes ni basses, souffle normalement.",
+     "anim": "planche_genoux"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "Planche sur le côté, côté droit",
+     "sec": 30,
+     "aide": "Sur l'avant-bras droit, genoux pliés au début. Monte les hanches et garde le corps aligné.",
+     "anim": "laterale"
+    },
+    {
+     "nom": "Planche sur le côté, côté gauche",
+     "sec": 30,
+     "aide": "Pareil sur l'avant-bras gauche.",
+     "anim": "laterale"
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "num": "2",
+   "nom": "Plus solide",
+   "quand": "Février-mars, et la semaine après le Poupet",
+   "note": "Mêmes exercices, en plus dur, et les mollets en plus pour les côtes. Si une position fait mal au dos, reviens à sa version du programme 1.",
+   "tours": 2,
+   "circuit": [
+    {
+     "nom": "Sur le dos, bras et jambe opposés",
+     "sec": 40,
+     "aide": "Comme au programme 1, mais la jambe descend presque au ras du sol. Si le bas du dos décolle, remonte-la un peu.",
+     "anim": "deadbug"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "À quatre pattes, bras et jambe opposés",
+     "sec": 40,
+     "aide": "Bras devant, jambe opposée derrière : tiens 5 s sans bouger le bassin. Puis change de côté.",
+     "anim": "birddog"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "Pont fessier, jambe droite",
+     "sec": 25,
+     "aide": "Jambe gauche tendue en l'air. Monte le bassin en poussant sur le pied droit, tiens 2 s, redescends. Le bassin reste à plat.",
+     "anim": "pont1"
+    },
+    {
+     "nom": "Pont fessier, jambe gauche",
+     "sec": 25,
+     "aide": "Pareil en poussant sur le pied gauche.",
+     "anim": "pont1"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "Planche sur les pieds",
+     "sec": 40,
+     "aide": "Sur les avant-bras et les pieds. Ventre et fesses serrés, corps droit. Si le dos se creuse, pose les genoux quelques secondes.",
+     "anim": "planche"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "Planche sur le côté, côté droit",
+     "sec": 25,
+     "aide": "Jambes tendues si tu tiens, sinon genoux pliés. Hanches hautes.",
+     "anim": "laterale"
+    },
+    {
+     "nom": "Planche sur le côté, côté gauche",
+     "sec": 25,
+     "aide": "Pareil sur l'avant-bras gauche.",
+     "anim": "laterale"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "Montées sur pointes",
+     "sec": 30,
+     "aide": "Debout au bord d'une marche, une main au mur. Monte sur la pointe des pieds, redescends en 3 s, talons un peu sous la marche.",
+     "anim": "mollets"
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "num": "3",
+   "nom": "Spécial montées",
+   "quand": "Avril et début mai",
+   "note": "Le gainage, plus les jambes pour les longues montées. Si tes jambes sont lourdes la veille d'une grosse séance, fais le programme 1 à la place. Une position fait mal au dos : tu l'arrêtes.",
+   "tours": 2,
+   "circuit": [
+    {
+     "nom": "Planche, une jambe levée",
+     "sec": 40,
+     "aide": "En planche sur les pieds, lève une jambe 2 s, repose-la, puis l'autre. Le bassin ne bouge pas.",
+     "anim": "planche_jambe"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "Pont fessier, jambe droite",
+     "sec": 25,
+     "aide": "Jambe gauche tendue en l'air. Monte le bassin, tiens 3 s en haut, redescends lentement.",
+     "anim": "pont1"
+    },
+    {
+     "nom": "Pont fessier, jambe gauche",
+     "sec": 25,
+     "aide": "Pareil en poussant sur le pied gauche.",
+     "anim": "pont1"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "Planche sur le côté, côté droit",
+     "sec": 25,
+     "aide": "Jambes tendues. Si c'est facile, lève un peu la jambe du dessus.",
+     "anim": "laterale"
+    },
+    {
+     "nom": "Planche sur le côté, côté gauche",
+     "sec": 25,
+     "aide": "Pareil sur l'avant-bras gauche.",
+     "anim": "laterale"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "Fentes arrière",
+     "sec": 40,
+     "aide": "Debout, recule une jambe et descends lentement le genou arrière près du sol, buste droit. Remonte en poussant sur le talon de devant. Alterne.",
+     "anim": "fentes"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "Mollets sur une jambe, droite",
+     "sec": 20,
+     "aide": "Au bord d'une marche, sur le pied droit, une main au mur. Monte sur la pointe, redescends en 3 s.",
+     "anim": "mollets1"
+    },
+    {
+     "nom": "Mollets sur une jambe, gauche",
+     "sec": 20,
+     "aide": "Pareil sur le pied gauche.",
+     "anim": "mollets1"
+    },
+    {
+     "nom": "Repos",
+     "sec": 10,
+     "aide": ""
+    },
+    {
+     "nom": "À quatre pattes, bras et jambe opposés",
+     "sec": 30,
+     "aide": "Bras devant, jambe opposée derrière : tiens 5 s. Puis change de côté.",
+     "anim": "birddog"
+    }
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "id": "poupet",
+   "nom": "Montée du Poupet",
+   "date": "2027-05-16",
+   "lieu": "Salins-les-Bains (Jura)",
+   "route": "environ 1 h 40 de chez toi",
+   "chiffres": "17,5 km · 666 m D+ · 259 m D-",
+   "lien": "https://courses-pedestres-ejca.com/la-montee-internationale-du-poupet/",
+   "notes": [
+    "Course sur route depuis 1985, avec trois montées et arrivée au sommet du mont Poupet.",
+    "En 2026 : 26 € en ligne (32 € les derniers jours), 40 € sur place le dimanche matin, 1 000 places, inscriptions en ligne jusqu'au dimanche d'avant.",
+    "Au 3 décembre 2026, les inscriptions 2027 n'étaient pas ouvertes : je te préviens dès qu'elles ouvrent (vérification chaque lundi).",
+    "Attention : l'ancien site montee-poupet.eu n'est plus celui de la course."
+   ]
+  },
+  {
+   "id": "colombier",
+   "nom": "Montée du Grand Colombier",
+   "date": "2027-05-30",
+   "lieu": "Culoz (Ain)",
+   "route": "environ 1 h 30 de chez toi",
+   "chiffres": "17,6 km · 1 243 m D+ · montée sèche",
+   "lien": "https://oleno.fr/courses/montee-du-grand-colombier",
+   "notes": [
+    "Sur la route du col, celle du Tour de France, de Culoz jusqu'à 1 501 m.",
+    "Date du 30 mai annoncée par un calendrier, pas encore confirmée par l'organisateur.",
+    "En 2026 : 35 € (30 € tarif réduit), navette retour comprise, 1 500 dossards, inscriptions en ligne jusqu'au mercredi soir, rien sur place.",
+    "Au 3 décembre 2026, les inscriptions 2027 n'étaient pas ouvertes : je te préviens dès qu'elles ouvrent (vérification chaque lundi)."
+   ]
+  }
+ ],
+ "conseils": [
+  "Semaine chargée ? Garde d'abord la sortie longue du dimanche, puis la séance du mardi. Le footing du samedi et le vélo sautent en premier.",
+  "Tu changes de jour : bouton « Changer de jour » dans la séance. Évite juste de mettre deux grosses séances à la suite.",
+  "Tu ne peux pas faire une séance : bouton « Je ne peux pas ». Ne la rattrape pas en doublant le lendemain, passe simplement à la suivante.",
+  "Une douleur qui te fait changer ta foulée (dos, genou, tendon) : tu arrêtes et tu rentres en marchant.",
+  "Le dénivelé, c'est le dimanche : le Revermont pour les sorties vallonnées, le Bugey ou le Jura pour les longues montées d'avril et mai. Le mardi se fait sur le plat.",
+  "Une semaine plus légère toutes les quatre semaines : c'est là que tu progresses, ne la remplis pas.",
+  "Pendant les sorties de plus d'une heure : un sucre rapide toutes les 30 min et de l'eau.",
+  "Le gainage change avec le plan : programme 1 jusqu'à fin janvier, 2 en février-mars, 3 en avril-mai. L'appli te montre celui de la semaine.",
+  "Courses de préparation : plusieurs dates 2027 ne sont pas encore publiées. Je les surveille chaque lundi ; si l'une bouge de quelques jours, déplace-la avec « Changer de jour »."
+ ],
+ "priorite": "Semaine chargée ? Garde d'abord la sortie longue du dimanche, puis la séance du mardi. Le footing du samedi et le vélo sautent en premier.",
+ "prepas": [
+  {
+   "id": "amberieu",
+   "nom": "Corrida-trail d'Ambérieu",
+   "date": "2026-12-20",
+   "lieu": "Ambérieu-en-Bugey",
+   "heure": "10 h",
+   "route": "environ 45 min de chez toi",
+   "chiffres": "5 km · 150 m D+",
+   "facultative": true,
+   "lien": "https://fr.milesrepublic.com/event/corridatrail-ambarroise-6663",
+   "effort": "À fond, mais pars prudemment : ça monte, et c'est en partie sur des chemins.",
+   "notes": [
+    "Facultative : si tu n'y vas pas, la sortie longue de 1 h 20 reste au programme.",
+    "Date à confirmer : le 20 décembre sur un calendrier, le 19 sur un autre.",
+    "Tarif affiché : 7 € le 5 km (il y a aussi un 10 km avec 450 m de montée).",
+    "Organisé par le club de triathlon d'Ambérieu (site triamby.com)."
+   ]
+  },
+  {
+   "id": "tournus",
+   "nom": "La ruée des moines",
+   "date": "2027-01-30",
+   "lieu": "Tournus",
+   "heure": "20 h",
+   "route": "environ 45 min de chez toi",
+   "chiffres": "10 km · de nuit",
+   "lien": "https://fr.milesrepublic.com/event/la-ruee-des-moines-8922",
+   "effort": "À fond : c'est ton premier test sur 10 km. Prudence dans les escaliers et sur les pavés, de nuit.",
+   "notes": [
+    "Dans les ruelles, passages et escaliers de la ville, au départ de l'abbaye.",
+    "Date à confirmer : samedi 31 janvier en 2026. Il y a aussi un 5 km sans chrono à 19 h."
+   ]
+  },
+  {
+   "id": "stjean",
+   "nom": "Sous la lune de Saint-Jean",
+   "date": "2027-02-06",
+   "lieu": "Saint-Jean-de-Niost",
+   "heure": "19 h 30",
+   "route": "environ 50 min de chez toi",
+   "chiffres": "10 km · de nuit",
+   "lien": "https://fr.milesrepublic.com/event/sous-la-lune-de-saint-jean-956",
+   "effort": "Soutenu sans te mettre dans le rouge : le lendemain, il y a la sortie longue.",
+   "notes": [
+    "Course de nuit, entre nature et forêt.",
+    "Date à confirmer : début février (samedi 7 février en 2026). Je l'ai mise au samedi 6."
+   ]
+  },
+  {
+   "id": "stvulbas",
+   "nom": "Course nature de Saint-Vulbas",
+   "date": "2027-02-14",
+   "lieu": "Saint-Vulbas",
+   "route": "environ 50 min de chez toi",
+   "chiffres": "10,8 km · nature",
+   "lien": "https://fr.milesrepublic.com/event/course-nature-10800-kms-st-vulbas-15437",
+   "effort": "À fond, régulier : tu dois finir plus vite que tu n'es parti.",
+   "notes": [
+    "Petite course (66 coureurs en 2026).",
+    "Date à confirmer : dimanche 15 février en 2026. Je l'ai mise au dimanche 14."
+   ]
+  },
+  {
+   "id": "saone",
+   "nom": "Course du bord de Saône",
+   "date": "2027-03-21",
+   "lieu": "Saint-Bernard",
+   "heure": "9 h",
+   "route": "environ 1 h de chez toi",
+   "chiffres": "14 km",
+   "lien": "https://fr.milesrepublic.com/event/course-du-bord-de-saone-4569",
+   "effort": "À fond : régulier, puis tout ce qui te reste sur les 3 derniers km. Bon test avant le Poupet.",
+   "notes": [
+    "Date confirmée. Tarif affiché : 14 €.",
+    "Il y a aussi un semi (238 m de montée) et un 8 km."
+   ]
+  },
+  {
+   "id": "chaveynoz",
+   "nom": "Chaveynoz",
+   "date": "2027-03-28",
+   "lieu": "Chaveyriat",
+   "heure": "10 h 20",
+   "route": "environ 20 min de chez toi",
+   "chiffres": "11,6 km · mi-chemin mi-route",
+   "lien": "https://fr.milesrepublic.com/event/chaveynoz-10506",
+   "effort": "En aisance : c'est la semaine légère, tu cours pour le plaisir.",
+   "notes": [
+    "Il y a aussi un 21,3 km et un 7,3 km.",
+    "Date à confirmer : dimanche 29 mars en 2026. Je l'ai mise au dimanche 28."
+   ]
+  },
+  {
+   "id": "stremy",
+   "nom": "Foulées san-rémoises",
+   "date": "2027-04-17",
+   "lieu": "Saint-Rémy",
+   "heure": "16 h 45",
+   "route": "environ 15 min de chez toi",
+   "chiffres": "11,5 km · nature · 135 m D+",
+   "lien": "https://fr.milesrepublic.com/event/foulees-sanremoises-8951",
+   "effort": "En footing tranquille : le lendemain, c'est Pratz à fond.",
+   "notes": [
+    "Course nature sur les sentiers de Saint-Rémy.",
+    "Date à confirmer : samedi 18 avril en 2026, la veille de Pratz. Je l'ai mise au samedi 17."
+   ]
+  },
+  {
+   "id": "pratz",
+   "nom": "Course de la Passerelle",
+   "date": "2027-04-18",
+   "lieu": "Pratz (Jura)",
+   "heure": "9 h 30",
+   "route": "environ 1 h 15 de chez toi",
+   "chiffres": "12 km · trail · 300 m D+",
+   "lien": "https://fr.milesrepublic.com/event/course-de-la-passerelle-3332",
+   "effort": "À fond dans les montées, prudent dans les descentes : c'est un trail.",
+   "notes": [
+    "Trail dans le Haut-Jura. Il y a aussi un 6 km.",
+    "Date à confirmer : dimanche 19 avril en 2026. Je l'ai mise au dimanche 18."
+   ]
+  },
+  {
+   "id": "foissiat",
+   "nom": "Courses nature du 1er mai",
+   "date": "2027-05-01",
+   "lieu": "Foissiat",
+   "heure": "9 h 30",
+   "route": "environ 10 min de chez toi",
+   "chiffres": "18 km · nature",
+   "lien": "https://fr.milesrepublic.com/event/courses-nature-du-1er-mai-foissiat-5037",
+   "effort": "Allure Poupet : c'est ta répétition générale, deux semaines avant.",
+   "notes": [
+    "Inscription sur place uniquement en 2026 (place du Carouge) : prévois d'arriver tôt.",
+    "Il y a aussi un 8,5 km."
+   ]
+  }
+ ],
+ "note_courses": "Pour t'inscrire : bouton « Infos et inscription » de chaque course. La plupart des inscriptions 2027 ne sont pas encore ouvertes : je vérifie chaque lundi et je te préviens avec le lien dès qu'elles ouvrent."
+}

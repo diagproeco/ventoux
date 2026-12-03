@@ -2,1597 +2,563 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Séances Ventoux 2027</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Séances 2027</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#F5C400">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Ventoux">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
 <style>
-:root{
-  /* La borne kilométrique des cols : calotte jaune, pierre claire, lettrage noir.
-     Une seule colonne pensée pour le téléphone, feuille de route à filets fins. */
-  --pierre:#ECEBE6; --papier:#FAFAF7; --encre:#1B1B18; --encre-2:#56554E; --encre-3:#73716A;
-  --filet:#D8D6CC; --borne:#F5C400; --sur-borne:#1B1B18; --lavis:#F4ECC4;
-  --course:#2A78D6; --velo:#179A6C;
-  --f-titre:"Barlow Condensed","Roboto Condensed","Arial Narrow",sans-serif-condensed,system-ui,sans-serif;
-  --f-texte:"Barlow","Segoe UI",Roboto,system-ui,-apple-system,sans-serif;
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --pierre:#121310; --papier:#1C1D1A; --encre:#EFEDE6; --encre-2:#B9B7AB; --encre-3:#98968B;
-    --filet:#35362F; --borne:#F5C400; --sur-borne:#1B1B18; --lavis:#3A3413;
-    --course:#3987E5; --velo:#199E70;
-    color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --pierre:#121310; --papier:#1C1D1A; --encre:#EFEDE6; --encre-2:#B9B7AB; --encre-3:#98968B;
-  --filet:#35362F; --borne:#F5C400; --sur-borne:#1B1B18; --lavis:#3A3413;
-  --course:#3987E5; --velo:#199E70;
-  color-scheme:dark;
-}
+:root{--jaune:#F5C400;--noir:#1C1C19;--fond:#FAFAF7;--carte:#FFFFFF;--ligne:#E6E4DC;--gris:#6B6A63;--vert:#1F7A4D}
 *{box-sizing:border-box}
-html,body{height:100%}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--pierre);color:var(--encre);font:400 16px/1.45 var(--f-texte);display:flex;flex-direction:column;overflow:hidden}
-button,input{font:inherit;color:inherit}
-button{cursor:pointer;-webkit-tap-highlight-color:transparent}
-a{color:inherit;text-decoration:underline;text-decoration-color:var(--borne);text-decoration-thickness:2px;text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--course);outline-offset:2px}
-[hidden]{display:none!important}
-.ico{display:inline-grid;place-items:center;line-height:0}
-
-#defile{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain}
-.col{max-width:640px;margin:0 auto;background:var(--papier);min-height:100%}
-@media (min-width:660px){.col{border-inline:1px solid var(--filet)}}
-
-/* La borne */
-.calotte{background:var(--borne);color:var(--sur-borne);display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 16px 8px;font:700 16px/1 var(--f-titre);letter-spacing:.1em;text-transform:uppercase}
-.calotte span:last-child{font-weight:600;letter-spacing:.06em}
-.plaque{display:grid;grid-template-columns:1.2fr 1fr 1fr;margin:0;border-bottom:2px solid var(--encre)}
-.plaque div{padding:9px 8px 9px 16px;min-width:0}
-.plaque div+div{border-left:1px solid var(--filet);padding-left:12px}
-.plaque dt{font:600 11px/1.2 var(--f-texte);letter-spacing:.08em;text-transform:uppercase;color:var(--encre-2);white-space:nowrap}
-.plaque dd{margin:3px 0 0;font:700 24px/1 var(--f-titre);letter-spacing:.01em;white-space:nowrap;text-transform:uppercase}
-.plaque dd small{font:600 14px/1 var(--f-titre);letter-spacing:.05em;margin-left:4px}
-
-/* Avis daté */
-.avis{margin:14px 16px 0;padding:10px 12px 10px 14px;border:1.5px solid var(--encre);border-left:7px solid var(--borne);font-size:15px;line-height:1.4}
-.avis b{font-weight:600}
-
-/* Semaine et jours */
-.sem-tete{display:flex;align-items:center;gap:8px;padding:16px 12px 8px 16px}
-.sem-nom{flex:1;min-width:0;margin:0;font:700 19px/1.1 var(--f-titre);letter-spacing:.07em;text-transform:uppercase}
-.sem-nom small{display:block;margin-top:3px;font:500 13.5px/1.3 var(--f-texte);letter-spacing:0;text-transform:none;color:var(--encre-2)}
-.rond{flex:none;width:42px;height:42px;border:1px solid var(--filet);background:transparent;border-radius:50%;display:grid;place-items:center}
-.rond:disabled{opacity:.3;cursor:default}
-.jours{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;padding:0 12px 4px}
-.jour{border:1.5px solid transparent;background:transparent;border-radius:10px;padding:7px 0 6px;display:grid;justify-items:center;gap:2px;min-height:66px}
-.jour .l{font:600 11px/1 var(--f-texte);letter-spacing:.06em;text-transform:uppercase;color:var(--encre-3)}
-.jour .n{font:700 23px/1.05 var(--f-titre)}
-.jour .m{height:12px;display:grid;place-items:center}
-.pt{display:block;width:16px;height:5px;border-radius:3px;background:var(--course)}
-.pt.v{background:var(--velo)}
-.jour.auj{border-color:var(--encre)}
-.jour[aria-pressed="true"]{background:var(--borne);color:var(--sur-borne);border-color:var(--borne)}
-.jour[aria-pressed="true"] .l{color:var(--sur-borne)}
-.jour[aria-pressed="true"] .pt{box-shadow:0 0 0 1.5px var(--sur-borne)}
-.retour{display:block;margin:8px 16px 0;padding:0;border:0;background:none;font-size:14.5px;text-decoration:underline;text-decoration-color:var(--borne);text-decoration-thickness:2px;text-underline-offset:3px}
-
-/* La fiche du jour */
-.fiche{padding:4px 16px 36px}
-.f-tete{position:relative;padding-top:14px}
-.f-date{margin:0 0 4px;font:600 13px/1.2 var(--f-texte);letter-spacing:.08em;text-transform:uppercase;color:var(--encre-2)}
-.f-titre{margin:0;font:700 clamp(36px,11vw,50px)/.95 var(--f-titre);letter-spacing:.005em;text-transform:uppercase;text-wrap:balance}
-.f-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:12px 0 0;font-size:15px;color:var(--encre-2)}
-.sorte{display:inline-flex;align-items:center;gap:7px;font-weight:600;color:var(--encre)}
-.sorte i{width:11px;height:11px;border-radius:50%;background:var(--course)}
-.sorte.v i{background:var(--velo)}
-.badge{font:600 12px/1 var(--f-texte);letter-spacing:.06em;text-transform:uppercase;padding:5px 7px 4px;border:1.5px solid var(--encre);border-radius:3px;color:var(--encre);white-space:nowrap}
-.badge.plein{background:var(--encre);color:var(--papier)}
-.tampon{position:absolute;right:0;top:8px;transform:rotate(-7deg);border:2.5px solid var(--sur-borne);border-radius:6px;padding:6px 10px 4px;font:700 21px/1 var(--f-titre);letter-spacing:.14em;text-transform:uppercase;background:var(--borne);color:var(--sur-borne);box-shadow:0 0 0 2px var(--borne),0 0 0 3.5px var(--sur-borne)}
-@media (prefers-reduced-motion:no-preference){.tampon{animation:pose .2s ease-out}}
-@keyframes pose{from{transform:rotate(-7deg) scale(1.5);opacity:.2}to{transform:rotate(-7deg) scale(1);opacity:1}}
-.actions{display:grid;gap:8px;margin:16px 0 0}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;padding:6px 14px;border:2px solid var(--sur-borne);border-radius:8px;background:var(--borne);color:var(--sur-borne);font:700 19px/1 var(--f-titre);letter-spacing:.09em;text-transform:uppercase}
-.btn.calme{background:transparent;color:var(--encre);border:1px solid var(--filet);font-size:15px;letter-spacing:.07em;min-height:44px}
-.note{margin:14px 0 0;padding:9px 12px;background:var(--lavis);font-size:15px;line-height:1.4}
-.bloc{border-top:1px solid var(--filet);padding:16px 0 2px;margin-top:20px}
-.bloc>h3{margin:0 0 10px;font:700 16px/1.1 var(--f-titre);letter-spacing:.1em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.bloc>h3 small{font:500 13.5px/1.2 var(--f-texte);letter-spacing:0;text-transform:none;color:var(--encre-2);text-align:right}
-.pts{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.pts li{position:relative;padding-left:17px}
-.pts li::before{content:"";position:absolute;left:0;top:.66em;width:8px;height:2px;background:var(--encre)}
-.pas{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:pas}
-.pas li{counter-increment:pas;position:relative;padding-left:32px}
-.pas li::before{content:counter(pas);position:absolute;left:0;top:0;width:22px;height:22px;border:1.5px solid var(--encre);border-radius:50%;font:700 14px/20px var(--f-titre);text-align:center}
-.sourd{color:var(--encre-2);font-size:15px;margin:10px 0 0}
-.resume{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 10px;font-weight:600}
-.pips{display:inline-flex;gap:3px}
-.pips i{width:12px;height:12px;background:var(--encre);border-radius:2px}
-.doses{list-style:none;margin:0;padding:0}
-.doses li{display:grid;grid-template-columns:1fr auto;gap:1px 12px;padding:9px 0;border-top:1px solid var(--filet)}
-.doses li:first-child{border-top:0;padding-top:0}
-.doses .nom{font-weight:600}
-.doses .dose{font:700 17px/1.3 var(--f-titre);letter-spacing:.03em;white-space:nowrap;text-align:right}
-.doses .aide{grid-column:1/-1;color:var(--encre-2);font-size:14.5px}
-.allures{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.allures b{font:700 16px/1 var(--f-titre);letter-spacing:.07em;text-transform:uppercase;margin-right:6px}
-.suite{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;width:100%;margin:16px 0 0;padding:12px 12px 12px 14px;border:1.5px solid var(--encre);border-radius:8px;background:transparent;text-align:left}
-.suite small{display:block;font:600 12px/1.2 var(--f-texte);letter-spacing:.08em;text-transform:uppercase;color:var(--encre-2);margin-bottom:3px}
-.suite b{font:700 21px/1.05 var(--f-titre);letter-spacing:.02em;text-transform:uppercase}
-.champ{display:grid;gap:5px;margin:12px 0 0}
-.champ label{font-weight:600}
-.champ input{width:100%;max-width:240px;padding:10px 12px 9px;border:2px solid var(--encre);border-radius:8px;background:var(--papier);font:700 21px/1.1 var(--f-titre);letter-spacing:.03em}
-.champ small{color:var(--encre-2);font-size:14px}
-
-/* Le plan */
-.intro{padding:16px 16px 4px}
-.intro h2,.prose h2{margin:0 0 8px;font:700 32px/1 var(--f-titre);letter-spacing:.01em;text-transform:uppercase;text-wrap:balance}
-.intro p{margin:6px 0;max-width:62ch}
-.avance{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:12px 0 2px;font-weight:600}
-.avance b{font:700 30px/1 var(--f-titre)}
-.legende{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 12px;font-size:14.5px;color:var(--encre-2)}
-.legende span{display:inline-flex;align-items:center;gap:7px}
-.legende i{width:16px;height:6px;border-radius:0 3px 3px 0;background:var(--course)}
-.legende .v i{background:var(--velo)}
-.phase-tete{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0;padding:10px 16px 8px;background:var(--encre);color:var(--papier);font:700 17px/1.1 var(--f-titre);letter-spacing:.09em;text-transform:uppercase}
-.phase-tete small{font:500 13.5px/1 var(--f-texte);letter-spacing:0;text-transform:none;opacity:.85;white-space:nowrap}
-.phase-txt{margin:0;padding:12px 16px 12px;color:var(--encre-2);font-size:15px}
-.sem{padding:14px 16px 6px;border-top:1px solid var(--filet);scroll-margin-top:44px}
-.sem.ici{box-shadow:inset 6px 0 0 var(--borne)}
-.sem-l1{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:0;font-weight:400}
-.sem-l1 b{font:700 26px/1 var(--f-titre);letter-spacing:.01em}
-.sem-l1 .dates{font-size:14.5px;color:var(--encre-2)}
-.sem-l1 .tot{flex:1 1 auto;text-align:right;font-size:13.5px;color:var(--encre-2);white-space:nowrap;font-variant-numeric:tabular-nums}
-.barre{display:flex;gap:2px;height:6px;margin:9px 0 6px}
-.barre span{display:block;height:100%;min-width:2px;background:var(--course)}
-.barre span.v{background:var(--velo)}
-.barre span:last-child{border-radius:0 3px 3px 0}
-.lignes{list-style:none;margin:0;padding:0}
-.lignes button{display:grid;grid-template-columns:62px 1fr 22px;align-items:center;gap:8px;width:100%;min-height:44px;padding:8px 0;border:0;border-top:1px solid var(--filet);background:none;text-align:left}
-.lignes li:first-child button{border-top:0}
-.lignes .quand{font-size:14px;color:var(--encre-2);white-space:nowrap}
-.lignes .quoi{display:flex;align-items:center;gap:9px;font-weight:500;min-width:0}
-.lignes .quoi i{flex:none;width:9px;height:9px;border-radius:50%;background:var(--course)}
-.lignes .quoi i.v{background:var(--velo)}
-.lignes .auj .quoi{font-weight:600}
-.petit{font-size:14px;color:var(--encre-2);margin:0;padding:14px 16px 28px}
-
-/* Pages de référence */
-.prose{padding:16px 16px 40px}
-.prose h2{margin-top:34px}
-.prose h2:first-child{margin-top:0}
-.prose h3{margin:24px 0 10px;padding-top:16px;border-top:1px solid var(--filet);font:700 16px/1.15 var(--f-titre);letter-spacing:.1em;text-transform:uppercase}
-.prose h2+h3{border-top:0;padding-top:0;margin-top:14px}
-.prose .bloc{margin-top:16px}
-.prose .bloc>h3{margin:0 0 10px;padding:0;border:0}
-.prose p{margin:8px 0;max-width:62ch}
-.prose .pts,.prose .pas{margin:10px 0}
-.chapo{font-size:17px}
-.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px;padding:0;list-style:none}
-.sommaire a{display:block;padding:7px 11px 6px;border:1.5px solid var(--encre);border-radius:999px;text-decoration:none;font:600 13.5px/1 var(--f-texte)}
-.rangs{margin:8px 0;padding:0;list-style:none}
-.rangs li{padding:11px 0;border-top:1px solid var(--filet)}
-.rangs li:first-child{border-top:0;padding-top:4px}
-.rangs li.ici{box-shadow:inset 6px 0 0 var(--borne);padding-left:14px}
-.rangs b{display:block;font-weight:600}
-.rangs .chiffre{float:right;margin-left:12px;font:700 19px/1.2 var(--f-titre);letter-spacing:.03em;white-space:nowrap}
-.rangs span{display:block;color:var(--encre-2);font-size:15px}
-.rangs em{font-style:normal;font-weight:600;color:var(--encre)}
-.tablo{overflow-x:auto;margin:10px 0}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th{font:600 12px/1.25 var(--f-texte);letter-spacing:.06em;text-transform:uppercase;color:var(--encre-2);text-align:left}
-th,td{padding:9px 12px 9px 0;border-top:1px solid var(--filet);vertical-align:top}
-tr:first-child th{border-top:0}
-tr.ici td{background:var(--lavis)}
-tr.ici td:first-child{box-shadow:inset 6px 0 0 var(--borne);padding-left:12px}
-td:first-child{font-weight:600}
-.cles{display:grid;grid-template-columns:repeat(3,1fr);margin:14px 0 6px;border-block:2px solid var(--encre)}
-.cles div{padding:9px 8px 8px 0}
-.cles div+div{border-left:1px solid var(--filet);padding-left:12px}
-.cles dt{font:600 11px/1.2 var(--f-texte);letter-spacing:.08em;text-transform:uppercase;color:var(--encre-2)}
-.cles dd{margin:3px 0 0;font:700 24px/1 var(--f-titre);white-space:nowrap}
-.cles dd small{font:600 14px/1 var(--f-titre);letter-spacing:.05em;text-transform:uppercase;margin-left:3px}
-figure{margin:16px 0 8px}
-figcaption{font-size:14px;color:var(--encre-2);margin-top:6px}
-.profil{display:block;width:100%;height:auto}
-.profil text{font:500 11px var(--f-texte);fill:var(--encre-2)}
-.profil .fort{font:700 12.5px var(--f-titre);letter-spacing:.05em;fill:var(--encre)}
-.coche{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;padding:11px 0;border-top:1px solid var(--filet)}
-.coche:first-of-type{border-top:0}
-.coche input{width:24px;height:24px;margin:0;accent-color:var(--encre)}
-.minuteur{display:inline-flex;align-items:center;gap:7px;margin:8px 0 2px;padding:8px 13px 7px;border:1.5px solid var(--encre);border-radius:999px;background:transparent;font:700 15px/1 var(--f-titre);letter-spacing:.07em;text-transform:uppercase}
-.minuteur[data-etat="marche"]{background:var(--encre);color:var(--papier);font-variant-numeric:tabular-nums}
-.minuteur[data-etat="fini"]{background:var(--borne);color:var(--sur-borne);border-color:var(--sur-borne)}
-.sources{font-size:15px}
-
-/* Onglets */
-#onglets{flex:none;background:var(--papier);border-top:1px solid var(--filet);padding-bottom:env(safe-area-inset-bottom,0px)}
-#onglets ul{max-width:640px;margin:0 auto;padding:0;list-style:none;display:grid;grid-template-columns:repeat(5,1fr)}
-#onglets a{display:grid;justify-items:center;gap:3px;padding:6px 2px 7px;border-top:4px solid transparent;margin-top:-1px;color:var(--encre-3);text-decoration:none;font:600 12px/1.1 var(--f-texte);letter-spacing:.02em}
-#onglets a[aria-current="page"]{color:var(--encre);border-top-color:var(--borne)}
+html,body{margin:0;background:var(--fond);color:var(--noir);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-text-size-adjust:100%}
+body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+button{font:inherit;color:inherit;cursor:pointer}
+.page{max-width:560px;margin:0 auto;padding:0 16px}
+header{background:var(--noir);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 0 14px}
+header h1{margin:0;font-size:21px;line-height:1.2}
+header p{margin:2px 0 10px;color:#CFCDC4;font-size:14px}
+.decompte{display:flex;gap:8px;flex-wrap:wrap}
+.decompte span{background:#2E2E29;border-radius:999px;padding:5px 11px;font-size:13px;font-weight:600}
+.decompte b{color:var(--jaune)}
+h2{font-size:17px;margin:22px 0 10px}
+.carte{background:var(--carte);border:1px solid var(--ligne);border-radius:16px;padding:16px;margin-bottom:12px}
+.carte.jour{border:2px solid var(--noir)}
+.carte.competition{background:var(--jaune);border-color:var(--jaune)}
+main.page{padding-top:14px}
+.sur{font-size:13px;color:var(--gris);margin:0 0 6px}
+.titre{font-size:20px;font-weight:700;margin:6px 0 2px}
+.duree{font-size:15px;color:var(--gris);margin:0 0 10px}
+.carte.competition .duree,.carte.competition .sur{color:#3A3000}
+ul.detail{margin:0;padding-left:20px}
+ul.detail li{margin:0 0 7px;line-height:1.45;font-size:16px}
+.allure{background:#F3F2EC;border-radius:10px;padding:9px 11px;font-size:14px;margin-top:10px;line-height:1.4}
+.carte.competition .allure{background:rgba(255,255,255,.55)}
+.gainage{font-size:14px;color:var(--gris);margin-top:10px}
+.lien-txt{border:0;background:none;padding:0;font:inherit;color:var(--noir);text-decoration:underline;text-underline-offset:2px}
+.badge{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px;letter-spacing:.2px}
+.b-course{background:#FFF1BA;color:#5E4900}
+.b-velo{background:#E2ECFF;color:#1E4FA3}
+.b-cle{background:var(--noir);color:var(--jaune)}
+.b-repos{background:#EFEEE8;color:var(--gris)}
+.b-competition{background:var(--noir);color:var(--jaune)}
+.b-prepa{background:var(--jaune);color:var(--noir)}
+.fait{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:14px;padding:13px;border-radius:12px;border:2px solid var(--noir);background:#fff;font-weight:700;font-size:16px}
+.fait.ok{background:var(--vert);border-color:var(--vert);color:#fff}
+.actions2{display:flex;gap:8px;margin-top:8px}
+.actions2 button{flex:1;padding:11px 6px;border-radius:12px;border:1px solid var(--ligne);background:#fff;font-weight:600;font-size:15px}
+.choix{margin-top:14px;border-top:1px solid var(--ligne);padding-top:12px}
+.choix .jours{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.choix .jours button{border:1px solid var(--ligne);background:#fff;border-radius:10px;padding:9px 6px;text-align:center;line-height:1.25;min-width:0}
+.choix .jours b{display:block;font-size:14px}
+.choix .jours small{display:block;font-size:12px;color:var(--gris);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.note-dep{font-size:13px;color:var(--gris);margin:-6px 0 10px}
+.saute{background:#F3F2EC;border-radius:10px;padding:10px 12px;font-size:14px;margin-top:12px;line-height:1.45}
+.info{background:#FFF8D9;border:1px solid #F0DE8A;border-radius:14px;padding:12px 14px;font-size:15px;line-height:1.45;margin-bottom:12px}
+.info b{display:block;margin-bottom:2px}
+.semnav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:22px 0 10px}
+.semnav h2{margin:0;text-align:center;flex:1}
+.semnav button{border:1px solid var(--ligne);background:#fff;border-radius:10px;width:44px;height:40px;font-size:20px;line-height:1}
+.semnav button:disabled{opacity:.3}
+.liste{background:#fff;border:1px solid var(--ligne);border-radius:16px;overflow:hidden;margin-bottom:12px}
+.ligne{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--ligne);padding:12px 14px;min-height:56px}
+.ligne:last-child{border-bottom:0}
+.ligne.auj{background:#FFF8D9}
+.ligne .j{width:54px;flex:none;font-size:13px;color:var(--gris);line-height:1.25}
+.ligne .j b{display:block;color:var(--noir);font-size:15px}
+.ligne .t{flex:1;min-width:0}
+.ligne .t div{font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ligne .t small{color:var(--gris);font-size:13px}
+.coche{width:24px;height:24px;flex:none;border-radius:50%;border:2px solid var(--ligne)}
+.coche.ok{background:var(--vert);border-color:var(--vert);position:relative}
+.coche.ok:after{content:"";position:absolute;left:7px;top:3px;width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.coche.non{background:#EFEEE8;border-color:#D9D7CE;position:relative}
+.coche.non:after{content:"";position:absolute;left:5px;right:5px;top:9.5px;height:2.5px;border-radius:2px;background:#9A988F}
+.btn-gris{display:block;width:100%;padding:12px;border-radius:12px;border:1px solid var(--ligne);background:#fff;font-weight:600;font-size:15px;margin:0 0 10px}
+.progres{font-size:14px;color:var(--gris);margin:4px 0 0}
+.astuce{font-size:13px;color:var(--gris);margin:10px 0 0;line-height:1.45}
+.barre{height:8px;background:var(--ligne);border-radius:99px;overflow:hidden;margin-top:6px}
+.barre i{display:block;height:100%;background:var(--vert)}
+.phase{margin-bottom:18px}
+.phase p{margin:0 0 10px;color:var(--gris);font-size:14px;line-height:1.4}
+details.sem{background:#fff;border:1px solid var(--ligne);border-radius:14px;margin-bottom:8px;overflow:hidden}
+details.sem summary{list-style:none;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600;font-size:15px}
+details.sem summary::-webkit-details-marker{display:none}
+details.sem summary small{color:var(--gris);font-weight:400}
+details.sem .liste{border:0;border-top:1px solid var(--ligne);border-radius:0;margin:0}
+.tag{font-size:12px;font-weight:700;color:#5E4900;background:#FFF1BA;border-radius:99px;padding:2px 8px;white-space:nowrap}
+.progs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 8px}
+.prog{border:1px solid var(--ligne);background:#fff;border-radius:12px;padding:10px 6px;text-align:center;line-height:1.25}
+.prog b{display:block;font-size:22px}
+.prog span{display:block;font-size:13px}
+.prog small{display:block;font-size:11px;color:var(--vert);font-weight:700;margin-top:4px}
+.prog.actif{border:2px solid var(--noir);background:#FFF8D9}
+.exo{display:grid;grid-template-columns:1fr auto;column-gap:10px;row-gap:8px;align-items:start;padding:12px 0;border-bottom:1px solid var(--ligne);font-size:15px}
+.fig{grid-column:1/-1;display:block;width:100%;height:120px;background:#F6F5F0;border-radius:12px;overflow:hidden}
+.fig svg{display:block;width:100%;height:100%}
+.m-fig{width:min(340px,86vw);height:190px;margin:0 auto 12px}
+.m-fig svg{display:block;width:100%;height:100%}
+.exo:last-child{border-bottom:0}
+.exo small{display:block;color:var(--gris);font-size:13px;margin-top:2px;line-height:1.35}
+.exo b{white-space:nowrap}
+.gros{display:block;width:100%;padding:15px;border:0;border-radius:12px;background:var(--jaune);font-weight:800;font-size:18px;margin:6px 0 12px}
+.minuteur{position:fixed;inset:0;background:var(--noir);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;z-index:30}
+.minuteur[hidden]{display:none}
+.minuteur .nom{font-size:26px;font-weight:800;margin:0 0 6px}
+.minuteur .aide{color:#CFCDC4;font-size:16px;max-width:420px;line-height:1.45;min-height:46px}
+.minuteur .sec{font-size:96px;font-weight:800;color:var(--jaune);font-variant-numeric:tabular-nums;margin:12px 0}
+.minuteur .suite{color:#CFCDC4;font-size:15px;margin-bottom:22px}
+.minuteur .btns{display:flex;gap:10px;width:100%;max-width:420px}
+.minuteur .btns button{flex:1;padding:14px;border-radius:12px;border:2px solid #fff;background:none;color:#fff;font-weight:700;font-size:16px}
+.minuteur .btns button.prim{background:var(--jaune);border-color:var(--jaune);color:var(--noir)}
+.course-carte .chiffres{font-weight:700;margin:4px 0 8px}
+.lien{display:inline-block;margin-top:8px;padding:11px 14px;border-radius:10px;background:var(--noir);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.lien.gris{border:0;background:#EFEEE8;color:var(--noir)}
+.feuille{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.feuille[hidden]{display:none}
+.feuille .panneau{background:var(--fond);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;padding:14px 16px calc(18px + env(safe-area-inset-bottom))}
+.feuille .haut{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.feuille .haut button{border:0;background:#EFEEE8;border-radius:10px;padding:9px 13px;font-weight:700}
+.feuille .nav{display:flex;gap:8px;margin-top:10px}
+.feuille .nav button{flex:1;padding:11px;border-radius:10px;border:1px solid var(--ligne);background:#fff;font-weight:600}
+nav.onglets{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--ligne);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:10}
+nav.onglets .in{display:flex;width:100%;max-width:560px}
+nav.onglets button{flex:1;border:0;background:none;padding:12px 4px 13px;font-size:14px;font-weight:600;color:var(--gris);border-top:3px solid transparent}
+nav.onglets button.actif{color:var(--noir);border-top-color:var(--jaune)}
+.vue[hidden]{display:none}
+.vide{color:var(--gris);text-align:center;padding:40px 0}
 </style>
 </head>
 <body>
-<div id="defile">
-<div class="col">
-
-<header class="borne">
-  <div class="calotte"><span>Mont Ventoux</span><span>dim. 4 juillet 2027</span></div>
-  <dl class="plaque">
-    <div><dt id="b1-l">Sommet à</dt><dd id="b1">–</dd></div>
-    <div><dt id="b2-l">Semaine</dt><dd id="b2">–</dd></div>
-    <div><dt id="b3-l">Phase</dt><dd id="b3">–</dd></div>
-  </dl>
+<header>
+  <div class="page">
+    <h1 id="titre">Séances 2027</h1>
+    <p id="soustitre"></p>
+    <div class="decompte" id="decompte"></div>
+  </div>
 </header>
 
-<main>
-
-<!-- SÉANCE -->
-<section class="vue" id="vue-seance" aria-label="La séance du jour">
-  <div id="avis"></div>
-  <div class="sem-tete">
-    <button class="rond" id="sem-avant" type="button" aria-label="Semaine d'avant"></button>
-    <p class="sem-nom" id="sem-nom"></p>
-    <button class="rond" id="sem-apres" type="button" aria-label="Semaine d'après"></button>
-  </div>
-  <div class="jours" id="jours" role="group" aria-label="Jours de la semaine"></div>
-  <button class="retour" id="retour" type="button" hidden>Revenir à aujourd'hui</button>
-  <article class="fiche" id="fiche"></article>
-</section>
-
-<!-- PLAN -->
-<section class="vue" id="vue-plan" aria-label="Le plan complet" hidden>
-  <div class="intro">
-    <h2>Le plan, 32 semaines</h2>
-    <p>Du lundi 23 novembre au dimanche 4 juillet. Le vélo porte la reprise, la course à pied passe devant mi-février, puis tout se concentre sur la montée.</p>
-    <p>Une semaine sur quatre est allégée : tu en fais moins pour encaisser le travail. Décale les jours comme ça t'arrange, avec 2 règles : un jour de repos complet par semaine, et jamais deux séances clés de suite.</p>
-    <p class="avance" id="avance"></p>
-    <p class="legende"><span><i></i>Course à pied</span><span class="v"><i></i>Vélo</span><span>Touche une séance pour l'ouvrir</span></p>
-  </div>
-  <div id="liste-plan"></div>
-  <p class="petit" id="sync"></p>
-</section>
-
-<!-- MANGER -->
-<section class="vue" id="vue-manger" aria-label="Manger" hidden>
-<div class="prose">
-  <h2>Manger</h2>
-  <ul class="sommaire">
-    <li><a href="#m-regime" data-vers="m-regime">Régime</a></li>
-    <li><a href="#m-effort" data-vers="m-effort">Pendant l'effort</a></li>
-    <li><a href="#m-pates" data-vers="m-pates">Pâtes de fruits</a></li>
-    <li><a href="#m-barres" data-vers="m-barres">Barres</a></li>
-    <li><a href="#m-boissons" data-vers="m-boissons">Boissons</a></li>
-  </ul>
-  <div class="bloc" id="manger-jour"></div>
-
-  <h2 id="m-regime">Ton régime calé sur l'entraînement</h2>
-  <p>Les jours sans séance, tu gardes ton régime actuel, environ 1 600 kcal. Les jours d'entraînement, tu ajoutes des portions recharge selon la durée : rester à 1 600 kcal avec ce plan, c'est risquer de te vider et de te blesser.</p>
-
-  <h3>Jour sans séance : ta journée habituelle</h3>
-  <ul class="pts">
-    <li>Petit-déj vers 6h : 3 œufs, 1 tranche de pain de mie complet, 1 fruit, café ou thé sans sucre.</li>
-    <li>Midi : 1 assiette creuse bien remplie du plat de la semaine.</li>
-    <li>Encas de 16-17h : 2 œufs durs, 10 amandes, 1 fruit ou 1 yaourt.</li>
-    <li>Soir : 1 assiette plus légère du plat, avec 1 skyr ou 1 yaourt nature.</li>
-  </ul>
-
-  <h3>La portion recharge (environ 300 kcal), au choix</h3>
-  <ul class="pts">
-    <li>2 tranches de pain de mie complet et 1 banane.</li>
-    <li>150 g de riz ou de pâtes cuits et 1 skyr.</li>
-    <li>1 skyr, 1 banane et 10 amandes.</li>
-  </ul>
-
-  <h3>Combien de portions selon la séance</h3>
-  <ul class="rangs">
-    <li><span class="chiffre">1 portion</span><b>Moins de 1h15</b><span>Footing, côtes, vélo court. Après la séance, ou la banane avant si tu as faim.</span></li>
-    <li><span class="chiffre">2 portions</span><b>De 1h15 à 2h</b><span>Sortie longue, vélo. 1 au repas d'avant, 1 dans l'heure qui suit.</span></li>
-    <li><span class="chiffre">3 portions</span><b>Plus de 2h</b><span>1 avant, 1 juste après, 1 au repas suivant.</span></li>
-  </ul>
-  <p>Ce que tu manges pendant l'effort vient en plus et ne compte pas dans le régime.</p>
-
-  <h3>Ça évolue avec le plan</h3>
-  <ul class="rangs" id="periodes">
-    <li data-de="2026-11-23" data-a="2027-03-14"><span class="chiffre">Rien en plus</span><b>23 nov. → 14 mars</b><span>Phases 1 et 2. Perte visée : 800 g à 1 kg par semaine.</span></li>
-    <li data-de="2027-03-15" data-a="2027-06-13"><span class="chiffre">+ 1 portion</span><b>15 mars → 13 juin</b><span>Phases 3 et 4. Chaque jour, même sans séance. Perte visée : 500 à 700 g par semaine.</span></li>
-    <li data-de="2027-06-14" data-a="2027-07-04"><span class="chiffre">+ 2 portions</span><b>14 juin → 4 juil.</b><span>Affûtage. Chaque jour, même sans séance. Poids stable.</span></li>
-  </ul>
-  <p>Plus la charge monte, plus un gros déficit coûte cher : muscle perdu, séances ratées, blessure. Tu restes dans ton objectif et tu arrives en juillet avec de l'énergie.</p>
-
-  <h3>Autour des séances</h3>
-  <ul class="pts">
-    <li>Séance le soir : l'encas de 16-17h sert de carburant. Si la séance est longue, prends la banane de la recharge avant.</li>
-    <li>Footing facile tôt le matin, moins d'1h : possible à jeun avec un verre d'eau, petit-déj juste après.</li>
-    <li>Séance clé ou sortie longue le matin : petit-déj 1h30 à 2h avant, avec 1 tranche de pain en plus.</li>
-    <li>Dans l'heure après chaque séance : des protéines et des glucides, par exemple skyr, fruit et pain, ou ton repas si c'est l'heure.</li>
-    <li>Le soir après une grosse séance, le pain est permis, comme d'habitude.</li>
-    <li>La recharge s'ajoute au plat de légumes, elle ne le remplace pas.</li>
-  </ul>
-
-  <h3 id="m-effort">Pendant l'effort</h3>
-  <p>1 prise = environ 25 g de sucres : 1 gel, ou 1 banane, ou 2 carrés de pâte de fruits, ou 1 barre maison.</p>
-  <ul class="rangs">
-    <li><b>Moins de 1h15</b><span><em>Manger :</em> rien, pas besoin. C'est autant de gagné sur le régime.</span><span><em>Boire :</em> de l'eau si tu as soif.</span></li>
-    <li><b>De 1h15 à 2h</b><span><em>Manger :</em> 1 prise toutes les 40 min, à partir de 40 min.</span><span><em>Boire :</em> quelques gorgées toutes les 15 min.</span></li>
-    <li><b>Plus de 2h</b><span><em>Manger :</em> 1 prise toutes les 25 à 30 min, à partir de 30 min.</span><span><em>Boire :</em> environ 500 ml par heure, avec du sel l'été.</span></li>
-  </ul>
-  <p>À partir de mai, sur les sorties longues, prends exactement ce que tu prendras le jour J, pour habituer ton ventre.</p>
-
-  <h3>Le suivi</h3>
-  <ul class="pts">
-    <li>Pèse-toi 1 fois par semaine, le même jour, au réveil.</li>
-    <li>Plus de 1 kg perdu par semaine pendant 2 semaines, avec de la fatigue ou des séances dures : ajoute 1 portion recharge par jour.</li>
-    <li>Moins de 300 g perdus par semaine pendant 3 semaines : les jours sans séance, saute les amandes et le fruit de l'encas.</li>
-    <li>Fatigue qui dure malgré le repos, souvent malade, vertiges, douleurs qui traînent : mange plus, et parles-en à ton médecin si ça ne passe pas.</li>
-  </ul>
-
-  <h2>Tes ravitos maison</h2>
-  <p>2 carrés de pâte de fruits ou 1 barre = 1 prise. Les barres pour le vélo et les sorties tranquilles, les pâtes de fruits quand ça monte fort et le jour J.</p>
-
-  <h3 id="m-pates">Pâtes de fruits express (20 carrés, soit 10 prises)</h3>
-  <p><b>Il te faut</b></p>
-  <ul class="pts">
-    <li>400 g de compote de pommes sans sucres ajoutés (4 petits pots de 100 g)</li>
-    <li>200 g de sucre en poudre</li>
-    <li>4 g d'agar-agar (2 sachets de 2 g, rayon pâtisserie)</li>
-    <li>1 grande cuillère de jus de citron</li>
-  </ul>
-  <ol class="pas">
-    <li>Mets une feuille de papier cuisson dans un plat carré d'environ 20 cm.</li>
-    <li>Dans une casserole, feu éteint, mélange la compote, le sucre et l'agar-agar avec une cuillère en bois.</li>
-    <li>Allume à feu moyen et remue sans arrêt jusqu'à ce que ça bouillonne, environ 5 min.</li>
-    <li>Laisse bouillir 2 min en remuant sans arrêt. Attention, ça peut gicler.<br><button class="minuteur" type="button" data-sec="120" data-nom="2 min">Lancer 2 min</button></li>
-    <li>Éteins le feu, ajoute le jus de citron et mélange.</li>
-    <li>Verse tout de suite dans le plat et étale avec le dos de la cuillère : ça prend vite en refroidissant.</li>
-    <li>Laisse refroidir 30 min sur le plan de travail, puis 2h au frigo.<br><button class="minuteur" type="button" data-sec="1800" data-nom="30 min">Lancer 30 min</button> <button class="minuteur" type="button" data-sec="7200" data-nom="2h">Lancer 2h</button></li>
-    <li>Sors le bloc en tirant le papier et coupe-le en 20 carrés : 4 bandes dans un sens, 5 dans l'autre.</li>
-    <li>Range les carrés au frigo dans une boîte fermée, 5 jours maximum. Pour une sortie, mets 2 carrés par prise dans un petit sachet.</li>
-  </ol>
-  <p>Elles ne fondent pas à la chaleur. Tu peux remplacer la compote de pommes par une autre compote sans sucres ajoutés, pomme-abricot ou pomme-fraise.</p>
-
-  <h3 id="m-barres">Barres avoine, dattes et banane (10 barres, soit 10 prises)</h3>
-  <p><b>Il te faut</b></p>
-  <ul class="pts">
-    <li>150 g de flocons d'avoine</li>
-    <li>150 g de dattes dénoyautées</li>
-    <li>2 bananes bien mûres</li>
-    <li>50 g d'amandes</li>
-    <li>1 petite cuillère de cannelle</li>
-  </ul>
-  <ol class="pas">
-    <li>Allume le four à 220 °C en chaleur tournante (le ventilateur dans un rond, juste à droite du 0).</li>
-    <li>Coupe les dattes en petits morceaux avec un couteau ou des ciseaux.</li>
-    <li>Hache grossièrement les amandes au couteau.</li>
-    <li>Dans un saladier, écrase les bananes à la fourchette jusqu'à avoir une purée.</li>
-    <li>Ajoute les flocons, les dattes, les amandes et la cannelle. Mélange bien : la pâte doit coller.</li>
-    <li>Mets du papier cuisson dans un plat d'environ 20 cm. Étale la pâte et tasse-la fort avec le dos d'une cuillère, sur 2 cm d'épaisseur.</li>
-    <li>Enfourne 20 min.<br><button class="minuteur" type="button" data-sec="1200" data-nom="20 min">Lancer 20 min</button></li>
-    <li>Vérifie au couteau : planté au milieu, il doit ressortir presque propre, et le dessus doit être doré. Sinon, 5 min de plus.<br><button class="minuteur" type="button" data-sec="300" data-nom="5 min">Lancer 5 min</button></li>
-    <li>Laisse refroidir complètement dans le plat, au moins 1h, sinon les barres cassent.<br><button class="minuteur" type="button" data-sec="3600" data-nom="1h">Lancer 1h</button></li>
-    <li>Coupe en 10 barres. Garde-les au frigo dans une boîte, 4 jours maximum, ou congèle-les une par une en sacs de congélation, pour 3 mois.</li>
-  </ol>
-
-  <h3 id="m-boissons">Les boissons maison (1 bidon de 500 ml = 1 prise)</h3>
-  <ul class="pts">
-    <li>Bidon au jus, toute l'année : 250 ml de jus de pomme ou de raisin, 250 ml d'eau, 1 pincée de sel.</li>
-    <li>Bidon citron, l'été : 500 ml d'eau, 2 grandes cuillères de sucre, le jus d'1 citron, 1 pincée de sel.</li>
-    <li>Bidon chaud, l'hiver à vélo : 500 ml de thé léger tiède dans un bidon isotherme, avec 2 grandes cuillères de sucre ou de miel.</li>
-    <li>Récup après une grosse séance, qui compte comme 1 portion recharge : 1 skyr, 1 banane et 200 ml de lait au mixeur. Sans mixeur : un grand bol de lait (400 ml) avec 3 petites cuillères de cacao sucré.</li>
-  </ul>
-  <p>Le sel ne se sent pas : il compense ce que tu perds en transpirant.</p>
-  <p class="sourd">Petite cuillère = cuillère à café, grande cuillère = cuillère à soupe.</p>
-</div>
-</section>
-
-<!-- COURSE -->
-<section class="vue" id="vue-course" aria-label="La course" hidden>
-<div class="prose">
-  <h2>La course</h2>
-  <p class="chapo">Dimanche 4 juillet 2027, de Bédoin (environ 300 m) jusqu'au sommet du Ventoux. Départ à 8h.</p>
-  <dl class="cles">
-    <div><dt>Distance</dt><dd>21,6<small>km</small></dd></div>
-    <div><dt>Dénivelé</dt><dd>1 610<small>m</small></dd></div>
-    <div><dt>Sommet</dt><dd>1 910<small>m</small></dd></div>
-  </dl>
-
-  <figure>
-    <svg class="profil" viewBox="0 0 360 196" role="img" aria-label="Profil simplifié de la course : 3 parties, de plus en plus raides, de Bédoin au sommet.">
-      <path d="M34 150 L116.2 129.9 L239.6 66.8 L330 30 L330 160 L34 160 Z" fill="var(--encre)" opacity=".1"/>
-      <path d="M34 160 H330" stroke="var(--filet)" stroke-width="1"/>
-      <path d="M116.2 129.9 V160 M239.6 66.8 V160" stroke="var(--filet)" stroke-width="1"/>
-      <path d="M34 150 L116.2 129.9 L239.6 66.8 L330 30" fill="none" stroke="var(--encre)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      <g fill="var(--encre)" stroke="var(--papier)" stroke-width="2">
-        <circle cx="34" cy="150" r="5"><title>Bédoin, km 0, environ 300 m</title></circle>
-        <circle cx="116.2" cy="129.9" r="5"><title>Saint-Estève, km 6</title></circle>
-        <circle cx="239.6" cy="66.8" r="5"><title>Chalet Reynard, km 15</title></circle>
-        <circle cx="330" cy="30" r="5" fill="var(--borne)" stroke="var(--encre)"><title>Sommet, km 21,6, 1 910 m</title></circle>
-      </g>
-      <g fill="var(--encre)">
-        <rect x="113.2" y="157" width="6" height="6"><title>Ravito au km 6 : boisson</title></rect>
-        <rect x="181.7" y="157" width="6" height="6"><title>Ravito au km 11 : boisson et solide</title></rect>
-        <rect x="236.6" y="157" width="6" height="6"><title>Ravito au km 15 : boisson et solide</title></rect>
-        <rect x="277.7" y="157" width="6" height="6"><title>Ravito au km 18 : boisson</title></rect>
-      </g>
-      <text x="30" y="145" text-anchor="end">300 m</text>
-      <text class="fort" x="336" y="19" text-anchor="end">1 910 M</text>
-      <text class="fort" x="75" y="124" text-anchor="middle">4,5 %</text>
-      <text class="fort" x="170" y="86" text-anchor="middle">9,4 %</text>
-      <text class="fort" x="278" y="38" text-anchor="middle">8 %</text>
-      <text x="28" y="177">km 0</text><text x="28" y="190">Bédoin</text>
-      <text x="116.2" y="177" text-anchor="middle">km 6</text><text x="116.2" y="190" text-anchor="middle">Saint-Estève</text>
-      <text x="239.6" y="177" text-anchor="middle">km 15</text><text x="239.6" y="190" text-anchor="middle">Chalet Reynard</text>
-      <text x="336" y="177" text-anchor="end">km 21,6</text><text x="336" y="190" text-anchor="end">Sommet</text>
-    </svg>
-    <figcaption>Profil simplifié, pentes moyennes approximatives. Les carrés noirs sont les ravitos : km 6 (boisson), km 11 et km 15 (boisson et solide), km 18 (boisson), puis au sommet.</figcaption>
-  </figure>
-
-  <h3>La course partie par partie</h3>
-  <ul class="rangs">
-    <li><span class="chiffre">env. 4,5 %</span><b>Km 0 à 6 · Bédoin → Saint-Estève</b><span>Ça monte doucement : le piège où tout le monde part trop vite.</span><span><em>Ta consigne :</em> facile, tu dois te sentir trop lent. Partir vite ici se paie dans la forêt.</span></li>
-    <li><span class="chiffre">env. 9,4 %</span><b>Km 6 à 15 · Saint-Estève → Chalet Reynard</b><span>La forêt, sans replat : le cœur de la course.</span><span><em>Ta consigne :</em> allure Ventoux. Course lente, marche active dès que l'effort devient soutenu.</span></li>
-    <li><span class="chiffre">env. 8 %</span><b>Km 15 à 21,6 · Chalet Reynard → sommet</b><span>Paysage lunaire, vent, environ 10 °C de moins qu'en bas.</span><span><em>Ta consigne :</em> relance si tu as du jus. Avec le vent, abrite-toi derrière un autre coureur.</span></li>
-  </ul>
-  <p>Pour 3h15, les repères sont environ : km 6 en 48 min, km 15 en 2h17, sommet en 3h15. Ton test du Colombier te donnera tes propres repères.</p>
-
-  <h3>Règles de l'édition 2026, à reconfirmer pour 2027</h3>
-  <ul class="pts">
-    <li>Départ à 8h, route fermée à la circulation de 7h30 à 13h.</li>
-    <li>Barrières horaires : 2h30 au Chalet Reynard (km 15), 3h40 au sommet.</li>
-    <li>Ravitos : km 6 (boisson), km 11 (boisson et solide), km 15 (boisson et solide), km 18 (boisson), puis au sommet.</li>
-    <li>Navettes en bus du sommet jusqu'à Bédoin (5 € en 2026).</li>
-  </ul>
-
-  <h3>Inscription 2027 : tirage au sort, gratuit</h3>
-  <p>Inscription au tirage jusqu'au dimanche 22 novembre 23h59, résultats par mail le mardi 24 novembre à partir de 12h. Si tu es tiré, tu as jusqu'au jeudi 26 novembre 23h59 pour finaliser et payer, sinon le dossard est réattribué. Leur FAQ parle aussi du 25 : finalise dès le mail. En 2026, il y avait plus de 10 000 demandes pour 1 500 places.</p>
-  <div id="inscription">
-    <label class="coche"><input type="checkbox" id="c-tirage" data-coche="tirage"><span>M'inscrire au tirage sur <a href="https://www.finishers.com/book/event/PpC7u" target="_blank" rel="noopener">Finishers</a> avant dimanche 22 novembre 23h59.</span></label>
-    <label class="coche"><input type="checkbox" id="c-paiement" data-coche="paiement"><span>Si je suis tiré au sort : finaliser et payer dès le mail, avant jeudi 26 novembre 23h59.</span></label>
-    <label class="coche"><input type="checkbox" id="c-pps" data-coche="pps"><span>Prendre le <a href="https://pps.athle.fr/" target="_blank" rel="noopener">Pass Prévention Santé</a> de la FFA, obligatoire sans licence FFA : 5 €, valable 1 an.</span></label>
-  </div>
-  <p>Pas tiré au sort ? Les dossards non confirmés sont réattribués à partir du 27 novembre, et participer augmente tes chances pour 2028. Le plan reste le même : tu montes le Ventoux par tes propres moyens, ou on cale une autre course de montée début juillet.</p>
-
-  <h3>Tes temps sur la montée test</h3>
-  <p>Le Mont July depuis Ceyzériat, 3,6 km, à fond mais régulier. Ton temps doit baisser d'un test à l'autre.</p>
-  <div id="tests"></div>
-
-  <h3>Le test du Grand Colombier (samedi 22 mai)</h3>
-  <p>Depuis Culoz jusqu'au col : 17,4 km et 1 250 m de dénivelé, 7,3 % de moyenne et jusqu'à 11 %. Monte-le à l'allure Ventoux avec le ravito du jour J. Fais-toi redescendre en voiture, ou redescends en marchant : la descente en courant casse les cuisses.</p>
-  <div id="colombier"></div>
-  <p>C'est une estimation grossière, et tu progresseras encore d'ici juillet. Au-delà de 2h40 au Colombier, on renforce la montée et la marche active dans les semaines suivantes.</p>
-
-  <h2>La semaine de course</h2>
-  <p>La dernière semaine : peu d'entraînement, le régime en pause, et plein de féculents les deux derniers jours. Le jour J, tu pars lentement et tu gères à l'effort.</p>
-
-  <h3>Les repas</h3>
-  <ul class="pts">
-    <li>Du lundi au jeudi : tu manges normalement, à ta faim.</li>
-    <li>Vendredi et samedi : une grosse portion de féculents à chaque repas (riz, pâtes, pain, pommes de terre), et peu de fibres : pas de chili, de lentilles ni de haricots, peu de crudités. Rien de nouveau.</li>
-    <li>Samedi soir : pâtes ou riz avec du poulet, vers 19h, sans alcool.</li>
-    <li>Dimanche, petit-déj à 5h, 3h avant le départ : 2 œufs, 3 tranches de pain de mie classique (pas complet ce jour-là), 1 banane, café ou thé.</li>
-    <li>15 min avant le départ : 1 gel ou 1 compote à boire.</li>
-  </ul>
-
-  <h3>Pendant la course</h3>
-  <ul class="pts">
-    <li>1 prise toutes les 25 à 30 min dès la 30e minute : prévois 6 à 7 prises sur toi, surtout des pâtes de fruits ou des gels.</li>
-    <li>De l'eau à chaque ravito (km 6, 11, 15 et 18), et du solide au km 11 et au km 15 si ça passe.</li>
-    <li>Une flasque souple de 500 ml : il fait déjà chaud en bas.</li>
-  </ul>
-
-  <h3>Matériel et voyage</h3>
-  <ul class="pts">
-    <li>Casquette, lunettes et crème solaire : il fait chaud au départ.</li>
-    <li>Coupe-vent et haut sec pour le sommet, où il fait environ 10 °C de moins, souvent avec du vent. En 2026, un sac déposé à Bédoin était monté au sommet : à vérifier pour 2027.</li>
-    <li>Tenue, chaussures et ravito déjà testés en sortie longue : rien de neuf le jour J.</li>
-    <li>Bédoin est à environ 3h30 de route : arrive le samedi et dors sur place.</li>
-  </ul>
-</div>
-</section>
-
-<!-- REPÈRES -->
-<section class="vue" id="vue-reperes" aria-label="Repères" hidden>
-<div class="prose">
-  <h2>Repères</h2>
-  <ul class="sommaire">
-    <li><a href="#r-allures" data-vers="r-allures">Allures</a></li>
-    <li><a href="#r-seances" data-vers="r-seances">Séances</a></li>
-    <li><a href="#r-gainage" data-vers="r-gainage">Gainage et jambes</a></li>
-    <li><a href="#r-lieux" data-vers="r-lieux">Où t'entraîner</a></li>
-    <li><a href="#r-blessure" data-vers="r-blessure">Anti-blessure</a></li>
-  </ul>
-
-  <h3 id="r-allures">Les allures, au ressenti</h3>
-  <ul class="rangs">
-    <li><span class="chiffre">4 à 5 sur 10</span><b>Facile</b><span>Tu parles en phrases complètes.</span></li>
-    <li><span class="chiffre">6 sur 10</span><b>Allure Ventoux</b><span>Tu parles par bouts de phrase, tu pourrais tenir 3h.</span></li>
-    <li><span class="chiffre">7 à 8 sur 10</span><b>Soutenu</b><span>Quelques mots seulement, tenable environ 45 min.</span></li>
-    <li><span class="chiffre">8 à 9 sur 10</span><b>Dur</b><span>Tu ne peux plus parler, efforts courts.</span></li>
-  </ul>
-  <p>En montée, c'est l'effort qui compte, pas la vitesse : quand l'allure Ventoux devient du soutenu dans le raide, tu marches vite.</p>
-
-  <h3>Ta semaine type</h3>
-  <div class="tablo"><table>
-    <tr><th>Jour</th><th>Jusqu'à mi-février (S1 à S12)</th><th>Ensuite (S13 à S29)</th></tr>
-    <tr><td>Lundi</td><td>Repos</td><td>Repos</td></tr>
-    <tr><td>Mardi</td><td>Course</td><td>Course : séance clé</td></tr>
-    <tr><td>Mercredi</td><td>Vélo court ou repos</td><td>Footing facile</td></tr>
-    <tr><td>Jeudi</td><td>Course</td><td>Repos</td></tr>
-    <tr><td>Vendredi</td><td>Repos</td><td>Footing et lignes droites</td></tr>
-    <tr><td>Samedi</td><td>Course : sortie longue</td><td>Course : sortie longue en montée</td></tr>
-    <tr><td>Dimanche</td><td>Vélo long</td><td>Vélo long</td></tr>
-  </table></div>
-  <p>Chaque matin, 10 min de gainage.</p>
-
-  <h3 id="r-seances">Les séances expliquées</h3>
-  <p>Chaque séance commence par 10 à 15 min de footing facile et finit par 5 à 10 min tranquilles : les durées du plan les comprennent.</p>
-  <ul class="rangs">
-    <li><b>Footing</b><span>À l'allure facile, sur le plat ou vallonné. C'est la majorité du plan : il construit le moteur sans casser.</span></li>
-    <li><b>Lignes droites</b><span>En fin de footing, 6 à 8 accélérations de 20 s, rapides mais relâchées, retour en marchant. Elles gardent une foulée légère sans fatiguer.</span></li>
-    <li><b>Côtes de 20 s</b><span>Sur une côte assez raide, montée dynamique, petits pas, bras actifs, retour en marchant. Ça muscle les mollets et la foulée.</span></li>
-    <li><b>Côtes de 1 à 4 min</b><span>Effort soutenu à dur, régulier, retour en trottinant ou en marchant. La dernière doit être aussi bonne que la première.</span></li>
-    <li><b>Montée en soutenu (8 à 12 min)</b><span>Sur une longue montée, ou en aller-retour sur la même côte, avec 3 min de récupération en redescendant au pas.</span></li>
-    <li><b>Montée à l'allure Ventoux (20 à 40 min)</b><span>L'effort exact du jour J, en courant lentement et en marchant vite dans le raide. Tu apprends à tenir un effort, pas une vitesse.</span></li>
-    <li><b>Sortie longue vallonnée ou en montagne</b><span>Allure facile, marche dans le raide dès le début. À partir d'avril, emporte ton ravito et teste-le.</span></li>
-    <li><b>Marche active</b><span>Buste un peu penché, mains sur les cuisses ou bras actifs, petits pas rapides. Dans le raide, elle te fait souffler sans perdre beaucoup de temps : au Ventoux, la plupart des coureurs alternent.</span></li>
-    <li><b>Vélo endurance</b><span>Facile, en tournant les jambes plutôt qu'en appuyant fort. L'hiver, le VTT en forêt protège du vent et du froid.</span></li>
-    <li><b>Vélo en force</b><span>Dans une côte, assis, gros braquet, environ 1 tour de pédale par seconde, 4 à 5 min, puis 3 min de récupération. Ça muscle les cuisses et les fessiers pour la montée, sans impact.</span></li>
-    <li><b>Montée test (S12, S20, S28)</b><span>Le Mont July depuis Ceyzériat (3,6 km, jusqu'à 590 m), à fond mais régulier. Note ton temps : il doit baisser d'un test à l'autre.</span></li>
-  </ul>
-
-  <h3 id="r-gainage">Gainage du matin (10 min, tous les jours sauf le jour de la course)</h3>
-  <ol class="pas">
-    <li>Planche sur les avant-bras : 3 fois 30 s, avec 30 s de pause. Monte à 45 s, puis 1 min, au fil des semaines.</li>
-    <li>Planche sur le côté : 2 fois 20 à 30 s de chaque côté.</li>
-    <li>Pont des fessiers : allongé sur le dos, pieds au sol, monte le bassin et tiens 2 s. 2 séries de 12, sur une jambe à partir de février.</li>
-    <li>Bird-dog : à quatre pattes, tends le bras droit et la jambe gauche, tiens 5 s, puis change de côté. 2 séries de 8 par côté.</li>
-    <li>Dead bug : sur le dos, bras tendus vers le plafond, genoux pliés en l'air. Descends le bras droit et la jambe gauche sans creuser le dos. 2 séries de 8 par côté.</li>
-  </ol>
-
-  <h3>Jambes (10 min, 2 fois par semaine)</h3>
-  <p>Après la course du mardi et du vendredi, par exemple.</p>
-  <ol class="pas">
-    <li>Mollets jambes tendues, sur une marche : 3 séries de 15, en redescendant le talon en 3 s. À partir de février, sur une jambe : 3 séries de 10.</li>
-    <li>Mollets genoux pliés, debout : 3 séries de 15. Ça renforce le muscle profond du mollet, très sollicité en montée, qui protège le tendon d'Achille.</li>
-    <li>Montées sur une marche haute ou une chaise solide : 3 séries de 10 par jambe, en poussant sur la jambe du haut.</li>
-    <li>Fentes arrière : 2 séries de 10 par jambe.</li>
-  </ol>
-  <p>À partir de mars, charge-toi avec un sac à dos et 2 ou 3 bouteilles d'eau. Arrête les jambes 10 jours avant la course, garde le gainage.</p>
-
-  <h3 id="r-lieux">Où t'entraîner autour d'Attignat</h3>
-  <p>La Bresse est plate : les côtes se font dans le Revermont, tout proche, et la grosse montagne au Grand Colombier.</p>
-  <ul class="rangs">
-    <li><b>Côtes et montée test : Revermont</b><span>Mont July depuis Ceyzériat (3,6 km, jusqu'à 590 m) ; cols de France et de la Rousse depuis Meillonnas ; Croix des Angoulures depuis Treffort-Cuisiat ; col de la Roche depuis Bohas.</span></li>
-    <li><b>Sorties longues vallonnées : Revermont</b><span>Enchaîne plusieurs de ces montées pour cumuler le dénivelé. Pour 700 à 1 000 m de dénivelé, enchaîne-les ou va dans le Bugey.</span></li>
-    <li><b>VTT l'hiver : Plaine Tonique à Montrevel et Espace Revermont</b><span>Circuits balisés, reliés par une liaison de 27 km ; le Revermont est le plus sportif, avec un parcours qui part du Mont Myon.</span></li>
-    <li><b>Vélo de route avec cols : Revermont, puis Bugey</b><span>Les petits cols du Revermont l'hiver, les grands cols du Bugey au printemps.</span></li>
-    <li><b>Montagne, d'avril à juin : Grand Colombier depuis Culoz</b><span>17,4 km et 1 250 m de dénivelé, souvent plus de 10 % sur plusieurs km : la meilleure répétition du Ventoux du coin, à pied comme à vélo.</span></li>
-  </ul>
-
-  <h3 id="r-blessure">Les règles anti-blessure</h3>
-  <p>Tu sors de blessure : c'est la douleur qui décide de la séance, pas le plan.</p>
-  <ul class="rangs">
-    <li><b>Douleur de 0 à 3 sur 10</b><span>Elle ne grimpe pas pendant la séance et a disparu le lendemain matin : tu continues.</span></li>
-    <li><b>Plus de 3 sur 10</b><span>Elle augmente pendant la séance, ou c'est pire le lendemain : tu arrêtes, 2 ou 3 jours de vélo ou de repos, puis tu refais la semaine d'avant.</span></li>
-    <li><b>Douleur qui ne passe pas en une semaine</b><span>Kiné ou médecin.</span></li>
-    <li><b>Envie d'en faire plus</b><span>Ajoute du vélo, pas de la course.</span></li>
-    <li><b>Semaine ratée (malade, boulot, bébé)</b><span>Ne rattrape pas. Refais la dernière semaine faite, puis reprends le plan.</span></li>
-    <li><b>Plus de 2 semaines d'arrêt</b><span>Reprends 2 semaines plus tôt dans le plan, et préviens Claude pour recaler la suite.</span></li>
-    <li><b>Semaine chargée</b><span>Garde la séance clé et la sortie longue, le reste est du bonus.</span></li>
-    <li><b>Nuit blanche</b><span>La séance clé devient un footing facile, ou du repos.</span></li>
-    <li><b>Malade</b><span>Fièvre ou toux grasse, repos complet. Simple rhume, footing facile possible.</span></li>
-  </ul>
-
-  <h3>Sources</h3>
-  <ul class="pts sources">
-    <li><a href="https://www.semi-montventoux.com/" target="_blank" rel="noopener">Semi-marathon du Mont-Ventoux, site officiel</a> : date 2027, distance, dénivelé, tirage au sort, navettes.</li>
-    <li><a href="https://reference-trail.fr/semi-marathon-du-mont-ventoux-2026-suivi-coureur-officiel-en-direct-live/" target="_blank" rel="noopener">Reference Trail, édition 2026</a> : barrières horaires, ravitos, profil, route fermée.</li>
-    <li><a href="https://pps.athle.fr/" target="_blank" rel="noopener">FFA, Pass Prévention Santé</a> : 5 €, valable 1 an.</li>
-    <li><a href="https://www2.u-trail.com/les-courses-sont-tellement-prises-dassaut-que-certains-envisagent-dexclure-les-coureurs-les-plus-lents/" target="_blank" rel="noopener">u-Trail, demande de dossards en 2026</a>.</li>
-    <li><a href="https://mycols.app/fr/col/col-du-grand-colombier-culoz" target="_blank" rel="noopener">mycols, Grand Colombier depuis Culoz</a>.</li>
-    <li><a href="https://www.ain-tourisme.com/en/offers/col-du-mont-july-ascent-from-ceyzeriat-ceyzeriat-en-5729691/" target="_blank" rel="noopener">Ain Tourisme, Mont July depuis Ceyzériat</a>.</li>
-    <li><a href="https://www.cols-cyclisme.com/revermont/liste-r112.htm" target="_blank" rel="noopener">cols-cyclisme.com, cols du Revermont</a>.</li>
-    <li><a href="https://www.ain-tourisme.com/en/getting-busy-in-the-ain/mtb-gravel/areas-routes-bikeparks/mountain-biking-on-the-plain-and-revermont/" target="_blank" rel="noopener">Ain Tourisme, VTT Plaine Tonique et Revermont</a>.</li>
-  </ul>
-</div>
-</section>
-
+<main class="page">
+  <section class="vue" id="v-aujourdhui"><p class="vide">Chargement…</p></section>
+  <section class="vue" id="v-plan" hidden></section>
+  <section class="vue" id="v-gainage" hidden></section>
+  <section class="vue" id="v-courses" hidden></section>
 </main>
-</div>
-</div>
 
-<nav id="onglets" aria-label="Rubriques">
-  <ul>
-    <li><a href="#seance" data-onglet="seance" aria-current="page"><span class="ico" data-ico="chrono"></span>Séance</a></li>
-    <li><a href="#plan" data-onglet="plan"><span class="ico" data-ico="plan"></span>Plan</a></li>
-    <li><a href="#manger" data-onglet="manger"><span class="ico" data-ico="manger"></span>Manger</a></li>
-    <li><a href="#course" data-onglet="course"><span class="ico" data-ico="mont"></span>Course</a></li>
-    <li><a href="#reperes" data-onglet="reperes"><span class="ico" data-ico="repere"></span>Repères</a></li>
-  </ul>
+<nav class="onglets" aria-label="Onglets">
+  <div class="in">
+    <button data-vue="aujourdhui" class="actif">Aujourd'hui</button>
+    <button data-vue="plan">Plan</button>
+    <button data-vue="gainage">Gainage</button>
+    <button data-vue="courses">Courses</button>
+  </div>
 </nav>
 
-<script id="donnees">
-/* Le plan : données et règles, sans rien toucher à la page. */
-var V = (function () {
-  "use strict";
-  var DEBUT = "2026-11-23", COURSE = "2027-07-04", NB = 32;
-  var JOURS = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
-  var MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
-  var MOIS_C = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
-  var ALLEGEES = [4, 8, 12, 16, 20, 24, 28];
-  var ETIQUETTES = { 26: "Test", 27: "Pic de course", 29: "Répétition générale", 32: "Semaine de course" };
-  var PHASES = [
-    { n: 1, nom: "Reprise", court: "Reprise", de: 1, a: 8, dates: "23 nov. → 17 janv.", txt: "Trois sorties de course par semaine, tout en facile, et deux sorties de vélo qui font le gros du travail. But : courir sans douleur." },
-    { n: 2, nom: "Base et côtes", court: "Côtes", de: 9, a: 16, dates: "18 janv. → 14 mars", txt: "Les côtes arrivent et la sortie longue monte à 1h40 dans le Revermont. Mi-février, une 4e sortie courte s'ajoute et le vélo passe à une seule sortie." },
-    { n: 3, nom: "Montée en charge", court: "Charge", de: 17, a: 24, dates: "15 mars → 9 mai", txt: "Quatre sorties de course et un vélo par semaine. La séance clé du mardi devient de la montée longue, et la sortie longue atteint 2h15 avec 1 000 m de dénivelé." },
-    { n: 4, nom: "Spécial Ventoux", court: "Ventoux", de: 25, a: 29, dates: "10 mai → 13 juin", txt: "Tu travailles la montée longue à l'allure du jour J. Le test du Grand Colombier, le samedi 22 mai, te dit où tu en es." },
-    { n: 5, nom: "Affûtage", court: "Affûtage", de: 30, a: 32, dates: "14 juin → 4 juil.", txt: "Le volume baisse chaque semaine mais tu gardes un peu de rythme : la forme monte pendant que tu récupères. Le dimanche 20 juin, tu organises le Tour des Lacs : pas de séance ce week-end-là." }
-  ];
+<div class="feuille" id="feuille" hidden>
+  <div class="panneau" role="dialog" aria-modal="true" aria-labelledby="f-sem">
+    <div class="haut"><span id="f-sem" class="sur"></span><button id="f-fermer">Fermer</button></div>
+    <div id="f-contenu"></div>
+    <div class="nav"><button id="f-prec">‹ Veille</button><button id="f-suiv">Lendemain ›</button></div>
+  </div>
+</div>
 
-  /* date, sorte (c = course à pied, v = vélo), minutes, titre, genre, options */
-  var BRUT = [
-    ["2026-11-24", "c", 40, "Course 40 min", "foot", { essai: 1 }],
-    ["2026-11-25", "v", 45, "Vélo 45 min", "velo"],
-    ["2026-11-26", "c", 40, "Course 40 min", "foot"],
-    ["2026-11-28", "c", 45, "Sortie longue 45 min", "longue"],
-    ["2026-11-29", "v", 90, "Vélo 1h30", "velo"],
+<div class="minuteur" id="minuteur" hidden>
+  <div class="m-fig" id="m-fig"></div>
+  <p class="nom" id="m-nom"></p>
+  <div class="aide" id="m-aide"></div>
+  <div class="sec" id="m-sec"></div>
+  <div class="suite" id="m-suite"></div>
+  <div class="btns"><button id="m-stop">Arrêter</button><button id="m-pause" class="prim">Pause</button><button id="m-passer">Passer</button></div>
+</div>
 
-    ["2026-12-01", "c", 40, "Course 40 min", "foot"],
-    ["2026-12-02", "v", 45, "Vélo 45 min", "velo"],
-    ["2026-12-03", "c", 45, "Course 45 min", "foot"],
-    ["2026-12-05", "c", 50, "Sortie longue 50 min", "longue"],
-    ["2026-12-06", "v", 105, "Vélo 1h45", "velo"],
-
-    ["2026-12-08", "c", 45, "Course 45 min + lignes droites", "ld", { n: 6 }],
-    ["2026-12-09", "v", 45, "Vélo 45 min", "velo"],
-    ["2026-12-10", "c", 45, "Course 45 min", "foot"],
-    ["2026-12-12", "c", 55, "Sortie longue 55 min", "longue"],
-    ["2026-12-13", "v", 120, "Vélo 2h", "velo"],
-
-    ["2026-12-15", "c", 35, "Course 35 min", "foot"],
-    ["2026-12-17", "c", 40, "Course 40 min", "foot"],
-    ["2026-12-19", "c", 45, "Sortie longue 45 min", "longue"],
-    ["2026-12-20", "v", 75, "Vélo 1h15", "velo"],
-
-    ["2026-12-22", "c", 45, "Course 45 min + lignes droites", "ld", { n: 6 }],
-    ["2026-12-23", "v", 60, "Vélo 1h", "velo"],
-    ["2026-12-24", "c", 45, "Course 45 min vallonné", "vall"],
-    ["2026-12-26", "c", 60, "Sortie longue 1h", "longue"],
-    ["2026-12-27", "v", 135, "Vélo 2h15 en VTT", "vtt"],
-
-    ["2026-12-29", "c", 45, "Course 45 min + lignes droites", "ld", { n: 8 }],
-    ["2026-12-30", "v", 60, "Vélo 1h", "velo"],
-    ["2026-12-31", "c", 50, "Course 50 min vallonné", "vall"],
-    ["2027-01-02", "c", 65, "Sortie longue 1h05", "longue"],
-    ["2027-01-03", "v", 135, "Vélo 2h15", "velo"],
-
-    ["2027-01-05", "c", 50, "Course 50 min + lignes droites en côte", "ld", { n: 6, cote: 1 }],
-    ["2027-01-06", "v", 45, "Vélo 45 min", "velo"],
-    ["2027-01-07", "c", 45, "Course 45 min", "foot"],
-    ["2027-01-09", "c", 75, "Sortie longue 1h15", "longue"],
-    ["2027-01-10", "v", 150, "Vélo 2h30", "velo"],
-
-    ["2027-01-12", "c", 40, "Course 40 min", "foot"],
-    ["2027-01-14", "c", 40, "Course 40 min + lignes droites", "ld", { n: 6 }],
-    ["2027-01-16", "c", 50, "Sortie longue 50 min", "longue"],
-    ["2027-01-17", "v", 90, "Vélo 1h30", "velo"],
-
-    ["2027-01-19", "c", 50, "Côtes 50 min", "c20", { n: 8 }],
-    ["2027-01-20", "v", 45, "Vélo 45 min", "velo"],
-    ["2027-01-21", "c", 45, "Course 45 min", "foot"],
-    ["2027-01-23", "c", 75, "Sortie longue 1h15", "longue", { dp: 200 }],
-    ["2027-01-24", "v", 120, "Vélo 2h force", "force", { n: 4, d: 4 }],
-
-    ["2027-01-26", "c", 50, "Côtes 50 min", "c20", { n: 10 }],
-    ["2027-01-27", "v", 45, "Vélo 45 min", "velo"],
-    ["2027-01-28", "c", 45, "Course 45 min", "foot"],
-    ["2027-01-30", "c", 80, "Sortie longue 1h20", "longue", { dp: 250 }],
-    ["2027-01-31", "v", 120, "Vélo 2h force", "force", { n: 5, d: 4 }],
-
-    ["2027-02-02", "c", 55, "Côtes 55 min", "cotes", { n: 6, d: "1 min" }],
-    ["2027-02-03", "v", 45, "Vélo 45 min", "velo"],
-    ["2027-02-04", "c", 45, "Course 45 min + lignes droites", "ld", { n: 6 }],
-    ["2027-02-06", "c", 85, "Sortie longue 1h25", "longue", { dp: 300 }],
-    ["2027-02-07", "v", 135, "Vélo 2h15 force", "force", { n: 5, d: 5 }],
-
-    ["2027-02-09", "c", 40, "Course 40 min", "foot"],
-    ["2027-02-11", "c", 45, "Montée test", "test", { n: 1 }],
-    ["2027-02-13", "c", 60, "Sortie longue 1h", "longue"],
-    ["2027-02-14", "v", 90, "Vélo 1h30", "velo"],
-
-    ["2027-02-16", "c", 55, "Côtes 55 min", "cotes", { n: 6, d: "1 min 30" }],
-    ["2027-02-17", "c", 35, "Course 35 min", "foot"],
-    ["2027-02-19", "c", 45, "Course 45 min + lignes droites", "ld", { n: 6 }],
-    ["2027-02-20", "c", 90, "Sortie longue 1h30", "longue", { dp: 350 }],
-    ["2027-02-21", "v", 135, "Vélo 2h15", "velo", { note: "bosses" }],
-
-    ["2027-02-23", "c", 60, "Côtes 1h", "cotes", { n: 5, d: "2 min" }],
-    ["2027-02-24", "c", 35, "Course 35 min", "foot"],
-    ["2027-02-26", "c", 45, "Course 45 min + lignes droites", "ld", { n: 6 }],
-    ["2027-02-27", "c", 95, "Sortie longue 1h35", "longue", { dp: 400 }],
-    ["2027-02-28", "v", 150, "Vélo 2h30", "velo"],
-
-    ["2027-03-02", "c", 60, "Seuil 1h", "seuil"],
-    ["2027-03-03", "c", 40, "Course 40 min", "foot"],
-    ["2027-03-05", "c", 45, "Côtes 45 min", "c20", { n: 8 }],
-    ["2027-03-06", "c", 100, "Sortie longue 1h40", "longue", { dp: 450 }],
-    ["2027-03-07", "v", 150, "Vélo 2h30 cols", "velo", { note: "revermont" }],
-
-    ["2027-03-09", "c", 40, "Course 40 min", "foot"],
-    ["2027-03-11", "c", 45, "Course 45 min + lignes droites", "ld", { n: 6 }],
-    ["2027-03-13", "c", 70, "Sortie longue 1h10", "longue"],
-    ["2027-03-14", "v", 90, "Vélo 1h30", "velo"],
-
-    ["2027-03-16", "c", 60, "Côtes 1h", "cotes", { n: 5, d: "3 min", niv: "soutenu" }],
-    ["2027-03-17", "c", 40, "Course 40 min", "foot"],
-    ["2027-03-19", "c", 45, "Course 45 min + lignes droites", "ld", { n: 6 }],
-    ["2027-03-20", "c", 105, "Sortie longue 1h45", "longue", { dp: 500 }],
-    ["2027-03-21", "v", 150, "Vélo 2h30", "velo"],
-
-    ["2027-03-23", "c", 60, "Montée 1h", "montee", { n: 3, d: 8 }],
-    ["2027-03-24", "c", 40, "Course 40 min", "foot"],
-    ["2027-03-26", "c", 45, "Course 45 min + lignes droites", "ld", { n: 6 }],
-    ["2027-03-27", "c", 110, "Sortie longue 1h50", "longue", { dp: 600 }],
-    ["2027-03-28", "v", 150, "Vélo 2h30", "velo"],
-
-    ["2027-03-30", "c", 65, "Côtes 1h05", "cotes", { n: 6, d: "3 min", niv: "soutenu" }],
-    ["2027-03-31", "c", 40, "Course 40 min", "foot"],
-    ["2027-04-02", "c", 45, "Course 45 min + lignes droites", "ld", { n: 6 }],
-    ["2027-04-03", "c", 120, "Sortie longue 2h", "longue", { dp: 700 }],
-    ["2027-04-04", "v", 150, "Vélo 2h30 avec un col", "velo", { note: "col" }],
-
-    ["2027-04-06", "c", 40, "Course 40 min", "foot"],
-    ["2027-04-08", "c", 45, "Montée test", "test", { n: 2 }],
-    ["2027-04-10", "c", 75, "Sortie longue 1h15", "longue"],
-    ["2027-04-11", "v", 90, "Vélo 1h30", "velo"],
-
-    ["2027-04-13", "c", 65, "Montée 1h05", "montee", { n: 3, d: 10 }],
-    ["2027-04-14", "c", 40, "Course 40 min", "foot"],
-    ["2027-04-16", "c", 45, "Course 45 min + lignes droites", "ld", { n: 6 }],
-    ["2027-04-17", "c", 120, "Sortie longue 2h", "longue", { dp: 800 }],
-    ["2027-04-18", "v", 150, "Vélo 2h30", "velo"],
-
-    ["2027-04-20", "c", 70, "Côtes 1h10", "cotes", { n: 5, d: "4 min" }],
-    ["2027-04-21", "c", 40, "Course 40 min", "foot"],
-    ["2027-04-23", "c", 50, "Course 50 min + lignes droites", "ld", { n: 6 }],
-    ["2027-04-24", "c", 130, "Sortie longue 2h10", "longue", { dp: 900, lieu: "bugey" }],
-    ["2027-04-25", "v", 150, "Vélo 2h30", "velo"],
-
-    ["2027-04-27", "c", 70, "Montée 1h10", "vtxc", { d: 30 }],
-    ["2027-04-28", "c", 40, "Course 40 min", "foot"],
-    ["2027-04-30", "c", 50, "Course 50 min + lignes droites", "ld", { n: 6 }],
-    ["2027-05-01", "c", 135, "Sortie longue 2h15", "longue", { dp: 1000 }],
-    ["2027-05-02", "v", 150, "Vélo 2h30", "velo"],
-
-    ["2027-05-04", "c", 40, "Course 40 min", "foot"],
-    ["2027-05-06", "c", 45, "Course 45 min + lignes droites", "ld", { n: 6, asc: 1 }],
-    ["2027-05-08", "c", 80, "Sortie longue 1h20", "longue"],
-    ["2027-05-09", "v", 120, "Vélo 2h facile", "velo"],
-
-    ["2027-05-11", "c", 75, "Montée 1h15", "vtx", { n: 2, d: 20 }],
-    ["2027-05-12", "c", 40, "Course 40 min", "foot"],
-    ["2027-05-14", "c", 50, "Course 50 min + lignes droites", "ld", { n: 6 }],
-    ["2027-05-15", "c", 135, "Sortie longue 2h15 montagne", "longue", { dp: 1000, lieu: "montagne" }],
-    ["2027-05-16", "v", 150, "Vélo 2h30 cols", "velo", { note: "cols" }],
-
-    ["2027-05-18", "c", 60, "Côtes 1h", "cotes", { n: 5, d: "4 min" }],
-    ["2027-05-19", "c", 40, "Course 40 min", "foot"],
-    ["2027-05-21", "c", 30, "Course 30 min très facile", "veilletest"],
-    ["2027-05-22", "c", 150, "TEST Grand Colombier", "colombier"],
-    ["2027-05-23", "v", 60, "Vélo 1h facile", "velo", { note: "lendemainTest" }],
-
-    ["2027-05-25", "c", 75, "Montée 1h15", "montee", { n: 3, d: 12 }],
-    ["2027-05-26", "c", 40, "Course 40 min", "foot"],
-    ["2027-05-28", "c", 50, "Course 50 min + lignes droites", "ld", { n: 6 }],
-    ["2027-05-29", "c", 150, "Sortie longue 2h30 montagne", "longue", { dp: 1300, lieu: "montagne", pic: 1 }],
-    ["2027-05-30", "v", 120, "Vélo 2h", "velo", { note: "lendemainLongue" }],
-
-    ["2027-06-01", "c", 40, "Course 40 min", "foot"],
-    ["2027-06-03", "c", 45, "Montée test", "test", { n: 3 }],
-    ["2027-06-05", "c", 90, "Sortie longue 1h30", "longue", { dp: 500 }],
-    ["2027-06-06", "v", 90, "Vélo 1h30", "velo"],
-
-    ["2027-06-08", "c", 70, "Montée 1h10", "vtx", { n: 4, d: 8 }],
-    ["2027-06-09", "c", 40, "Course 40 min", "foot"],
-    ["2027-06-11", "c", 40, "Course 40 min + lignes droites", "ld", { n: 6 }],
-    ["2027-06-12", "c", 135, "Répétition générale 2h15", "repet"],
-    ["2027-06-13", "v", 90, "Vélo 1h30 facile", "velo"],
-
-    ["2027-06-15", "c", 60, "Montée 1h", "vtx", { n: 4, d: 5 }],
-    ["2027-06-16", "c", 40, "Course 40 min", "foot"],
-    ["2027-06-17", "c", 80, "Sortie longue 1h20", "longue", { dp: 500, tdl: 1 }],
-    ["2027-06-18", "v", 75, "Vélo 1h15 facile", "velo"],
-
-    ["2027-06-22", "c", 50, "Course 50 min", "affut", { n: 3, d: 5 }],
-    ["2027-06-24", "c", 40, "Course 40 min", "foot", { stop: 1 }],
-    ["2027-06-26", "c", 60, "Sortie 1h vallonnée facile", "vall"],
-    ["2027-06-27", "v", 60, "Vélo 1h facile", "velo"],
-
-    ["2027-06-29", "c", 40, "Course 40 min", "affut", { n: 3, d: 3 }],
-    ["2027-07-01", "c", 30, "Course 30 min + lignes droites", "ld", { n: 4, fec: 1 }],
-    ["2027-07-03", "c", 15, "15 min très léger + dossard", "veille"],
-    ["2027-07-04", "c", 0, "COURSE 8h Bédoin", "course"]
-  ];
-  var SEANCES = BRUT.map(function (b) { return { d: b[0], t: b[1], m: b[2], titre: b[3], k: b[4], o: b[5] || {} }; });
-  var PAR_DATE = {};
-  SEANCES.forEach(function (s) { PAR_DATE[s.d] = s; });
-  var TESTS = ["2027-02-11", "2027-04-08", "2027-06-03"], COLOMBIER = "2027-05-22";
-  var TOUR_DES_LACS = ["2027-06-19", "2027-06-20"];
-
-  function versDate(s) { var p = s.split("-"); return new Date(+p[0], +p[1] - 1, +p[2]); }
-  function versIso(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
-  function plus(s, n) { var d = versDate(s); d.setDate(d.getDate() + n); return versIso(d); }
-  function ecart(a, b) { return Math.round((versDate(b) - versDate(a)) / 86400000); }
-  function semaineDe(s) { var n = ecart(DEBUT, s); if (n < 0) return 0; var w = Math.floor(n / 7) + 1; return w > NB ? NB + 1 : w; }
-  function lundiDe(w) { return plus(DEBUT, (w - 1) * 7); }
-  function phaseDe(w) { for (var i = 0; i < PHASES.length; i++) if (w >= PHASES[i].de && w <= PHASES[i].a) return PHASES[i]; return null; }
-  function allegee(w) { return ALLEGEES.indexOf(w) >= 0; }
-  function duree(m) { if (m < 60) return m + " min"; var h = Math.floor(m / 60), r = m % 60; return h + "h" + (r ? ("0" + r).slice(-2) : ""); }
-  function nombre(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " "); }
-  function quantieme(d) { return d.getDate() === 1 ? "1er" : String(d.getDate()); }
-  function dateLongue(s) { var d = versDate(s); return JOURS[d.getDay()] + " " + quantieme(d) + " " + MOIS[d.getMonth()]; }
-  function jourCourt(s) { var d = versDate(s); return JOURS[d.getDay()].slice(0, 3) + ". " + d.getDate(); }
-  function plage(w) {
-    var a = versDate(lundiDe(w)), b = versDate(plus(lundiDe(w), 6));
-    if (a.getMonth() === b.getMonth()) return a.getDate() + "–" + b.getDate() + " " + MOIS_C[a.getMonth()];
-    return a.getDate() + " " + MOIS_C[a.getMonth()] + " – " + b.getDate() + " " + MOIS_C[b.getMonth()];
-  }
-  function seancesDe(w) { var a = lundiDe(w), b = plus(a, 6); return SEANCES.filter(function (s) { return s.d >= a && s.d <= b; }); }
-  function totaux(w) { var t = { c: 0, v: 0, course: false }; seancesDe(w).forEach(function (s) { if (s.k === "course") t.course = true; else t[s.t] += s.m; }); return t; }
-  var MAXI = 0;
-  (function () { for (var w = 1; w <= NB; w++) { var t = totaux(w); if (t.c + t.v > MAXI) MAXI = t.c + t.v; } })();
-  function prochaine(d) { for (var i = 0; i < SEANCES.length; i++) if (SEANCES[i].d > d) return SEANCES[i]; return null; }
-  function cle(s) {
-    if (["cotes", "montee", "vtx", "vtxc", "seuil", "colombier", "repet"].indexOf(s.k) >= 0) return true;
-    return s.k === "c20" && versDate(s.d).getDay() === 2;
-  }
-
-  /* Ce qu'il y a à faire dans la séance. */
-  function contenu(s) {
-    var d = s.d, o = s.o, w = semaineDe(d), pas = [], ord = false, pq = "", notes = [];
-    var ech = "15 min de footing facile pour t'échauffer.", fin = "5 à 10 min tranquilles pour finir.";
-    var ventoux = "C'est l'effort exact du jour J : tu apprends à tenir un effort, pas une vitesse.";
-    switch (s.k) {
-      case "foot":
-        pas = ["Footing à l'allure facile, sur le plat ou vallonné."];
-        pq = "C'est la majorité du plan : il construit le moteur sans casser.";
-        if (o.essai) notes.push("Ton essai de 10 km sert de repère : s'il n'a laissé aucune douleur le lendemain, c'est parti.");
-        if (o.stop) notes.push("À partir d'aujourd'hui, arrête le renfo des jambes et garde le gainage.");
-        break;
-      case "ld":
-        pas = ["Footing à l'allure facile.", "À la fin : " + o.n + " lignes droites de 20 s" + (o.cote ? " dans une côte douce" : "") + ", rapides mais relâchées. Retour en marchant."];
-        pq = "Les lignes droites gardent une foulée légère sans fatiguer.";
-        if (o.asc) notes.push("C'est le jeudi de l'Ascension.");
-        if (o.fec) notes.push("Demain et samedi : une grosse portion de féculents à chaque repas, peu de fibres.");
-        break;
-      case "vall":
-        pas = ["Footing à l'allure facile, sur un parcours vallonné.", "Marche dès que ça devient raide."];
-        break;
-      case "longue":
-        if (o.dp) pas = ["Sortie longue à l'allure facile, sur un parcours vallonné : environ " + nombre(o.dp) + " m de dénivelé.", "Marche dans le raide dès le début : c'est déjà de l'entraînement pour le Ventoux."];
-        else pas = ["Sortie longue de la semaine, à l'allure facile."];
-        if (o.lieu === "bugey") pas.push("Où : dans le Bugey.");
-        else if (o.lieu === "montagne") pas.push("Où : en montagne. Le Grand Colombier depuis Culoz est la meilleure répétition du Ventoux du coin.");
-        else if (o.dp >= 700) pas.push("Où : enchaîne plusieurs montées du Revermont, ou va dans le Bugey.");
-        else if (o.dp) pas.push("Où : dans le Revermont, en enchaînant plusieurs montées.");
-        if (d >= "2027-05-01" && s.m >= 75) pas.push("Ravito : prends exactement ce que tu prendras le jour J, pour habituer ton ventre.");
-        else if (d >= "2027-04-01" && s.m >= 75) pas.push("Emporte ton ravito et teste-le.");
-        if (o.pic) notes.push("C'est la plus grosse sortie du plan.");
-        if (o.tdl) notes.push("Avancée au jeudi : samedi et dimanche, c'est le Tour des Lacs, pas de séance.");
-        break;
-      case "c20":
-        ord = true;
-        pas = [ech, o.n + " côtes de 20 s sur une côte assez raide : montée dynamique, petits pas, bras actifs. Retour en marchant.", "Footing facile pour finir, dont 5 à 10 min tranquilles."];
-        pq = "Ça muscle les mollets et la foulée. Pour 20 s, une butte bien raide suffit.";
-        break;
-      case "cotes":
-        ord = true;
-        pas = [ech, o.n + " côtes de " + o.d + ", en effort " + (o.niv || "soutenu à dur") + ", régulier. Retour en trottinant.", fin];
-        pq = "La dernière côte doit être aussi bonne que la première. Où : une côte régulière du Revermont, par exemple le Mont July depuis Ceyzériat.";
-        break;
-      case "montee":
-        ord = true;
-        pas = [ech, o.n + " fois " + o.d + " min de montée en soutenu, sur une longue montée ou en aller-retour sur la même côte. 3 min de récupération entre chaque, en redescendant au pas.", fin];
-        break;
-      case "vtx":
-        ord = true;
-        pas = [ech, o.n + " fois " + o.d + " min de montée à l'allure Ventoux : course lente, marche active dès que ça devient raide. Entre chaque, récupère en redescendant au pas.", fin];
-        pq = ventoux;
-        break;
-      case "vtxc":
-        ord = true;
-        pas = [ech, o.d + " min de montée continue à l'allure Ventoux : course lente, marche active dans le raide.", "Retour tranquille."];
-        pq = ventoux;
-        break;
-      case "seuil":
-        ord = true;
-        pas = [ech, "2 fois 10 min en soutenu, sur le plat. 3 min de footing lent entre les deux.", fin];
-        break;
-      case "test":
-        ord = true;
-        pas = ["Footing facile pour t'échauffer, jusqu'au pied de la montée.", "Montée test : le Mont July depuis Ceyzériat (place Jean Moulin), 3,6 km jusqu'au col, à 590 m. À fond mais régulier.",
-          "Note ton temps" + (o.n === 1 ? " : il doit baisser d'un test à l'autre." : o.n === 2 ? " et compare avec celui de février." : " et compare avec février et avril."), "Redescends tranquillement."];
-        break;
-      case "colombier":
-        pas = ["Depuis Culoz jusqu'au col du Grand Colombier : 17,4 km et 1 250 m de dénivelé, 7,3 % de moyenne et jusqu'à 11 %.", "Monte à l'allure Ventoux, avec le ravito du jour J.", "Note ton temps : le tableau juste en dessous te donne une estimation pour le Ventoux.", "Fais-toi redescendre en voiture, ou redescends en marchant : la descente en courant casse les cuisses."];
-        break;
-      case "veilletest":
-        pas = ["30 min très facile.", "Demain, c'est le test du Grand Colombier : prépare ton ravito du jour J."];
-        break;
-      case "repet":
-        pas = ["2h15 en montée, à l'allure Ventoux.", "Comme le jour J : réveil tôt, même petit-déj, même tenue, mêmes chaussures, même ravito.", "Tout ce qui coince aujourd'hui, tu le changes avant le 4 juillet."];
-        pq = ventoux;
-        break;
-      case "affut":
-        ord = true;
-        pas = ["10 à 15 min de footing facile.", o.n + " fois " + o.d + " min à l'allure Ventoux, avec 2 min de footing lent entre chaque.", fin];
-        pq = "Tu gardes un peu de rythme pendant que tu récupères : la forme monte.";
-        break;
-      case "veille":
-        pas = ["15 min très léger, juste pour dérouiller les jambes.", "Retire ton dossard à Bédoin : vérifie les horaires sur le site de la course.", "Prépare ton sac : casquette, lunettes, crème solaire, flasque de 500 ml, 6 à 7 prises, coupe-vent et haut sec pour le sommet.", "Dîner vers 19h : pâtes ou riz avec du poulet, sans alcool."];
-        notes.push("Bédoin est à environ 3h30 de route : arrive aujourd'hui et dors sur place.");
-        break;
-      case "velo":
-        pas = ["Vélo à l'allure facile, sur route ou en VTT : tourne les jambes plutôt que d'appuyer fort."];
-        if (o.note === "bosses") pas.push("Choisis un parcours avec des bosses.");
-        if (o.note === "revermont") pas.push("Où : dans les cols du Revermont, par exemple les cols de France et de la Rousse depuis Meillonnas.");
-        if (o.note === "col") pas.push("Avec un col dans la sortie.");
-        if (o.note === "cols") pas.push("Avec des cols : au printemps, les grands cols du Bugey.");
-        if (o.note === "lendemainTest") notes.push("Lendemain du test : juste pour faire tourner les jambes.");
-        if (o.note === "lendemainLongue") notes.push("Le lendemain de la sortie longue : les jambes lourdes, c'est voulu.");
-        break;
-      case "vtt":
-        pas = ["VTT à l'allure facile, en forêt : Plaine Tonique à Montrevel ou Espace Revermont.", "Tourne les jambes plutôt que d'appuyer fort."];
-        break;
-      case "force":
-        ord = true;
-        pas = ["Commence à l'allure facile.", o.n + " fois " + o.d + " min en force dans une côte : assis, gros braquet, environ 1 tour de pédale par seconde. 3 min de récupération entre chaque.", "Finis la sortie à l'allure facile."];
-        pq = "Ça muscle les cuisses et les fessiers pour la montée, sans impact.";
-        break;
-    }
-    if (s.t === "v") {
-      if (s.k !== "vtt" && d < "2027-03-01") notes.push("L'hiver, le VTT en forêt protège du vent et du froid : Plaine Tonique à Montrevel ou Espace Revermont.");
-      if (d < "2027-03-15") notes.push("Par mauvais temps : " + (s.m > 120 ? "1h30" : "1h") + " de marche rapide vallonnée, ou décale la sortie.");
-    }
-    if (allegee(w)) notes.unshift("Semaine allégée : tu en fais moins pour encaisser le travail.");
-    if (w >= 30 && s.k !== "veille" && s.k !== "course") notes.push("Des jambes lourdes ou bizarres pendant l'affûtage, c'est normal : ne rajoute rien pour te rassurer.");
-    return { pas: pas, ord: ord, pq: pq, notes: notes };
-  }
-
-  var DEF_PORTION = "1 portion = 2 tranches de pain de mie complet + 1 banane, ou 150 g de riz ou de pâtes cuits + 1 skyr, ou 1 skyr + 1 banane + 10 amandes.";
-  var DEF_PRISE = "1 prise = 1 gel, ou 1 banane, ou 2 carrés de pâte de fruits, ou 1 barre maison, ou 1 bidon de jus ou de citron.";
-
-  /* Quoi manger ce jour-là. */
-  function manger(d) {
-    var w = semaineDe(d), s = PAR_DATE[d] || null, L = [], defs = [], pips = 0, resume = "";
-    if (w < 1 || w > NB) return null;
-    if (w === NB) {
-      if (d === COURSE) {
-        resume = "Jour de course";
-        L = ["Petit-déj à 5h, 3h avant le départ : 2 œufs, 3 tranches de pain de mie classique (pas complet ce jour-là), 1 banane, café ou thé.", "15 min avant le départ : 1 gel ou 1 compote à boire.",
-          "Pendant la course : 1 prise toutes les 25 à 30 min dès la 30e minute. Prévois 6 à 7 prises sur toi, surtout des pâtes de fruits ou des gels.", "De l'eau à chaque ravito (km 6, 11, 15 et 18), et du solide au km 11 et au km 15 si ça passe."];
-        defs = [DEF_PRISE];
-      } else if (d >= "2027-07-02") {
-        resume = "Féculents à chaque repas";
-        L = ["Une grosse portion de féculents à chaque repas : riz, pâtes, pain, pommes de terre.", "Peu de fibres : pas de chili, de lentilles ni de haricots, peu de crudités.", "Rien de nouveau."];
-        if (d === "2027-07-03") L.push("Ce soir : pâtes ou riz avec du poulet, vers 19h, sans alcool.");
-      } else {
-        resume = "À ta faim";
-        L = ["Cette semaine, le régime est en pause : tu manges normalement, à ta faim."];
-        if (s) L.push("Pendant la séance : de l'eau si tu as soif.");
-        if (d === "2027-07-01") L.push("Demain et samedi : une grosse portion de féculents à chaque repas, peu de fibres.");
-      }
-      return { resume: resume, pips: 0, lignes: L, defs: defs };
-    }
-    var extra = d >= "2027-06-14" ? 2 : (d >= "2027-03-15" ? 1 : 0), niv = 0;
-    if (!s) {
-      L.push("Jour sans séance : ta journée habituelle, environ 1 600 kcal.");
-    } else {
-      niv = s.m < 75 ? 1 : (s.m <= 120 ? 2 : 3);
-      if (niv === 1) {
-        L.push("Recharge : 1 portion après la séance, ou la banane avant si tu as faim.");
-        L.push("Pendant : de l'eau si tu as soif, rien à manger.");
-      } else if (niv === 2) {
-        L.push("Recharge : 2 portions, 1 au repas d'avant et 1 dans l'heure après.");
-        L.push("Pendant : 1 prise toutes les 40 min à partir de 40 min, et quelques gorgées toutes les 15 min.");
-      } else {
-        L.push("Recharge : 3 portions, 1 avant, 1 juste après et 1 au repas suivant.");
-        L.push("Pendant : 1 prise toutes les 25 à 30 min à partir de 30 min, et environ 500 ml d'eau par heure" + (d >= "2027-05-01" ? ", avec une pincée de sel s'il fait chaud." : "."));
-      }
-      if (niv > 1 && s.t === "v" && d < "2027-03-01") L.push("L'hiver : un bidon de thé léger tiède avec 2 grandes cuillères de sucre, ça compte pour 1 prise.");
-      if (niv > 1 && s.t === "c" && d >= "2027-05-01") L.push("Ravito : exactement celui du jour J.");
-    }
-    if (extra === 1) L.push("En plus : 1 portion, comme chaque jour depuis le 15 mars, même sans séance.");
-    if (extra === 2) L.push("En plus : 2 portions, comme chaque jour depuis le 14 juin, pour garder un poids stable.");
-    pips = niv + extra;
-    resume = pips ? "Ta journée habituelle + " + pips + (pips > 1 ? " portions recharge" : " portion recharge") : "Ta journée habituelle";
-    if (pips) defs.push(DEF_PORTION);
-    if (niv > 1) defs.push(DEF_PRISE);
-    return { resume: resume, pips: pips, lignes: L, defs: defs };
-  }
-
-  /* Gainage du matin : tous les jours du plan sauf le jour de la course. */
-  function gainage(d) {
-    var w = semaineDe(d);
-    if (w < 1 || w > NB || d === COURSE) return null;
-    var planche = w <= 8 ? "3 fois 30 s" : (w <= 16 ? "3 fois 45 s" : "3 fois 1 min");
-    var cote = w <= 8 ? "2 fois 20 s" : "2 fois 30 s";
-    var uneJambe = d >= "2027-02-01";
-    return [
-      { nom: "Planche sur les avant-bras", dose: planche, aide: "30 s de pause entre chaque." },
-      { nom: "Planche sur le côté", dose: cote, aide: "De chaque côté." },
-      { nom: "Pont des fessiers" + (uneJambe ? ", sur une jambe" : ""), dose: "2 fois 12", aide: "Sur le dos, pieds au sol, monte le bassin et tiens 2 s." },
-      { nom: "Bird-dog", dose: "2 fois 8", aide: "À quatre pattes, tends le bras droit et la jambe gauche 5 s, puis change. 8 par côté." },
-      { nom: "Dead bug", dose: "2 fois 8", aide: "Sur le dos, bras vers le plafond, genoux pliés en l'air. Descends bras droit et jambe gauche sans creuser le dos. 8 par côté." }
-    ];
-  }
-
-  /* Jambes : 2 fois par semaine après la course, arrêt 10 jours avant le 4 juillet. */
-  function jambes(d) {
-    var s = PAR_DATE[d];
-    if (!s || s.t !== "c" || d >= "2027-06-24") return null;
-    var w = semaineDe(d), j = versDate(d).getDay(), ok;
-    if (w <= 12 || allegee(w)) ok = (j === 2 || j === 4);
-    else if (w === 26 || w === 29 || w >= 30) ok = (j === 2);
-    else ok = (j === 2 || j === 5);
-    if (!ok) return null;
-    var uneJambe = d >= "2027-02-01", sac = d >= "2027-03-01";
-    return {
-      sac: sac,
-      lignes: [
-        uneJambe ? { nom: "Mollets jambes tendues, sur une jambe", dose: "3 fois 10", aide: "Sur une marche, en redescendant le talon en 3 s." }
-                 : { nom: "Mollets jambes tendues", dose: "3 fois 15", aide: "Sur une marche, en redescendant le talon en 3 s." },
-        { nom: "Mollets genoux pliés", dose: "3 fois 15", aide: "Debout. Ça protège le tendon d'Achille." },
-        { nom: "Montées sur une marche haute", dose: "3 fois 10", aide: "Ou une chaise solide. Par jambe, en poussant sur la jambe du haut." },
-        { nom: "Fentes arrière", dose: "2 fois 10", aide: "Par jambe." }
-      ]
-    };
-  }
-
-  var ALLURES = {
-    facile: ["Facile", "tu parles en phrases complètes."],
-    ventoux: ["Allure Ventoux", "tu parles par bouts de phrase, tu pourrais tenir 3h. Dans le raide, tu marches vite."],
-    soutenu: ["Soutenu", "quelques mots seulement, tenable environ 45 min."],
-    dur: ["Dur", "tu ne peux plus parler, efforts courts."],
-    velo: ["Facile", "tu tournes les jambes et tu peux parler."],
-    force: ["En force", "gros braquet, environ 1 tour de pédale par seconde."]
-  };
-  function allures(s) {
-    var k;
-    switch (s.k) {
-      case "cotes": k = s.o.niv ? ["facile", "soutenu"] : ["facile", "soutenu", "dur"]; break;
-      case "montee": case "seuil": k = ["facile", "soutenu"]; break;
-      case "vtx": case "vtxc": case "repet": case "colombier": case "affut": k = ["facile", "ventoux"]; break;
-      case "test": k = ["facile", "dur"]; break;
-      case "velo": case "vtt": k = ["velo"]; break;
-      case "force": k = ["velo", "force"]; break;
-      default: k = ["facile"];
-    }
-    return k.map(function (x) { return ALLURES[x]; });
-  }
-
-  return {
-    DEBUT: DEBUT, COURSE: COURSE, NB: NB, PHASES: PHASES, SEANCES: SEANCES, PAR_DATE: PAR_DATE, TESTS: TESTS, COLOMBIER: COLOMBIER,
-    TOUR_DES_LACS: TOUR_DES_LACS, ETIQUETTES: ETIQUETTES, MAXI: MAXI, JOURS: JOURS,
-    versDate: versDate, versIso: versIso, plus: plus, ecart: ecart, semaineDe: semaineDe, lundiDe: lundiDe, phaseDe: phaseDe, allegee: allegee,
-    duree: duree, dateLongue: dateLongue, jourCourt: jourCourt, plage: plage, seancesDe: seancesDe, totaux: totaux, prochaine: prochaine, cle: cle,
-    contenu: contenu, manger: manger, gainage: gainage, jambes: jambes, allures: allures
-  };
-})();
-if (typeof module !== "undefined" && module.exports) module.exports = V;
-</script>
-
+<script src="figures.js"></script>
 <script>
 (function () {
   "use strict";
+  var D = null, VUE = "aujourdhui", semAffichee = 1, jourOuvert = null, choixPour = null, MSG = "", gSel = null;
+  var JOURS = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
+  var MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+  var MOISC = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
+  var TYPES = {course: "Course", velo: "Vélo", cle: "Séance clé", repos: "Repos", competition: "Jour de course", prepa: "Course de prépa"};
+  var CLE_FAIT = "seances2027-fait", CLE_SAUTE = "seances2027-pas-faite", CLE_DEP = "seances2027-deplace";
   var $ = function (id) { return document.getElementById(id); };
-  var ICO = {
-    chrono: "M12 6.5a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM12 13.5V10M10 3h4M12 3v3.5",
-    plan: "M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM4 10h16M8 3v4M16 3v4",
-    manger: "M6 3v5a2 2 0 0 0 4 0V3M8 3v18M16 21V3c2.2 1.6 3 4.4 3 9h-3",
-    mont: "M3 19l6.5-11 3.6 5.6 2.1-3.1L21 19z",
-    repere: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15.5 8.5l-2 5-5 2 2-5z",
-    coche: "M5 12.5l4.5 4.5L19 7.5",
-    gauche: "M14.5 5.5L8 12l6.5 6.5",
-    droite: "M9.5 5.5L16 12l-6.5 6.5"
-  };
-  function svg(nom, taille, trait) {
-    var t = taille || 24;
-    return '<svg viewBox="0 0 24 24" width="' + t + '" height="' + t + '" fill="none" stroke="currentColor" stroke-width="' + (trait || 1.9) + '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + ICO[nom] + '"/></svg>';
-  }
-  function ico(nom, taille, trait) { var s = document.createElement("span"); s.className = "ico"; s.innerHTML = svg(nom, taille, trait); return s; }
 
-  /* Typographie française : apostrophes, espaces insécables. */
-  function typo(s) {
-    return String(s).replace(/'/g, "’").replace(/ ([:;?!])/g, " $1").replace(/(\d) (\d{3})(?!\d)/g, "$1 $2")
-      .replace(/(\d) (min|km|kcal|ml|kg|cm|m|g|s)(?![a-zà-ÿ0-9])/g, "$1 $2").replace(/(\d) (%|€|°C)/g, "$1 $2");
-  }
-  function el(tag, at) {
-    var n = document.createElement(tag), k, i;
-    if (at) for (k in at) {
-      var v = at[k];
-      if (v == null || v === false) continue;
-      if (k === "class") n.className = v;
-      else if (k.slice(0, 2) === "on") n.addEventListener(k.slice(2), v);
-      else n.setAttribute(k, v === true ? "" : v);
-    }
-    for (i = 2; i < arguments.length; i++) ajoute(n, arguments[i]);
-    return n;
-  }
-  function ajoute(n, c) {
-    if (c == null || c === false) return;
-    if (Array.isArray(c)) { c.forEach(function (x) { ajoute(n, x); }); return; }
-    n.appendChild(typeof c === "object" ? c : document.createTextNode(typo(c)));
-  }
-  function vider(n) { while (n.firstChild) n.removeChild(n.firstChild); return n; }
-  function liste(cls, items) { return el(cls === "pas" ? "ol" : "ul", { class: cls }, items.map(function (t) { return el("li", null, t); })); }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]; }); }
+  function iso(d) { return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  function num(s) { var p = s.split("-"); return Date.UTC(+p[0], +p[1] - 1, +p[2]) / 86400000; }
+  function ajouter(s, n) { var p = s.split("-"); return iso(new Date(+p[0], +p[1] - 1, +p[2] + n)); }
+  function obj(s) { var p = s.split("-"); return new Date(+p[0], +p[1] - 1, +p[2]); }
+  function longue(s, annee) { var d = obj(s); return JOURS[d.getDay()] + " " + d.getDate() + (d.getDate() === 1 ? "er" : "") + " " + MOIS[d.getMonth()] + (annee ? " " + d.getFullYear() : ""); }
+  function courte(s) { var d = obj(s); return d.getDate() + " " + MOISC[d.getMonth()]; }
+  function maj(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  function aujourdhui() { return iso(new Date()); }
+  function semaineDe(s) { var n = Math.floor((num(s) - num(D.debut)) / 7) + 1; return n >= 1 && n <= D.semaines.length ? n : null; }
+  function phase(id) { for (var i = 0; i < D.phases.length; i++) if (D.phases[i].id === id) return D.phases[i]; return null; }
+  function estSeance(j) { return !!j && j.type !== "repos"; }
+  function grosse(j) { return !!j && (j.type === "cle" || j.type === "prepa" || j.type === "competition"); }
 
-  /* ---------- Suivi : séances faites, temps des tests, cases cochées ---------- */
-  var CLE_LS = "ventoux2027.suivi.v1", CLE_Q = "ventoux2027.attente.v1";
-  var S = { done: {}, temps: {}, coches: {} }, Q = [];
-  function objet(x) { var o = {}, k; if (x && typeof x === "object" && !Array.isArray(x)) for (k in x) if (Object.prototype.hasOwnProperty.call(x, k)) o[k] = x[k]; return o; }
-  function norme(o) { o = o || {}; return { done: objet(o.done), temps: objet(o.temps), coches: objet(o.coches) }; }
-  function applique(st, op) { var m = st[op.t]; if (!m) return; if (op.v === null || op.v === 0 || op.v === "" || op.v === false) delete m[op.k]; else m[op.k] = op.v; }
-  function lisLocal() {
-    try { var r = localStorage.getItem(CLE_LS); if (r) S = norme(JSON.parse(r)); } catch (e) {}
-    try { var q = localStorage.getItem(CLE_Q); if (q) { q = JSON.parse(q); if (Array.isArray(q)) Q = q.filter(function (o) { return o && typeof o.t === "string" && typeof o.k === "string"; }); } } catch (e) {}
-  }
-  function ecrisLocal() { try { localStorage.setItem(CLE_LS, JSON.stringify(S)); localStorage.setItem(CLE_Q, JSON.stringify(Q)); } catch (e) {} }
-  function change(t, k, v) {
-    var op = { t: t, k: k, v: v };
-    applique(S, op);
-    Q = Q.filter(function (o) { return !(o.t === t && o.k === k); });
-    Q.push(op);
-    ecrisLocal();
-    rendre();
-    if (timerEnvoi) clearTimeout(timerEnvoi);
-    timerEnvoi = setTimeout(envoie, 500);
-  }
+  /* ---------- Ce qui est gardé sur le téléphone ---------- */
+  function lire(cle) { try { var v = JSON.parse(localStorage.getItem(cle) || "{}"); return v && typeof v === "object" ? v : {}; } catch (e) { return {}; } }
+  function ecrire(cle, v) { try { localStorage.setItem(cle, JSON.stringify(v)); } catch (e) {} }
+  var FAIT = lire(CLE_FAIT), SAUTE = lire(CLE_SAUTE), DEP = lire(CLE_DEP);
 
-  var ref = null, enLigne = false, ecriture = false, reessaye = false, timerEnvoi = null, etatSync = "local";
-  function noteSync(e) { etatSync = e; rendreSync(); }
-  function lanceSync() {
-    var c = window.claude;
-    if (!c || typeof c.use !== "function") return;
-    Promise.all([c.use("db"), c.use("user")]).then(function (r) {
-      var db = r[0], user = r[1];
-      if (!db || !user) return null;
-      return user.id().then(function (uid) {
-        if (!uid) return;
-        ref = db.doc("data/users/" + uid + "/suivi");
-        var garde = setTimeout(function () { if (!enLigne) noteSync("attente"); }, 10000);
-        ref.onSnapshot(function (snap) {
-          var meta = snap.metadata || {};
-          if (meta.hasPendingWrites) return;
-          var base = norme(snap.exists ? snap.data() : null);
-          Q.forEach(function (op) { applique(base, op); });
-          S = base;
-          ecrisLocal();
-          rendre();
-          if (!meta.fromCache) { clearTimeout(garde); enLigne = true; noteSync("ok"); envoie(); }
-        }, function () { clearTimeout(garde); ref = null; enLigne = false; noteSync("local"); });
-      });
-    }).catch(function () {});
-  }
-  function envoie() {
-    if (!ref || !enLigne || ecriture || !Q.length) return;
-    ecriture = true;
-    var envoyes = Q.slice();
-    ref.set(JSON.parse(JSON.stringify({ done: S.done, temps: S.temps, coches: S.coches }))).then(function () {
-      Q = Q.filter(function (o) { return envoyes.indexOf(o) < 0; });
-      ecrisLocal(); ecriture = false; reessaye = false;
-      if (Q.length) envoie();
-    }, function (e) {
-      ecriture = false;
-      if (e && e.code === "unavailable" && !reessaye) { reessaye = true; setTimeout(envoie, 1200 + Math.random() * 1500); }
-      else if (e && e.code !== "unavailable") { ref = null; enLigne = false; noteSync("local"); }
+  /* Séances déplacées : DEP[jour affiché] = jour prévu au départ pour la séance montrée ce jour-là. */
+  function src(date) { var s = DEP[date]; return s && D.jours[s] ? s : date; }
+  function jour(date) { return D.jours[date] ? D.jours[src(date)] : null; }
+  function fixe(j) { return !j || j.type === "competition" || j.titre === "Veille de course"; }
+  function etat(date) { var k = src(date); return FAIT[k] ? "fait" : SAUTE[k] ? "saute" : ""; }
+  function verifierDep() {
+    var ok = true, vus = {};
+    Object.keys(DEP).forEach(function (k) {
+      var v = DEP[k];
+      if (!D.jours[k] || !D.jours[v] || v === k || vus[v] || !Object.prototype.hasOwnProperty.call(DEP, v)) ok = false;
+      vus[v] = 1;
     });
+    Object.keys(DEP).forEach(function (k) { if (!vus[k]) ok = false; });
+    if (!ok) { DEP = {}; ecrire(CLE_DEP, DEP); }
   }
+  function deplacer(de, vers) {
+    var a = src(de), b = src(vers);
+    DEP[de] = b; DEP[vers] = a;
+    if (DEP[de] === de) delete DEP[de];
+    if (DEP[vers] === vers) delete DEP[vers];
+    ecrire(CLE_DEP, DEP);
+  }
+  function remettre(dates) {
+    var S = {};
+    dates.forEach(function (x) { var y = x, n = 0; while (DEP[y] && !S[y] && n++ < 400) { S[y] = 1; y = DEP[y]; } });
+    Object.keys(S).forEach(function (y) { delete DEP[y]; });
+    ecrire(CLE_DEP, DEP);
+  }
+  function semaineBougee(s) { for (var i = 0; i < 7; i++) if (DEP[ajouter(s.debut, i)]) return true; return false; }
+  function collees(date) {
+    if (!grosse(jour(date))) return false;
+    return [-1, 1].some(function (n) { return grosse(jour(ajouter(date, n))); });
+  }
+  function basculerFait(date) { var k = src(date); if (FAIT[k]) delete FAIT[k]; else { FAIT[k] = 1; delete SAUTE[k]; } ecrire(CLE_FAIT, FAIT); ecrire(CLE_SAUTE, SAUTE); }
+  function basculerSaute(date) { var k = src(date); if (SAUTE[k]) delete SAUTE[k]; else { SAUTE[k] = 1; delete FAIT[k]; } ecrire(CLE_FAIT, FAIT); ecrire(CLE_SAUTE, SAUTE); }
 
-  /* ---------- État de l'écran ---------- */
-  var ONGLETS = ["seance", "plan", "manger", "course", "reperes"];
-  var E = { onglet: "seance", date: null, suivre: true };
-  function auj() { return V.versIso(new Date()); }
-  function dateParDefaut() { var t = auj(); if (t < V.DEBUT) return V.SEANCES[0].d; if (t > V.COURSE) return V.COURSE; return t; }
-
-  function montrer(nom, haut) {
-    if (ONGLETS.indexOf(nom) < 0) nom = "seance";
-    var change = nom !== E.onglet;
-    E.onglet = nom;
-    ONGLETS.forEach(function (o) { $("vue-" + o).hidden = (o !== nom); });
-    [].forEach.call(document.querySelectorAll("#onglets a"), function (a) {
-      if (a.getAttribute("data-onglet") === nom) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
-    });
-    if (change || haut) $("defile").scrollTop = 0;
-    if (nom === "plan" && change) {
-      var ici = document.querySelector(".sem.ici");
-      if (ici) $("defile").scrollTop = Math.max(0, ici.offsetTop - 46);
+  /* ---------- Programmes de gainage ---------- */
+  function progs() { return D.gainages || []; }
+  function trouverProg(id) { var P = progs(); for (var i = 0; i < P.length; i++) if (P[i].id === id) return P[i]; return null; }
+  function progDe(date) { var n = semaineDe(date); return (n && trouverProg(D.semaines[n - 1].prog)) || progs()[0] || null; }
+  function sequence(p) {
+    var s = (p.debut || []).slice(), tours = p.tours || 1;
+    for (var t = 1; t <= tours; t++) {
+      if (t > 1) s.push({nom: "Repos", sec: 10, aide: "Tour " + t + " sur " + tours + " : on recommence."});
+      p.circuit.forEach(function (e) { var c = {nom: e.nom, sec: e.sec, aide: e.aide, anim: e.anim}; if (tours > 1) c.tour = t; s.push(c); });
     }
+    return s;
   }
-  function aller(nom) {
-    montrer(nom, true);
-    try { if (location.hash !== "#" + nom) location.hash = nom; } catch (e) {}
-  }
-  function ouvrir(d) { E.date = d; E.suivre = (d === auj()); rendre(); aller("seance"); }
 
-  /* ---------- La borne ---------- */
-  function rendreBorne() {
-    var t = auj(), j = V.ecart(t, V.COURSE), w = V.semaineDe(t), ph;
-    var b1 = vider($("b1")), b2 = vider($("b2")), b3 = vider($("b3"));
-    if (j > 1) { $("b1-l").textContent = "Sommet à"; ajoute(b1, [String(j), el("small", null, "jours")]); }
-    else if (j === 1) { $("b1-l").textContent = "Sommet"; ajoute(b1, "demain"); }
-    else if (j === 0) { $("b1-l").textContent = "Sommet"; ajoute(b1, "aujourd'hui"); }
-    else { $("b1-l").textContent = "Sommet"; ajoute(b1, "4 juil."); }
-    if (w < 1) {
-      $("b2-l").textContent = "Départ"; ajoute(b2, "23 nov.");
-      $("b3-l").textContent = "Phase 1 sur 5"; ajoute(b3, "Reprise");
-    } else if (w > V.NB) {
-      $("b2-l").textContent = "Plan"; ajoute(b2, "terminé");
-      $("b3-l").textContent = "Phase"; ajoute(b3, "–");
+  /* ---------- Affichage d'un jour ---------- */
+  function badge(t) { return '<span class="badge b-' + t + '">' + TYPES[t] + "</span>"; }
+
+  function choixJours(date) {
+    var h = '<div class="choix"><p class="sur">Mettre cette séance le :</p><div class="jours">';
+    for (var n = -3; n <= 3; n++) {
+      if (!n) continue;
+      var d = ajouter(date, n), k = jour(d);
+      if (!k || fixe(k)) continue;
+      h += '<button data-vers="' + d + '" data-de="' + date + '"><b>' + maj(JOURS[obj(d).getDay()].slice(0, 3)) + ". " + obj(d).getDate() + "</b><small>" + esc(k.type === "repos" ? "Repos" : k.titre) + "</small></button>";
+    }
+    return h + '</div><p class="astuce">Ce qui était prévu ce jour-là prend la place de cette séance.</p></div>';
+  }
+
+  function carteJour(date, j, grand, feuille) {
+    var course = j.type === "competition" || j.type === "prepa";
+    var h = '<div class="carte' + (grand ? " jour" : "") + (j.type === "competition" ? " competition" : "") + '">';
+    h += '<p class="sur">' + esc(maj(longue(date))) + "</p>" + badge(j.type);
+    h += '<p class="titre">' + esc(j.titre) + '</p><p class="duree">' + esc(j.duree) + "</p>";
+    if (src(date) !== date) h += '<p class="note-dep">Déplacée : prévue au départ le ' + esc(longue(src(date))) + ".</p>";
+    h += '<ul class="detail">' + j.detail.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+    if (j.allure) h += '<div class="allure"><b>' + (course ? "Comment la courir" : "Allure") + " :</b> " + esc(j.allure) + "</div>";
+    var p = j.gainage ? progDe(date) : null;
+    if (p) h += '<p class="gainage">Gainage du matin : ' + esc(j.gainage) + ', <button class="lien-txt" data-prog="' + p.id + '">programme ' + esc(p.num) + " (" + esc(p.nom) + ")</button>.</p>";
+    if (estSeance(j)) {
+      var e = etat(date);
+      if (e === "saute") h += '<div class="saute"><b>Pas faite.</b> Pas grave : ne la rattrape pas en doublant le lendemain, passe à la suivante.' + (grosse(j) ? " Si tu as un autre jour libre autour, déplace-la plutôt." : "") + "</div>";
+      h += '<button class="fait' + (e === "fait" ? " ok" : "") + '" data-fait="' + date + '">' + (e === "fait" ? (course ? "Course terminée" : "Séance faite") : (course ? "J'ai fini la course" : "J'ai fait cette séance")) + "</button>";
+      if (j.type !== "competition" && e !== "fait") {
+        h += '<div class="actions2"><button data-deplacer="' + date + '">Changer de jour</button><button data-saute="' + date + '">' + (e === "saute" ? "Annuler « pas faite »" : "Je ne peux pas") + "</button></div>";
+        if (feuille && choixPour === date) h += choixJours(date);
+      }
+    }
+    return h + "</div>";
+  }
+
+  function ligneJour(date, auj) {
+    var j = jour(date), e = estSeance(j) ? etat(date) : "";
+    var h = '<button class="ligne' + (date === auj ? " auj" : "") + '" data-jour="' + date + '">';
+    h += '<span class="j"><b>' + maj(JOURS[obj(date).getDay()].slice(0, 3)) + ".</b>" + courte(date) + "</span>";
+    h += '<span class="t"><div>' + esc(j.titre) + "</div><small>" + TYPES[j.type] + (j.type === "repos" ? "" : " · " + esc(j.duree)) + (src(date) !== date ? " · déplacée" : "") + (e === "saute" ? " · pas faite" : "") + "</small></span>";
+    if (estSeance(j)) h += '<span class="coche' + (e === "fait" ? " ok" : e === "saute" ? " non" : "") + '" aria-label="' + (e === "fait" ? "faite" : e === "saute" ? "pas faite" : "à faire") + '"></span>';
+    return h + "</button>";
+  }
+
+  function decompte() {
+    var auj = aujourdhui();
+    $("decompte").innerHTML = D.courses.map(function (c) {
+      var n = num(c.date) - num(auj);
+      var txt = n > 0 ? "J-" + n : n === 0 ? "c'est aujourd'hui" : "fait";
+      return "<span>" + esc(c.nom.replace("Montée du ", "").replace("Montée de ", "")) + " <b>" + txt + "</b></span>";
+    }).join("");
+  }
+
+  function progression() {
+    var total = 0, faites = 0, sautees = 0;
+    Object.keys(D.jours).forEach(function (k) { if (estSeance(D.jours[k])) { total++; if (FAIT[k]) faites++; else if (SAUTE[k]) sautees++; } });
+    return '<p class="progres">' + faites + " séance" + (faites > 1 ? "s" : "") + " faite" + (faites > 1 ? "s" : "") + " sur " + total + (sautees ? " · " + sautees + " pas faite" + (sautees > 1 ? "s" : "") : "") + '</p><div class="barre"><i style="width:' + Math.round(100 * faites / total) + '%"></i></div>';
+  }
+
+  /* ---------- Onglets ---------- */
+  function vueAujourdhui() {
+    var auj = aujourdhui(), h = "";
+    if (auj < D.debut) {
+      h += '<div class="carte jour"><p class="sur">' + esc(maj(longue(auj))) + '</p><p class="titre">Le plan démarre ' + esc(longue(D.debut)) + '</p><ul class="detail"><li>D\'ici là : gainage 10 min le matin (onglet Gainage).</li><li>Et un footing tranquille si tu en as envie.</li></ul></div>';
+    } else if (auj > D.fin) {
+      h += '<div class="carte jour"><p class="titre">Plan terminé</p><ul class="detail"><li>Poupet et Grand Colombier : bravo pour tout le travail.</li></ul></div>';
     } else {
-      ph = V.phaseDe(w);
-      $("b2-l").textContent = "Semaine"; ajoute(b2, [String(w), el("small", null, "sur 32")]);
-      $("b3-l").textContent = "Phase " + ph.n + " sur 5"; ajoute(b3, ph.court);
+      h += carteJour(auj, jour(auj), true, false);
     }
+    var s = D.semaines[semAffichee - 1], p = phase(s.phase);
+    h += '<div class="semnav"><button id="s-prec" aria-label="Semaine précédente"' + (semAffichee <= 1 ? " disabled" : "") + '>‹</button><h2>Semaine ' + s.n + " / " + D.semaines.length + '<br><small style="font-weight:400;color:var(--gris);font-size:14px">' + courte(s.debut) + " au " + courte(s.fin) + '</small></h2><button id="s-suiv" aria-label="Semaine suivante"' + (semAffichee >= D.semaines.length ? " disabled" : "") + ">›</button></div>";
+    h += '<div class="info"><b>' + esc(p.nom) + (s.theme ? " · " + esc(s.theme) : "") + "</b>" + esc(p.but) + "</div>";
+    h += '<div class="liste">';
+    for (var i = 0; i < 7; i++) h += ligneJour(ajouter(s.debut, i), auj);
+    h += "</div>";
+    if (semaineBougee(s)) h += '<button class="btn-gris" data-remettre="' + s.n + '">Remettre la semaine comme prévu</button>';
+    h += progression();
+    if (D.priorite) h += '<p class="astuce">' + esc(D.priorite) + "</p>";
+    $("v-aujourdhui").innerHTML = h;
+    var a = $("s-prec"), b = $("s-suiv");
+    if (a) a.onclick = function () { semAffichee--; rendre(); };
+    if (b) b.onclick = function () { semAffichee++; rendre(); };
   }
 
-  /* ---------- Avis datés (tirage au sort) ---------- */
-  var FINISHERS = "https://www.finishers.com/book/event/PpC7u";
-  function lien(txt, url) { return el("a", { href: url, target: "_blank", rel: "noopener" }, txt); }
-  function rendreAvis() {
-    var c = vider($("avis")), n = new Date(), t = auj(), bloc = null;
-    var t1 = new Date(2026, 10, 22, 23, 59, 59), t2 = new Date(2026, 10, 24, 12, 0, 0), t3 = new Date(2026, 10, 26, 23, 59, 59);
-    if (n <= t1 && !S.coches.tirage) bloc = [el("b", null, "Tirage au sort du Ventoux : "), "inscris-toi sur ", lien("Finishers", FINISHERS), t === "2026-11-22" ? " avant ce soir 23h59." : " avant dimanche 22 novembre 23h59."];
-    else if (n <= t2) bloc = [el("b", null, "Tirage au sort : "), "résultats par mail mardi 24 novembre à partir de 12h."];
-    else if (n <= t3 && !S.coches.paiement) bloc = [el("b", null, "Tiré au sort ? "), "Finalise et paie sur ", lien("Finishers", FINISHERS), " avant jeudi 26 novembre 23h59, sinon le dossard est réattribué."];
-    if (bloc) c.appendChild(el("p", { class: "avis" }, bloc));
-    if (t < V.DEBUT) c.appendChild(el("p", { class: "avis" }, [el("b", null, "Le plan commence lundi 23 novembre. "), "Voici ta première séance, mardi."]));
-    if (t > V.COURSE) c.appendChild(el("p", { class: "avis" }, [el("b", null, "Le plan est terminé. "), "Tu peux revoir chaque séance dans le plan."]));
-  }
-
-  /* ---------- Semaine et jours ---------- */
-  function rendreSemaine() {
-    var w = V.semaineDe(E.date), ph = V.phaseDe(w), t = auj(), lundi = V.lundiDe(w), nom = vider($("sem-nom")), box = vider($("jours")), i;
-    var extra = V.allegee(w) ? " · allégée" : (V.ETIQUETTES[w] ? " · " + V.ETIQUETTES[w].toLowerCase() : "");
-    ajoute(nom, ["S" + w + " · " + V.plage(w), el("small", null, "Phase " + ph.n + " · " + ph.nom + extra)]);
-    $("sem-avant").disabled = (w <= 1);
-    $("sem-apres").disabled = (w >= V.NB);
-    for (i = 0; i < 7; i++) (function (d) {
-      var s = V.PAR_DATE[d], dt = V.versDate(d), fait = !!S.done[d], m = el("span", { class: "m" });
-      if (s && fait) m.appendChild(ico("coche", 14, 3));
-      else if (s) m.appendChild(el("span", { class: "pt" + (s.t === "v" ? " v" : "") }));
-      box.appendChild(el("button", {
-        type: "button", class: "jour" + (d === t ? " auj" : ""), "aria-pressed": d === E.date ? "true" : "false",
-        "aria-label": V.dateLongue(d) + (s ? ", " + s.titre + (fait ? ", faite" : "") : ", repos"),
-        onclick: function () { E.date = d; E.suivre = (d === auj()); rendre(); }
-      }, el("span", { class: "l" }, V.JOURS[dt.getDay()].charAt(0)), el("span", { class: "n" }, String(dt.getDate())), m));
-    })(V.plus(lundi, i));
-    var cible = dateParDefaut();
-    $("retour").hidden = (E.date === cible);
-    $("retour").textContent = typo(t < V.DEBUT ? "Revenir à la première séance" : t > V.COURSE ? "Revenir au jour de la course" : "Revenir à aujourd'hui");
-  }
-  function bougeSemaine(n) {
-    var w = Math.min(V.NB, Math.max(1, V.semaineDe(E.date) + n)), lundi = V.lundiDe(w), t = auj(), liste = V.seancesDe(w);
-    E.date = (t >= lundi && t <= V.plus(lundi, 6)) ? t : (liste.length ? liste[0].d : lundi);
-    E.suivre = (E.date === t);
-    rendre();
-  }
-
-  /* ---------- Blocs communs ---------- */
-  function bloc(titre, petit) { return el("section", { class: "bloc" }, el("h3", null, titre, petit ? el("small", null, petit) : null)); }
-  function pips(n) { var p = el("span", { class: "pips", "aria-hidden": "true" }), i; for (i = 0; i < n; i++) p.appendChild(el("i")); return p; }
-  function blocManger(d, titre) {
-    var m = V.manger(d);
-    if (!m) return null;
-    var b = bloc(titre || "Manger");
-    b.appendChild(el("p", { class: "resume" }, m.pips ? pips(m.pips) : null, m.resume));
-    b.appendChild(liste("pts", m.lignes));
-    m.defs.forEach(function (t) { b.appendChild(el("p", { class: "sourd" }, t)); });
-    return b;
-  }
-  function doses(lignes) {
-    return el("ul", { class: "doses" }, lignes.map(function (l) {
-      return el("li", null, el("span", { class: "nom" }, l.nom), el("span", { class: "dose" }, l.dose), el("span", { class: "aide" }, l.aide));
-    }));
-  }
-  function blocGainage(d) { var g = V.gainage(d); if (!g) return null; var b = bloc("Gainage du matin", "10 min"); b.appendChild(doses(g)); return b; }
-  function blocJambes(d) {
-    var j = V.jambes(d);
-    if (!j) return null;
-    var b = bloc("Jambes après la séance", "10 min");
-    b.appendChild(doses(j.lignes));
-    if (j.sac) b.appendChild(el("p", { class: "sourd" }, "Avec un sac à dos chargé de 2 ou 3 bouteilles d'eau."));
-    return b;
-  }
-  function champTemps(d, libelle, exemple, aide) {
-    var id = "t-" + d + "-" + (champTemps.n = (champTemps.n || 0) + 1);
-    var inp = el("input", { id: id, type: "text", inputmode: "text", autocomplete: "off", maxlength: "12", placeholder: exemple, value: S.temps[d] || "" });
-    inp.addEventListener("change", function () { change("temps", d, inp.value.trim().slice(0, 12)); });
-    inp.addEventListener("keydown", function (e) { if (e.key === "Enter") inp.blur(); });
-    return el("div", { class: "champ" }, el("label", { for: id }, libelle), inp, aide ? el("small", null, aide) : null);
-  }
-  function minutesDe(txt) {
-    if (!txt) return null;
-    var t = String(txt).toLowerCase().replace(/\s+/g, ""), m;
-    if ((m = t.match(/^(\d{1,2})h(\d{1,2})?(?:min|mn|m)?$/))) return +m[1] * 60 + (+m[2] || 0);
-    if ((m = t.match(/^(\d{1,2}):(\d{2})(?::\d{2})?$/))) return +m[1] * 60 + +m[2];
-    if ((m = t.match(/^(\d{2,3})(?:min|mn|m)?$/))) return +m[1];
-    return null;
-  }
-  var ESTIM = [[120, "2h00", "environ 2h35", "environ 1h50"], [135, "2h15", "environ 2h55", "environ 2h05"], [150, "2h30", "environ 3h15", "environ 2h15"], [165, "2h45", "environ 3h35", "environ 2h30 : trop juste"]];
-  function tableColombier() {
-    var m = minutesDe(S.temps[V.COLOMBIER]), proche = -1, i, best = 1e9;
-    if (m !== null && m >= 100 && m <= 185) for (i = 0; i < ESTIM.length; i++) if (Math.abs(ESTIM[i][0] - m) < best) { best = Math.abs(ESTIM[i][0] - m); proche = i; }
-    var t = el("table", null, el("tr", null, el("th", null, "Ton temps au Colombier"), el("th", null, "Estimation au Ventoux"), el("th", null, "Passage au km 15 (barrière 2h30)")));
-    ESTIM.forEach(function (r, k) { t.appendChild(el("tr", { class: k === proche ? "ici" : null }, el("td", null, r[1]), el("td", null, r[2]), el("td", null, r[3]))); });
-    return el("div", { class: "tablo" }, t);
-  }
-
-  /* ---------- La fiche du jour ---------- */
-  function rendreFiche() {
-    var c = vider($("fiche")), d = E.date, s = V.PAR_DATE[d] || null, w = V.semaineDe(d), t = auj(), fait = !!S.done[d];
-    var tete = el("header", { class: "f-tete" });
-    tete.appendChild(el("p", { class: "f-date" }, V.dateLongue(d) + (d === t ? " · aujourd'hui" : d === V.plus(t, 1) ? " · demain" : "")));
-    if (s && fait) tete.appendChild(el("span", { class: "tampon" }, "Fait"));
-    c.appendChild(tete);
-
-    if (!s) {
-      tete.appendChild(el("h2", { class: "f-titre" }, "Repos"));
-      if (V.TOUR_DES_LACS.indexOf(d) >= 0) c.appendChild(el("p", { class: "note" }, "Tour des Lacs : tu organises, pas de séance ce week-end."));
-      else if (d === "2027-07-02") c.appendChild(el("p", { class: "note" }, "Avant-veille de course : repos complet, et des féculents à chaque repas."));
-      var p = V.prochaine(d);
-      if (p) c.appendChild(el("button", { type: "button", class: "suite", onclick: function () { E.date = p.d; E.suivre = false; rendre(); $("defile").scrollTop = 0; } },
-        el("span", null, el("small", null, "Prochaine séance · " + V.dateLongue(p.d)), el("b", null, p.titre)), ico("droite", 22, 2.2)));
-      ajoute(c, [blocManger(d), blocGainage(d)]);
-      return;
-    }
-
-    tete.appendChild(el("h2", { class: "f-titre" }, s.titre));
-    var meta = el("p", { class: "f-meta" }, el("span", { class: "sorte" + (s.t === "v" ? " v" : "") }, el("i"), s.t === "v" ? "Vélo" : "Course à pied"));
-    if (V.cle(s)) meta.appendChild(el("span", { class: "badge plein" }, "Séance clé"));
-    if (V.allegee(w)) meta.appendChild(el("span", { class: "badge" }, "Semaine allégée"));
-    if (V.ETIQUETTES[w] && s.k !== "course") meta.appendChild(el("span", { class: "badge" }, V.ETIQUETTES[w]));
-    tete.appendChild(meta);
-
-    if (d <= t) {
-      var act = el("div", { class: "actions" });
-      if (!fait) act.appendChild(el("button", { type: "button", class: "btn", onclick: function () { change("done", d, 1); } }, ico("coche", 22, 2.6), s.k === "course" ? "Sommet atteint" : "Séance faite"));
-      else act.appendChild(el("button", { type: "button", class: "btn calme", onclick: function () { change("done", d, 0); } }, "Annuler : pas encore faite"));
-      c.appendChild(act);
-    }
-
-    if (s.k === "course") { ficheCourse(c, d); return; }
-
-    var ct = V.contenu(s);
-    ct.notes.forEach(function (n) { c.appendChild(el("p", { class: "note" }, n)); });
-    var b = bloc("La séance", s.m ? V.duree(s.m) : null);
-    b.appendChild(liste(ct.ord ? "pas" : "pts", ct.pas));
-    if (ct.pq) b.appendChild(el("p", { class: "sourd" }, ct.pq));
-    if (s.k === "test") {
-      b.appendChild(champTemps(d, "Ton temps sur la montée", "ex. 24:30"));
-      var autres = V.TESTS.filter(function (x) { return x !== d && S.temps[x]; }).map(function (x) { return V.dateLongue(x) + " : " + S.temps[x]; });
-      if (autres.length) b.appendChild(el("p", { class: "sourd" }, "Tes autres tests : " + autres.join(" · ") + "."));
-    }
-    if (s.k === "colombier") {
-      b.appendChild(champTemps(d, "Ton temps au Colombier", "ex. 2h20"));
-      b.appendChild(tableColombier());
-      b.appendChild(el("p", { class: "sourd" }, "C'est une estimation grossière, et tu progresseras encore d'ici juillet. Au-delà de 2h40, on renforce la montée et la marche active dans les semaines suivantes."));
-    }
-    c.appendChild(b);
-
-    ajoute(c, [blocManger(d), blocGainage(d), blocJambes(d)]);
-
-    var a = bloc(s.t === "v" ? "Allure" : "Allures");
-    a.appendChild(el("ul", { class: "allures" }, V.allures(s).map(function (x) { return el("li", null, el("b", null, x[0]), x[1]); })));
-    c.appendChild(a);
-
-    var m = bloc("Si ça fait mal");
-    m.appendChild(liste("pts", [
-      "Jusqu'à 3 sur 10, sans hausse pendant la séance et disparue le lendemain matin : tu continues.",
-      "Plus de 3 sur 10, ou pire le lendemain : tu arrêtes. 2 ou 3 jours de " + (s.t === "v" ? "repos" : "vélo ou de repos") + ", puis tu refais la semaine d'avant.",
-      "Douleur qui ne passe pas en une semaine : kiné ou médecin."
-    ]));
-    c.appendChild(m);
-  }
-  function ficheCourse(c) {
-    c.appendChild(el("p", { class: "note" }, "Semi du Mont-Ventoux : 21,6 km et 1 610 m de dénivelé, de Bédoin au sommet. Départ à 8h."));
-    var b = bloc("Avant le départ");
-    b.appendChild(liste("pts", ["Petit-déj à 5h, 3h avant le départ : 2 œufs, 3 tranches de pain de mie classique (pas complet ce jour-là), 1 banane, café ou thé.", "15 min avant le départ : 1 gel ou 1 compote à boire.", "Casquette, lunettes et crème solaire : il fait chaud au départ.", "Rien de neuf : tenue, chaussures et ravito déjà testés en sortie longue."]));
-    c.appendChild(b);
-    b = bloc("La course partie par partie");
-    b.appendChild(doses([
-      { nom: "Km 0 à 6", dose: "env. 4,5 %", aide: "Facile, tu dois te sentir trop lent : partir vite ici se paie dans la forêt." },
-      { nom: "Km 6 à 15", dose: "env. 9,4 %", aide: "Allure Ventoux : course lente, marche active dès que l'effort devient soutenu." },
-      { nom: "Km 15 au sommet", dose: "env. 8 %", aide: "Relance si tu as du jus. Avec le vent, abrite-toi derrière un autre coureur." }
-    ]));
-    b.appendChild(el("p", { class: "sourd" }, "Barrières de 2026, à reconfirmer : 2h30 au Chalet Reynard (km 15), 3h40 au sommet. Pour 3h15 : km 6 en 48 min, km 15 en 2h17."));
-    c.appendChild(b);
-    b = bloc("Pendant la course");
-    b.appendChild(liste("pts", ["1 prise toutes les 25 à 30 min dès la 30e minute : 6 à 7 prises sur toi, surtout des pâtes de fruits ou des gels.", "De l'eau à chaque ravito (km 6, 11, 15 et 18), et du solide au km 11 et au km 15 si ça passe.", "Une flasque souple de 500 ml : il fait déjà chaud en bas."]));
-    c.appendChild(b);
-    b = bloc("Au sommet");
-    b.appendChild(liste("pts", ["Coupe-vent et haut sec : il fait environ 10 °C de moins, souvent avec du vent.", "Navettes en bus du sommet jusqu'à Bédoin (5 € en 2026)."]));
-    c.appendChild(b);
-  }
-
-  /* ---------- Le plan complet ---------- */
-  function rendrePlan() {
-    var box = vider($("liste-plan")), t = auj(), wAuj = V.semaineDe(t), faites = 0;
-    V.SEANCES.forEach(function (s) { if (S.done[s.d]) faites++; });
-    ajoute(vider($("avance")), [el("b", null, String(faites)), faites > 1 ? "séances faites sur 150" : "séance faite sur 150"]);
-    V.PHASES.forEach(function (ph) {
-      box.appendChild(el("h3", { class: "phase-tete" }, "Phase " + ph.n + " · " + ph.nom, el("small", null, ph.dates)));
-      box.appendChild(el("p", { class: "phase-txt" }, ph.txt));
-      for (var w = ph.de; w <= ph.a; w++) (function (w) {
-        var tot = V.totaux(w), ss = V.seancesDe(w), sec = el("section", { class: "sem" + (w === wAuj ? " ici" : ""), id: "s" + w });
-        var txt = [];
-        if (tot.c) txt.push("Course " + V.duree(tot.c));
-        if (tot.v) txt.push("Vélo " + V.duree(tot.v));
-        if (tot.course) txt.push("la course");
-        var tag = V.allegee(w) ? "Allégée" : V.ETIQUETTES[w];
-        sec.appendChild(el("h4", { class: "sem-l1" }, el("b", null, "S" + w), el("span", { class: "dates" }, V.plage(w)), tag ? el("span", { class: "badge" }, tag) : null, el("span", { class: "tot" }, txt.join(" · "))));
-        var barre = el("div", { class: "barre", role: "img", "aria-label": txt.join(", ") });
-        if (tot.c) barre.appendChild(el("span", { style: "width:" + (tot.c / V.MAXI * 100).toFixed(2) + "%", title: typo("Course à pied : " + V.duree(tot.c)) }));
-        if (tot.v) barre.appendChild(el("span", { class: "v", style: "width:" + (tot.v / V.MAXI * 100).toFixed(2) + "%", title: typo("Vélo : " + V.duree(tot.v)) }));
-        sec.appendChild(barre);
-        sec.appendChild(el("ul", { class: "lignes" }, ss.map(function (s) {
-          return el("li", { class: s.d === t ? "auj" : null }, el("button", { type: "button", onclick: function () { ouvrir(s.d); }, "aria-label": V.dateLongue(s.d) + ", " + s.titre + (S.done[s.d] ? ", faite" : "") },
-            el("span", { class: "quand" }, V.jourCourt(s.d)), el("span", { class: "quoi" }, el("i", { class: s.t === "v" ? "v" : null }), el("span", null, s.titre)), S.done[s.d] ? ico("coche", 18, 2.8) : el("span")));
-        })));
-        box.appendChild(sec);
-      })(w);
+  function vuePlan() {
+    var auj = aujourdhui(), sc = semaineDe(auj), h = "";
+    D.phases.forEach(function (p) {
+      var s0 = D.semaines[p.semaines[0] - 1], s1 = D.semaines[p.semaines[1] - 1];
+      h += '<div class="phase"><h2 style="margin-bottom:2px">' + esc(p.nom) + '</h2><p>' + courte(s0.debut) + " au " + courte(s1.fin) + " · " + esc(p.but) + "</p>";
+      for (var n = p.semaines[0]; n <= p.semaines[1]; n++) {
+        var s = D.semaines[n - 1], nbs = 0, nbf = 0, lignes = "";
+        for (var i = 0; i < 7; i++) {
+          var d = ajouter(s.debut, i);
+          if (estSeance(jour(d))) { nbs++; if (etat(d) === "fait") nbf++; }
+          lignes += ligneJour(d, auj);
+        }
+        h += '<details class="sem"' + (n === sc ? " open" : "") + "><summary><span>Semaine " + n + " <small>· " + courte(s.debut) + " au " + courte(s.fin) + " · " + nbf + "/" + nbs + "</small></span>" + (s.theme ? '<span class="tag">' + esc(s.theme) + "</span>" : "") + '</summary><div class="liste">' + lignes + "</div></details>";
+      }
+      h += "</div>";
     });
-  }
-  function rendreSync() {
-    var p = $("sync"); if (!p) return;
-    p.textContent = typo(etatSync === "ok" ? "Tes séances faites et tes temps sont enregistrés sur ton compte : tu les retrouves sur tous tes appareils."
-      : etatSync === "attente" ? "L'enregistrement en ligne ne répond pas pour l'instant : tes séances faites restent sur cet appareil."
-      : "Tes séances faites et tes temps sont enregistrés sur cet appareil.");
+    h += '<h2>Conseils</h2><div class="carte"><ul class="detail">' + D.conseils.map(function (c) { return "<li>" + esc(c) + "</li>"; }).join("") + "</ul></div>";
+    $("v-plan").innerHTML = h;
   }
 
-  /* ---------- Manger, tests, inscription ---------- */
-  function rendreManger() {
-    var c = vider($("manger-jour")), d = E.date, t = auj(), s = V.PAR_DATE[d];
-    c.appendChild(el("h3", null, d === t ? "Aujourd'hui" : V.dateLongue(d), el("small", null, s ? s.titre : "Repos")));
-    var m = V.manger(d);
-    if (m) {
-      c.appendChild(el("p", { class: "resume" }, m.pips ? pips(m.pips) : null, m.resume));
-      c.appendChild(liste("pts", m.lignes));
-      m.defs.forEach(function (x) { c.appendChild(el("p", { class: "sourd" }, x)); });
-    }
-    [].forEach.call(document.querySelectorAll("#periodes li"), function (li) {
-      var ici = t >= li.getAttribute("data-de") && t <= li.getAttribute("data-a");
-      li.className = ici ? "ici" : "";
+  function vueGainage() {
+    var P = progs();
+    if (!P.length) { $("v-gainage").innerHTML = '<p class="vide">Pas de programme de gainage.</p>'; return; }
+    var cur = progDe(aujourdhui()), g = trouverProg(gSel) || cur, seq = sequence(g);
+    var total = seq.reduce(function (a, e) { return a + e.sec; }, 0);
+    var h = "<h2>Gainage du matin</h2><div class=\"progs\">";
+    P.forEach(function (p) {
+      h += '<button class="prog' + (p.id === g.id ? " actif" : "") + '" data-prog="' + p.id + '"><b>' + esc(p.num) + "</b><span>" + esc(p.nom) + "</span>" + (p.id === cur.id ? "<small>Cette semaine</small>" : "") + "</button>";
     });
+    h += '</div><p class="duree">' + esc(g.quand) + "</p>";
+    h += '<button class="gros" id="g-go">Démarrer le programme ' + esc(g.num) + " (" + Math.round(total / 60) + " min)</button>";
+    if (g.note) h += '<div class="info">' + esc(g.note) + "</div>";
+    var exo = function (e) { return '<div class="exo"><span class="fig" data-fig="' + esc(e.anim || "") + '"></span><span>' + esc(e.nom) + (e.aide ? "<small>" + esc(e.aide) + "</small>" : "") + "</span><b>" + e.sec + " s</b></div>"; };
+    h += '<div class="carte">' + (g.debut || []).map(exo).join("");
+    if ((g.tours || 1) > 1) h += '<p class="sur" style="margin:' + ((g.debut || []).length ? "12px" : "0") + ' 0 2px;font-weight:700;color:var(--noir)">Puis ' + g.tours + " tours de :</p>";
+    h += g.circuit.filter(function (e) { return e.nom !== "Repos"; }).map(exo).join("") + "</div>";
+    $("v-gainage").innerHTML = h;
+    Array.prototype.forEach.call(document.querySelectorAll("#v-gainage .fig"), function (el) {
+      var s = window.Figures ? Figures.creer(el.getAttribute("data-fig")) : null;
+      if (s) el.appendChild(s); else el.style.visibility = "hidden";
+    });
+    $("g-go").onclick = function () { minuteur(g); };
   }
-  function rendreTests() {
-    var c = vider($("tests")), noms = ["jeudi 11 février (S12)", "jeudi 8 avril (S20)", "jeudi 3 juin (S28)"];
-    V.TESTS.forEach(function (d, i) { c.appendChild(champTemps(d, "Montée test du " + noms[i], "ex. 24:30")); });
-    var k = vider($("colombier"));
-    k.appendChild(champTemps(V.COLOMBIER, "Ton temps au Colombier", "ex. 2h20"));
-    k.appendChild(tableColombier());
-  }
-  function rendreCoches() {
-    [].forEach.call(document.querySelectorAll("[data-coche]"), function (cb) { cb.checked = !!S.coches[cb.getAttribute("data-coche")]; });
+
+  function vueCourses() {
+    var auj = aujourdhui(), h = D.note_courses ? '<div class="info">' + esc(D.note_courses) + "</div>" : "";
+    D.courses.forEach(function (c) {
+      var n = num(c.date) - num(auj);
+      h += '<div class="carte course-carte"><span class="badge b-competition">' + (n > 0 ? "Dans " + n + " jours" : n === 0 ? "Aujourd'hui" : "Faite") + '</span><p class="titre">' + esc(c.nom) + '</p><p class="duree">' + esc(maj(longue(c.date, true))) + " · " + esc(c.lieu) + '</p><p class="chiffres">' + esc(c.chiffres) + '</p><p class="duree">Route : ' + esc(c.route) + '</p><ul class="detail">' + c.notes.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + '</ul><a class="lien" href="' + esc(c.lien) + '" target="_blank" rel="noopener">Infos et inscription</a> <button class="lien gris" data-jour="' + c.date + '">Mon plan du jour J</button></div>';
+    });
+    if (D.prepas && D.prepas.length) {
+      h += "<h2>Courses de préparation</h2>";
+      D.prepas.forEach(function (c) {
+        var n = num(c.date) - num(auj);
+        h += '<div class="carte course-carte"><span class="badge b-prepa">' + (n > 0 ? "Dans " + n + " jours" : n === 0 ? "Aujourd'hui" : "Passée") + (c.facultative ? " · facultative" : "") + '</span><p class="titre">' + esc(c.nom) + '</p><p class="duree">' + esc(maj(longue(c.date, true))) + (c.heure ? " à " + esc(c.heure) : "") + " · " + esc(c.lieu) + '</p><p class="chiffres">' + esc(c.chiffres) + '</p><p class="duree">Route : ' + esc(c.route) + "</p>";
+        h += '<ul class="detail">' + (c.notes || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+        if (c.lien) h += '<a class="lien" href="' + esc(c.lien) + '" target="_blank" rel="noopener">Infos et inscription</a> ';
+        h += '<button class="lien gris" data-jour="' + c.date + '">Ma séance ce jour-là</button></div>';
+      });
+    }
+    $("v-courses").innerHTML = h;
   }
 
   function rendre() {
-    champTemps.n = 0;
-    rendreBorne(); rendreAvis(); rendreSemaine(); rendreFiche(); rendrePlan(); rendreManger(); rendreTests(); rendreCoches(); rendreSync();
+    decompte();
+    ({aujourdhui: vueAujourdhui, plan: vuePlan, gainage: vueGainage, courses: vueCourses})[VUE]();
   }
 
-  /* ---------- Minuteurs des recettes ---------- */
-  var minuteurs = [], audio = null, tic = null;
-  function bip(dans) {
-    try {
-      var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return [];
-      audio = audio || new AC(); if (audio.state === "suspended") audio.resume();
-      return [0, 0.45, 0.9].map(function (dec) {
-        var o = audio.createOscillator(), g = audio.createGain(), t0 = audio.currentTime + dans + dec;
-        o.frequency.value = 880; g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.4, t0 + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.3);
-        o.connect(g); g.connect(audio.destination); o.start(t0); o.stop(t0 + 0.32); return o;
-      });
-    } catch (e) { return []; }
-  }
-  function mmss(s) { var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ":" + ("0" + m).slice(-2) : m) + ":" + ("0" + x).slice(-2); }
-  function ticTac() {
-    var n = Date.now();
-    minuteurs = minuteurs.filter(function (m) {
-      var reste = Math.ceil((m.fin - n) / 1000);
-      if (reste <= 0) { m.btn.setAttribute("data-etat", "fini"); m.btn.textContent = typo(m.nom + " : c'est prêt"); m.btn._m = null; try { if (navigator.vibrate) navigator.vibrate([200, 100, 200]); } catch (e) {} return false; }
-      m.btn.textContent = mmss(reste) + " · arrêter";
-      return true;
-    });
-    if (!minuteurs.length && tic) { clearInterval(tic); tic = null; }
-  }
-  function minuteur(btn) {
-    var nom = btn.getAttribute("data-nom"), sec = +btn.getAttribute("data-sec");
-    if (btn._m) {
-      var m = btn._m; minuteurs = minuteurs.filter(function (x) { return x !== m; });
-      m.sons.forEach(function (o) { try { o.stop(); } catch (e) {} });
-      btn._m = null; btn.removeAttribute("data-etat"); btn.textContent = typo("Lancer " + nom); return;
+  function montrerVue(v, garderHash) {
+    VUE = v;
+    ["aujourdhui", "plan", "gainage", "courses"].forEach(function (x) { $("v-" + x).hidden = x !== v; });
+    Array.prototype.forEach.call(document.querySelectorAll("nav.onglets button"), function (b) { b.classList.toggle("actif", b.getAttribute("data-vue") === v); });
+    rendre();
+    window.scrollTo(0, 0);
+    if (v === "plan") {
+      var ouverte = document.querySelector("#v-plan details.sem[open]");
+      if (ouverte && (semaineDe(aujourdhui()) || 1) > 1) { ouverte.scrollIntoView({block: "start"}); window.scrollBy(0, -12); }
     }
-    btn._m = { btn: btn, nom: nom, fin: Date.now() + sec * 1000, sons: bip(sec) };
-    minuteurs.push(btn._m); btn.setAttribute("data-etat", "marche");
-    if (!tic) tic = setInterval(ticTac, 250);
-    ticTac();
+    if (!garderHash) history.replaceState(null, "", "#" + v);
   }
 
-  /* ---------- Démarrage ---------- */
-  function dateDuLien() {
-    var m = (location.hash || "").match(/^#j-(\d{4}-\d{2}-\d{2})$/);
-    if (!m) return null;
-    var w = V.semaineDe(m[1]);
-    return (w >= 1 && w <= V.NB) ? m[1] : null;
+  function ouvrir(date, sansHash) {
+    var j = jour(date);
+    if (!j) return;
+    if (date !== jourOuvert && date !== choixPour) choixPour = null;
+    jourOuvert = date;
+    var n = semaineDe(date), s = D.semaines[n - 1];
+    $("f-sem").textContent = "Semaine " + n + " · " + phase(s.phase).nom;
+    $("f-contenu").innerHTML = (MSG ? '<div class="info">' + MSG + "</div>" : "") + carteJour(date, j, false, true);
+    MSG = "";
+    $("f-prec").disabled = !D.jours[ajouter(date, -1)];
+    $("f-suiv").disabled = !D.jours[ajouter(date, 1)];
+    $("feuille").hidden = false;
+    if (!sansHash) history.replaceState(null, "", "#j-" + date);
   }
-  function demarre(repris) {
-    lisLocal();
-    var lien = dateDuLien();
-    if (lien) E.date = lien;
-    else E.date = (repris && repris.date && V.semaineDe(repris.date) >= 1 && V.semaineDe(repris.date) <= V.NB) ? repris.date : dateParDefaut();
-    E.suivre = lien ? (lien === auj()) : (!(repris && repris.date) || E.date === auj());
-    [].forEach.call(document.querySelectorAll("[data-ico]"), function (n) { n.innerHTML = svg(n.getAttribute("data-ico"), 24); });
-    $("sem-avant").innerHTML = svg("gauche", 22, 2.2);
-    $("sem-apres").innerHTML = svg("droite", 22, 2.2);
-    /* typographie des textes fixes */
-    var marche = document.createTreeWalker(document.querySelector("main"), NodeFilter.SHOW_TEXT, null), n, lot = [];
-    while ((n = marche.nextNode())) lot.push(n);
-    lot.forEach(function (x) { if (x.nodeValue.trim()) x.nodeValue = typo(x.nodeValue); });
+  function fermer() { $("feuille").hidden = true; jourOuvert = null; choixPour = null; history.replaceState(null, "", "#" + VUE); }
+  function apres() { rendre(); if (jourOuvert) ouvrir(jourOuvert, true); }
 
-    $("sem-avant").addEventListener("click", function () { bougeSemaine(-1); });
-    $("sem-apres").addEventListener("click", function () { bougeSemaine(1); });
-    $("retour").addEventListener("click", function () { E.date = dateParDefaut(); E.suivre = true; rendre(); });
-    document.getElementById("onglets").addEventListener("click", function (e) {
-      var a = e.target.closest ? e.target.closest("a[data-onglet]") : null;
-      if (!a) return; e.preventDefault(); aller(a.getAttribute("data-onglet"));
-    });
-    document.addEventListener("click", function (e) {
-      var a = e.target.closest ? e.target.closest("a[data-vers]") : null, b = e.target.closest ? e.target.closest(".minuteur") : null;
-      if (a) { e.preventDefault(); var c = $(a.getAttribute("data-vers")); if (c) $("defile").scrollTop = Math.max(0, c.getBoundingClientRect().top - $("defile").getBoundingClientRect().top + $("defile").scrollTop - 8); }
-      if (b) minuteur(b);
-    });
-    document.addEventListener("change", function (e) {
-      var k = e.target && e.target.getAttribute ? e.target.getAttribute("data-coche") : null;
-      if (k) change("coches", k, e.target.checked ? 1 : 0);
-    });
-    window.addEventListener("hashchange", function () {
-      var d = dateDuLien();
-      if (d) { E.date = d; E.suivre = (d === auj()); rendre(); montrer("seance", true); return; }
-      var h = location.hash.replace("#", ""); if (ONGLETS.indexOf(h) >= 0) montrer(h);
-    });
-    var jourVu = auj();
-    function nouveauJour() {
-      if (document.hidden || auj() === jourVu) return;
-      jourVu = auj();
-      if (E.suivre) E.date = dateParDefaut();
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest ? e.target.closest("[data-fait],[data-saute],[data-deplacer],[data-vers],[data-remettre],[data-prog],[data-jour],[data-vue]") : null;
+    if (!t || !D) return;
+    var a = function (n) { return t.getAttribute(n); };
+    if (t.hasAttribute("data-fait")) { e.preventDefault(); basculerFait(a("data-fait")); apres(); }
+    else if (t.hasAttribute("data-saute")) { e.preventDefault(); basculerSaute(a("data-saute")); apres(); }
+    else if (t.hasAttribute("data-deplacer")) {
+      e.preventDefault();
+      var d = a("data-deplacer"), dejaOuvert = jourOuvert === d;
+      choixPour = dejaOuvert && choixPour === d ? null : d;
+      ouvrir(d, dejaOuvert);
+    }
+    else if (t.hasAttribute("data-vers")) {
+      e.preventDefault();
+      var de = a("data-de"), vers = a("data-vers");
+      deplacer(de, vers);
+      choixPour = null;
+      MSG = "<b>Séance déplacée au " + esc(longue(vers)) + ".</b>" + (collees(vers) || collees(de) ? "Attention : deux grosses séances de suite. Si tu peux, laisse un jour plus facile entre les deux." : "Le reste de la semaine ne bouge pas.");
+      semAffichee = semaineDe(vers) || semAffichee;
+      rendre();
+      ouvrir(vers);
+    }
+    else if (t.hasAttribute("data-remettre")) {
+      e.preventDefault();
+      var s = D.semaines[+a("data-remettre") - 1], ds = [];
+      for (var i = 0; i < 7; i++) ds.push(ajouter(s.debut, i));
+      remettre(ds);
       rendre();
     }
-    document.addEventListener("visibilitychange", nouveauJour);
-    setInterval(nouveauJour, 60000);
+    else if (t.hasAttribute("data-prog")) {
+      e.preventDefault();
+      gSel = a("data-prog");
+      if (VUE !== "gainage") { if (!$("feuille").hidden) fermer(); montrerVue("gainage"); } else rendre();
+    }
+    else if (t.hasAttribute("data-jour")) { e.preventDefault(); ouvrir(a("data-jour")); }
+    else if (t.hasAttribute("data-vue")) { if (a("data-vue") === "gainage") gSel = null; montrerVue(a("data-vue")); }
+  });
+  $("f-fermer").onclick = fermer;
+  $("feuille").addEventListener("click", function (e) { if (e.target === $("feuille")) fermer(); });
+  $("f-prec").onclick = function () { ouvrir(ajouter(jourOuvert, -1)); };
+  $("f-suiv").onclick = function () { ouvrir(ajouter(jourOuvert, 1)); };
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !$("feuille").hidden) fermer(); });
 
-    rendre();
-    var h = (location.hash || "").replace("#", "");
-    montrer(lien ? "seance" : (repris && repris.onglet ? repris.onglet : (ONGLETS.indexOf(h) >= 0 ? h : "seance")));
-    lanceSync();
+  /* ---------- Minuteur de gainage ---------- */
+  var M = null;
+  function bip(fort) {
+    try {
+      var A = window.AudioContext || window.webkitAudioContext;
+      if (!A) return;
+      M.audio = M.audio || new A();
+      var o = M.audio.createOscillator(), g = M.audio.createGain();
+      o.frequency.value = fort ? 990 : 660; g.gain.value = 0.15;
+      o.connect(g); g.connect(M.audio.destination); o.start(); o.stop(M.audio.currentTime + (fort ? 0.35 : 0.15));
+    } catch (e) {}
+    try { if (navigator.vibrate) navigator.vibrate(fort ? [200, 100, 200] : 150); } catch (e) {}
   }
-  var chaud = window.claude && window.claude.hot;
-  try { if (chaud && chaud.snapshot) chaud.snapshot(function () { return { onglet: E.onglet, date: E.suivre ? null : E.date }; }); } catch (e) {}
-  if (chaud && typeof chaud.ready === "function") chaud.ready(demarre); else demarre((chaud && chaud.data) || {});
+  function etape() {
+    var ex = M.seq[M.i], suiv = M.seq[M.i + 1], repos = ex.nom === "Repos";
+    var dessin = repos ? (suiv && suiv.anim) : ex.anim, fig = $("m-fig");
+    fig.innerHTML = "";
+    if (dessin && window.Figures) { var s = Figures.creer(dessin, true); if (s) fig.appendChild(s); }
+    $("m-nom").textContent = ex.nom;
+    $("m-aide").textContent = repos ? ((ex.aide ? ex.aide + " " : "") + (suiv ? "Prépare-toi : " + suiv.nom + "." : "")) : (ex.aide || "Souffle, détends-toi.");
+    $("m-suite").textContent = (ex.tour ? "Tour " + ex.tour + "/" + M.tours + " · " : "") + (suiv ? "Ensuite : " + suiv.nom : "Dernier exercice");
+    M.fin = Date.now() + ex.sec * 1000;
+    afficherSec();
+  }
+  function afficherSec() { $("m-sec").textContent = Math.max(0, Math.ceil((M.fin - Date.now()) / 1000)); }
+  function tic() {
+    if (!M || M.pause) return;
+    if (Date.now() >= M.fin) { suivant(); return; }
+    afficherSec();
+  }
+  function suivant() {
+    M.i++;
+    if (M.i >= M.seq.length) { bip(true); arreter("Gainage terminé. Bravo !"); return; }
+    bip(false); etape();
+  }
+  function arreter(message) {
+    if (M) { clearInterval(M.t); if (M.verrou) try { M.verrou.release(); } catch (e) {} }
+    M = null; $("minuteur").hidden = true; $("m-fig").innerHTML = "";
+    if (message) { var v = $("v-gainage"); var p = document.createElement("div"); p.className = "info"; p.textContent = message; v.insertBefore(p, v.firstChild.nextSibling); }
+  }
+  function minuteur(g) {
+    M = {i: 0, pause: false, seq: sequence(g), tours: g.tours || 1};
+    $("minuteur").hidden = false; $("m-pause").textContent = "Pause";
+    try { if (navigator.wakeLock) navigator.wakeLock.request("screen").then(function (w) { if (M) M.verrou = w; }).catch(function () {}); } catch (e) {}
+    bip(false); etape();
+    M.t = setInterval(tic, 200);
+  }
+  $("m-stop").onclick = function () { arreter(); };
+  $("m-passer").onclick = function () { if (M) suivant(); };
+  $("m-pause").onclick = function () {
+    if (!M) return;
+    if (M.pause) { M.fin = Date.now() + M.reste; M.pause = false; this.textContent = "Pause"; }
+    else { M.reste = M.fin - Date.now(); M.pause = true; this.textContent = "Reprendre"; }
+  };
+
+  /* ---------- Démarrage ---------- */
+  function route() {
+    var h = location.hash.replace("#", "");
+    if (/^j-\d{4}-\d{2}-\d{2}$/.test(h) && D.jours[h.slice(2)]) {
+      var d = h.slice(2); semAffichee = semaineDe(d) || semAffichee; montrerVue("aujourdhui", true); ouvrir(d, true);
+    } else if (["plan", "gainage", "courses", "aujourdhui"].indexOf(h) >= 0) { $("feuille").hidden = true; montrerVue(h, true); }
+    else montrerVue("aujourdhui", true);
+  }
+  fetch("seances.json", {cache: "no-cache"}).then(function (r) { return r.json(); }).then(function (data) {
+    D = data;
+    verifierDep();
+    $("titre").textContent = D.titre;
+    $("soustitre").textContent = D.sous_titre;
+    var sc = semaineDe(aujourdhui());
+    semAffichee = sc || (aujourdhui() < D.debut ? 1 : D.semaines.length);
+    route();
+    window.addEventListener("hashchange", route);
+    document.addEventListener("visibilitychange", function () { if (!document.hidden && !M) rendre(); });
+  }).catch(function () {
+    $("v-aujourdhui").innerHTML = '<p class="vide">Impossible de charger les séances. Ferme et rouvre l\'appli.</p>';
+  });
+  /* Copie sur le téléphone pour ouvrir l'appli sans réseau. */
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {});
+  /* L'ancienne version demandait un code : on efface la clé qu'elle avait gardée. */
+  try { localStorage.removeItem("acces-ventoux"); } catch (e) {}
 })();
-</script>
-<script>
-if ("serviceWorker" in navigator) window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
 </script>
 </body>
 </html>

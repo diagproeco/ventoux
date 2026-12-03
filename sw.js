@@ -1,6 +1,6 @@
-/* Séances Ventoux 2027 : garde une copie de l'appli pour l'ouvrir sans réseau. */
-const CACHE = "ventoux-v3";
-const BASE = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-180.png"];
+/* Séances 2027 (Poupet et Grand Colombier) : garde une copie de l'appli pour l'ouvrir sans réseau. */
+const CACHE = "ventoux-v4";
+const BASE = ["./", "index.html", "seances.json", "figures.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-180.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(BASE)).then(() => self.skipWaiting()));
 });
