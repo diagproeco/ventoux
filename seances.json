@@ -305,15 +305,13 @@
   "2026-12-10": {
    "semaine": 1,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "35 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "35 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2026-12-11": {
    "semaine": 1,
@@ -328,13 +326,15 @@
   "2026-12-12": {
    "semaine": 1,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "35 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
    "detail": [
-    "35 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "S'il pleut ou s'il gèle : home trainer si tu en as un, sinon 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2026-12-13": {
    "semaine": 1,
@@ -385,15 +385,13 @@
   "2026-12-17": {
    "semaine": 2,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "40 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2026-12-18": {
    "semaine": 2,
@@ -408,14 +406,16 @@
   "2026-12-19": {
    "semaine": 2,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing + lignes droites",
-   "duree": "34 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "45 min",
    "detail": [
-    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
-    "À la fin : 4 lignes droites de 20 s en accélérant progressivement, 40 s de marche entre chaque."
+    "45 min de vélo, en souplesse (pédale vite, pas en force).",
+    "Veille de course : très facile, les jambes tournent. Ou repos si tu préfères.",
+    "S'il pleut ou s'il gèle : home trainer si tu en as un, sinon 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2026-12-20": {
    "semaine": 2,
@@ -467,15 +467,13 @@
   "2026-12-24": {
    "semaine": 3,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "40 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2026-12-25": {
    "semaine": 3,
@@ -547,15 +545,13 @@
   "2026-12-31": {
    "semaine": 4,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "40 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-01-01": {
    "semaine": 4,
@@ -570,13 +566,15 @@
   "2027-01-02": {
    "semaine": 4,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "40 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
    "detail": [
-    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "S'il pleut ou s'il gèle : home trainer si tu en as un, sinon 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-01-03": {
    "semaine": 4,
@@ -627,16 +625,13 @@
   "2027-01-07": {
    "semaine": 5,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "45 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "Les 10 dernières minutes : 5 fois 1 min un peu plus vite, 1 min tranquille.",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-01-08": {
    "semaine": 5,
@@ -651,13 +646,16 @@
   "2027-01-09": {
    "semaine": 5,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "45 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
    "detail": [
-    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Les 10 dernières minutes : 5 fois 1 min un peu plus vite, 1 min tranquille.",
+    "S'il pleut ou s'il gèle : home trainer si tu en as un, sinon 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-01-10": {
    "semaine": 5,
@@ -709,16 +707,13 @@
   "2027-01-14": {
    "semaine": 6,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "45 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "Les 10 dernières minutes : 5 fois 1 min un peu plus vite, 1 min tranquille.",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-01-15": {
    "semaine": 6,
@@ -733,13 +728,16 @@
   "2027-01-16": {
    "semaine": 6,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "45 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
    "detail": [
-    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Les 10 dernières minutes : 5 fois 1 min un peu plus vite, 1 min tranquille.",
+    "S'il pleut ou s'il gèle : home trainer si tu en as un, sinon 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-01-17": {
    "semaine": 6,
@@ -791,16 +789,13 @@
   "2027-01-21": {
    "semaine": 7,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "45 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "Les 10 dernières minutes : 5 fois 1 min un peu plus vite, 1 min tranquille.",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-01-22": {
    "semaine": 7,
@@ -815,13 +810,16 @@
   "2027-01-23": {
    "semaine": 7,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "45 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
    "detail": [
-    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Les 10 dernières minutes : 5 fois 1 min un peu plus vite, 1 min tranquille.",
+    "S'il pleut ou s'il gèle : home trainer si tu en as un, sinon 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-01-24": {
    "semaine": 7,
@@ -871,15 +869,13 @@
   "2027-01-28": {
    "semaine": 8,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "45 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "35 min",
    "detail": [
-    "45 min de vélo, en souplesse (pédale vite, pas en force).",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "35 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-01-29": {
    "semaine": 8,
@@ -902,7 +898,7 @@
     "À Tournus, départ 20 h (environ 45 min de route).",
     "Mange léger vers 17 h.",
     "Échauffement : 15 min de footing et 3 accélérations.",
-    "Le lendemain : la sortie vélo tranquille prévue.",
+    "Le lendemain : footing très tranquille.",
     "Si tu n'y vas pas : footing de 35 min."
    ],
    "allure": "À fond : c'est ton premier test sur 10 km. Prudence dans les escaliers et sur les pavés, de nuit."
@@ -910,15 +906,14 @@
   "2027-01-31": {
    "semaine": 8,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Sortie longue vélo",
-   "duree": "1 h 30",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "50 min",
    "detail": [
-    "1 h 30 de vélo, en souplesse (pédale vite, pas en force).",
-    "Tranquille du début à la fin. Semaine plus légère : c'est là que le corps encaisse le travail.",
-    "Bois régulièrement, même s'il fait froid."
+    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "Lendemain de course, semaine plus légère : très tranquille. C'est là que le corps encaisse le travail."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-02-01": {
    "semaine": 9,
@@ -957,16 +952,14 @@
   "2027-02-04": {
    "semaine": 9,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "30 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "Avant la course de samedi soir : tranquille."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-02-05": {
    "semaine": 9,
@@ -1043,16 +1036,13 @@
   "2027-02-11": {
    "semaine": 10,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "45 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-02-12": {
    "semaine": 10,
@@ -1067,14 +1057,16 @@
   "2027-02-13": {
    "semaine": 10,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "30 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "45 min",
    "detail": [
-    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
-    "Veille de course : très tranquille, avec 3 accélérations de 15 s à la fin."
+    "45 min de vélo, en souplesse (pédale vite, pas en force).",
+    "Veille de course : très facile, les jambes tournent. Ou repos si tu préfères.",
+    "S'il pleut ou s'il gèle : home trainer si tu en as un, sinon 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-02-14": {
    "semaine": 10,
@@ -1128,16 +1120,13 @@
   "2027-02-18": {
    "semaine": 11,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "50 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-02-19": {
    "semaine": 11,
@@ -1152,13 +1141,16 @@
   "2027-02-20": {
    "semaine": 11,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "50 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
    "detail": [
-    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
+    "S'il pleut ou s'il gèle : home trainer si tu en as un, sinon 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-02-21": {
    "semaine": 11,
@@ -1208,15 +1200,13 @@
   "2027-02-25": {
    "semaine": 12,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "45 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "40 min",
    "detail": [
-    "45 min de vélo, en souplesse (pédale vite, pas en force).",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-02-26": {
    "semaine": 12,
@@ -1231,17 +1221,6 @@
   "2027-02-27": {
    "semaine": 12,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "40 min",
-   "detail": [
-    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
-   ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
-  },
-  "2027-02-28": {
-   "semaine": 12,
-   "gainage": "10 min",
    "type": "velo",
    "titre": "Sortie longue vélo",
    "duree": "1 h 45",
@@ -1251,6 +1230,18 @@
     "Bois régulièrement, même s'il fait froid."
    ],
    "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-02-28": {
+   "semaine": 12,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "1 h",
+   "detail": [
+    "60 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "Semaine plus légère : en aisance, sans chercher la vitesse."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-03-01": {
    "semaine": 13,
@@ -1289,16 +1280,13 @@
   "2027-03-04": {
    "semaine": 13,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "50 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-03-05": {
    "semaine": 13,
@@ -1313,13 +1301,16 @@
   "2027-03-06": {
    "semaine": 13,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "50 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
    "detail": [
-    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
+    "S'il pleut ou s'il gèle : home trainer si tu en as un, sinon 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-03-07": {
    "semaine": 13,
@@ -1373,16 +1364,13 @@
   "2027-03-11": {
    "semaine": 14,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "50 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-03-12": {
    "semaine": 14,
@@ -1397,13 +1385,16 @@
   "2027-03-13": {
    "semaine": 14,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "50 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
    "detail": [
-    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
+    "S'il pleut ou s'il gèle : home trainer si tu en as un, sinon 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-03-14": {
    "semaine": 14,
@@ -1455,16 +1446,13 @@
   "2027-03-18": {
    "semaine": 15,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "50 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "Au milieu : 5 fois 3 min en côte (ou braquet plus dur), assis, cadence plus lente ; 3 min faciles entre chaque.",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-03-19": {
    "semaine": 15,
@@ -1479,14 +1467,16 @@
   "2027-03-20": {
    "semaine": 15,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "30 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "45 min",
    "detail": [
-    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
-    "Veille de course : très tranquille, avec 3 accélérations de 15 s à la fin."
+    "45 min de vélo, en souplesse (pédale vite, pas en force).",
+    "Veille de course : très facile, les jambes tournent. Ou repos si tu préfères.",
+    "S'il pleut ou s'il gèle : home trainer si tu en as un, sinon 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-03-21": {
    "semaine": 15,
@@ -1538,15 +1528,13 @@
   "2027-03-25": {
    "semaine": 16,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "45 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "40 min",
    "detail": [
-    "45 min de vélo, en souplesse (pédale vite, pas en force).",
-    "En semaine et de nuit : home trainer si tu en as un. Sinon, décale-la au week-end ou remplace-la par 45 min de marche rapide.",
-    "Bois régulièrement, même s'il fait froid."
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-03-26": {
    "semaine": 16,
@@ -1561,13 +1549,16 @@
   "2027-03-27": {
    "semaine": 16,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "30 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "45 min",
    "detail": [
-    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+    "45 min de vélo, en souplesse (pédale vite, pas en force).",
+    "Veille de course : très facile, les jambes tournent. Ou repos si tu préfères.",
+    "S'il pleut ou s'il gèle : home trainer si tu en as un, sinon 45 min de marche rapide.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-03-28": {
    "semaine": 16,
@@ -1621,15 +1612,13 @@
   "2027-04-01": {
    "semaine": 17,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h 15",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "50 min",
    "detail": [
-    "1 h 15 de vélo, en souplesse (pédale vite, pas en force).",
-    "Avec deux côtes de 5 à 10 min, assis, à un rythme régulier.",
-    "Bois régulièrement, même s'il fait froid."
+    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-04-02": {
    "semaine": 17,
@@ -1644,13 +1633,15 @@
   "2027-04-03": {
    "semaine": 17,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "50 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h 15",
    "detail": [
-    "50 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+    "1 h 15 de vélo, en souplesse (pédale vite, pas en force).",
+    "Avec deux côtes de 5 à 10 min, assis, à un rythme régulier.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-04-04": {
    "semaine": 17,
@@ -1704,15 +1695,13 @@
   "2027-04-08": {
    "semaine": 18,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h 15",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "45 min",
    "detail": [
-    "1 h 15 de vélo, en souplesse (pédale vite, pas en force).",
-    "Avec deux côtes de 5 à 10 min, assis, à un rythme régulier.",
-    "Bois régulièrement, même s'il fait froid."
+    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-04-09": {
    "semaine": 18,
@@ -1727,13 +1716,15 @@
   "2027-04-10": {
    "semaine": 18,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "45 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h 15",
    "detail": [
-    "45 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+    "1 h 15 de vélo, en souplesse (pédale vite, pas en force).",
+    "Avec deux côtes de 5 à 10 min, assis, à un rythme régulier.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-04-11": {
    "semaine": 18,
@@ -1786,15 +1777,14 @@
   "2027-04-15": {
    "semaine": 19,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "30 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "Avec deux côtes de 5 min, assis, sans forcer.",
-    "Bois régulièrement, même s'il fait froid."
+    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "Avant le week-end de courses : très tranquille."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-04-16": {
    "semaine": 19,
@@ -1871,14 +1861,13 @@
   "2027-04-22": {
    "semaine": 20,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "45 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "40 min",
    "detail": [
-    "45 min de vélo, en souplesse (pédale vite, pas en force).",
-    "Bois régulièrement, même s'il fait froid."
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-04-23": {
    "semaine": 20,
@@ -1893,17 +1882,6 @@
   "2027-04-24": {
    "semaine": 20,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "40 min",
-   "detail": [
-    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
-   ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
-  },
-  "2027-04-25": {
-   "semaine": 20,
-   "gainage": "10 min",
    "type": "velo",
    "titre": "Sortie longue vélo",
    "duree": "2 h",
@@ -1913,6 +1891,18 @@
     "Bois régulièrement, même s'il fait froid."
    ],
    "allure": "Facile : tu peux parler, un peu essoufflé."
+  },
+  "2027-04-25": {
+   "semaine": 20,
+   "gainage": "10 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "1 h",
+   "detail": [
+    "60 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "Semaine plus légère : en aisance, sur un parcours un peu vallonné."
+   ],
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-04-26": {
    "semaine": 21,
@@ -1951,15 +1941,14 @@
   "2027-04-29": {
    "semaine": 21,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "30 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "Très facile.",
-    "Bois régulièrement, même s'il fait froid."
+    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "Avant Foissiat : très tranquille."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-04-30": {
    "semaine": 21,
@@ -2036,15 +2025,13 @@
   "2027-05-06": {
    "semaine": 22,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "1 h",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "40 min",
    "detail": [
-    "1 h de vélo, en souplesse (pédale vite, pas en force).",
-    "Avec deux côtes de 5 à 10 min, assis, à un rythme régulier.",
-    "Bois régulièrement, même s'il fait froid."
+    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-05-07": {
    "semaine": 22,
@@ -2059,13 +2046,15 @@
   "2027-05-08": {
    "semaine": 22,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "40 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
    "detail": [
-    "40 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Avec deux côtes de 5 à 10 min, assis, à un rythme régulier.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-05-09": {
    "semaine": 22,
@@ -2118,15 +2107,14 @@
   "2027-05-13": {
    "semaine": 23,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "45 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "30 min",
    "detail": [
-    "45 min de vélo, en souplesse (pédale vite, pas en force).",
-    "Très facile.",
-    "Bois régulièrement, même s'il fait froid."
+    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "Semaine de course : très tranquille, avec 3 accélérations de 15 s à la fin."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-05-14": {
    "semaine": 23,
@@ -2184,15 +2172,14 @@
   "2027-05-18": {
    "semaine": 24,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "45 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "30 min",
    "detail": [
-    "45 min de vélo, en souplesse (pédale vite, pas en force).",
-    "Très facile, jambes qui tournent.",
-    "Bois régulièrement, même s'il fait froid."
+    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "Deux jours après le Poupet : très tranquille, les jambes tournent."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-05-19": {
    "semaine": 24,
@@ -2229,13 +2216,15 @@
   "2027-05-22": {
    "semaine": 24,
    "gainage": "10 min",
-   "type": "course",
-   "titre": "Footing",
-   "duree": "30 min",
+   "type": "velo",
+   "titre": "Vélo",
+   "duree": "1 h",
    "detail": [
-    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement."
+    "1 h de vélo, en souplesse (pédale vite, pas en force).",
+    "Facile.",
+    "Bois régulièrement, même s'il fait froid."
    ],
-   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
+   "allure": "Facile : tu peux parler, un peu essoufflé."
   },
   "2027-05-23": {
    "semaine": 24,
@@ -2289,15 +2278,14 @@
   "2027-05-27": {
    "semaine": 25,
    "gainage": "10 min",
-   "type": "velo",
-   "titre": "Vélo",
-   "duree": "40 min",
+   "type": "course",
+   "titre": "Footing",
+   "duree": "30 min",
    "detail": [
-    "40 min de vélo, en souplesse (pédale vite, pas en force).",
-    "Très facile.",
-    "Bois régulièrement, même s'il fait froid."
+    "30 min de course tranquille. Les 10 premières minutes, encore plus doucement.",
+    "Semaine de course : très tranquille."
    ],
-   "allure": "Facile : tu peux parler, un peu essoufflé."
+   "allure": "En aisance : tu peux tenir une conversation sans chercher ton souffle."
   },
   "2027-05-28": {
    "semaine": 25,
@@ -2620,7 +2608,7 @@
   }
  ],
  "conseils": [
-  "Semaine chargée ? Garde d'abord la sortie longue du dimanche, puis la séance du mardi. Le footing du samedi et le vélo sautent en premier.",
+  "Semaine chargée ? Garde d'abord la sortie longue du dimanche, puis la séance du mardi. Le footing du jeudi et le vélo du samedi sautent en premier.",
   "Tu changes de jour : bouton « Changer de jour » dans la séance. Évite juste de mettre deux grosses séances à la suite.",
   "Tu ne peux pas faire une séance : bouton « Je ne peux pas ». Ne la rattrape pas en doublant le lendemain, passe simplement à la suivante.",
   "Une douleur qui te fait changer ta foulée (dos, genou, tendon) : tu arrêtes et tu rentres en marchant.",
@@ -2630,7 +2618,7 @@
   "Le gainage change avec le plan : programme 1 jusqu'à fin janvier, 2 en février-mars, 3 en avril-mai. L'appli te montre celui de la semaine.",
   "Courses de préparation : plusieurs dates 2027 ne sont pas encore publiées. Je les surveille chaque lundi ; si l'une bouge de quelques jours, déplace-la avec « Changer de jour »."
  ],
- "priorite": "Semaine chargée ? Garde d'abord la sortie longue du dimanche, puis la séance du mardi. Le footing du samedi et le vélo sautent en premier.",
+ "priorite": "Semaine chargée ? Garde d'abord la sortie longue du dimanche, puis la séance du mardi. Le footing du jeudi et le vélo du samedi sautent en premier.",
  "prepas": [
   {
    "id": "amberieu",
